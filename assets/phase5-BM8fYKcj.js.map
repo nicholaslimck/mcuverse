@@ -1,0 +1,1 @@
+{"version":3,"file":"phase5-BM8fYKcj.js","sources":["../../src/movies/phase5.ts"],"sourcesContent":["const subs: {\n  id: string;\n  title: string;\n  subs: { time: string; sub: string[]; index: number }[];\n}[] = [];\n\nexport { subs };\n"],"names":["subs"],"mappings":"AAAA,MAAMA,EAIA,CAAA"}
