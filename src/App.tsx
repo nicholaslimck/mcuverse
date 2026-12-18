@@ -8,6 +8,7 @@ import {
   Phase3_2,
   Phase4,
   Phase5,
+  Phase6,
   type Movie,
 } from "./movies/index";
 import Fuse from "fuse.js";
@@ -30,10 +31,10 @@ export default function App() {
   useEffect(() => {
     // Load async the subs
     console.log("Loading...");
-    Promise.all([Phase1, Phase2, Phase3_1, Phase3_2, Phase4, Phase5])
-      .then(([s1, s2, s3_1, s3_2, s4, s5]) => {
+    Promise.all([Phase1, Phase2, Phase3_1, Phase3_2, Phase4, Phase5, Phase6])
+      .then(([s1, s2, s3_1, s3_2, s4, s5, s6]) => {
         console.log("Loaded!");
-        setMovies(s1.concat(s2, s3_1, s3_2, s4, s5));
+        setMovies(s1.concat(s2, s3_1, s3_2, s4, s5, s6));
       })
       .catch(console.error);
   }, []);

@@ -1,7 +1,29 @@
-const subs: {
-  id: string;
-  title: string;
-  subs: { time: string; sub: string[]; index: number }[];
-}[] = [];
+import m1 from "./3 Ant-Man.json";
+import m2 from "./3 Guardians of the Galaxy.json";
+import m3 from "./Marvels.json";
+import m4 from "./3 Deadpool.json";
+
+const subs = [
+  {
+    id: "antman3",
+    title: "Ant-Man and the Wasp: Quantumania",
+    subs: m1,
+  },
+  {
+    id: "guardians3",
+    title: "Guardians of the Galaxy Vol. 3",
+    subs: m2,
+  },
+  {
+    id: "marvels",
+    title: "The Marvels",
+    subs: m3,
+  },
+  {
+    id: "deadpool3",
+    title: "Deadpool & Wolverine",
+    subs: m4,
+  },
+];
 
 export { subs };

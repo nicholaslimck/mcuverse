@@ -1,13 +1,47 @@
-// Phase 4 and Phase 5 have no English subtitle data in the original dataset.
-// Tracked films still to add: Black Widow, Shang-Chi, Eternals,
-// Spider-Man: No Way Home, Doctor Strange in the Multiverse of Madness,
-// Thor: Love and Thunder, Black Panther: Wakanda Forever, Ant-Man and the
-// Wasp: Quantumania, Guardians of the Galaxy Vol. 3, The Marvels,
-// Deadpool & Wolverine, and Spider-Man: Far From Home.
-const subs: {
-  id: string;
-  title: string;
-  subs: { time: string; sub: string[]; index: number }[];
-}[] = [];
+import m1 from "./Black Widow.json";
+import m2 from "./Shang-Chi.json";
+import m3 from "./Eternals.json";
+import m4 from "./3 Spider-Man.json";
+import m5 from "./2 Doctor Strange.json";
+import m6 from "./4 Thor.json";
+import m7 from "./2 Black Panther.json";
+
+const subs = [
+  {
+    id: "blackwidow",
+    title: "Black Widow",
+    subs: m1,
+  },
+  {
+    id: "shangchi",
+    title: "Shang-Chi and the Legend of the Ten Rings",
+    subs: m2,
+  },
+  {
+    id: "eternals",
+    title: "Eternals",
+    subs: m3,
+  },
+  {
+    id: "spiderman3",
+    title: "Spider-Man: No Way Home",
+    subs: m4,
+  },
+  {
+    id: "doctorstrange2",
+    title: "Doctor Strange in the Multiverse of Madness",
+    subs: m5,
+  },
+  {
+    id: "thor4",
+    title: "Thor: Love and Thunder",
+    subs: m6,
+  },
+  {
+    id: "blackpanther2",
+    title: "Black Panther: Wakanda Forever",
+    subs: m7,
+  },
+];
 
 export { subs };

@@ -20,7 +20,8 @@
     "build": "tsc -b && vite build",
     "lint": "eslint .",
     "preview": "vite preview",
-    "deploy": "gh-pages -d build"
+    "deploy": "gh-pages -d build",
+    "subs": "python3 scripts/fetch_subtitles.py"
   },
   "devDependencies": {
     "@eslint/js": "^9",

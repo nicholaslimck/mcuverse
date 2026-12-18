@@ -52,7 +52,8 @@ const Home = ({ movies }: HomeProp) => {
         Originally developed by /u/shonnyboymushi and seanlennaerts, rebuilt by
         timendum, English restoration by nicholaslimck.
         <br />
-        22 films, Phase 1 to Phase 3. Last film added: Avengers: Endgame.
+        37 films, Phase 1 to Phase 6. Last film added: The Fantastic Four: First
+        Steps.
       </div>
     </div>
   );
