@@ -40,7 +40,39 @@ npm run dev        # local dev server
 npm run build      # tsc -b && vite build -> build/
 npm run deploy     # publish build/ to the gh-pages branch
 npm run subs       # fetch any missing subtitle files (Python 3, stdlib only)
+npm run test:search   # 15 correctness checks for the search engine
+npm run bench:search  # Fuse baseline vs inverted index, node
 ```
+
+## Search performance
+
+The original app answered every keystroke by running Fuse.js over the whole
+corpus — **346 ms mean, 1.3 s worst** per keystroke at 59,541 cues, on the main
+thread. This fork replaces that with an inverted index (`src/search.ts`):
+
+- one tokenising pass at startup builds `token -> cue ids` postings
+  (~15k tokens, 337k postings), scheduled after the first paint
+- a query token resolves by exact match, then prefix, then run-together split
+  (`ironman` -> `iron` + `man`), then bounded-Levenshtein typo search pruned by
+  a letter-mask filter
+- matching cues are counted into reusable typed arrays; the top 50 come from an
+  insertion pass — no per-query Sets, no sort
+- ranking: exact phrase > all tokens > partial (IDF-weighted), ties broken by
+  shorter cue
+
+Measured with `npm run bench:search` (Node 22) and by driving the same 18
+queries through the real React input in Chromium:
+
+| | Fuse (before) | inverted index (after) |
+|---|---:|---:|
+| mean per keystroke | 346 ms | 1.4 ms |
+| worst keystroke | 1,302 ms | 3.6 ms |
+| typing "maximum" (7 keystrokes) | 1,218 ms | 4 ms |
+| startup index build | ~0.1 s | ~0.1 s (after first paint) |
+
+Fuse.js stays in `devDependencies` only, for the baseline benchmark and the
+parity check in `scripts/test_search.mjs`. Home-page paint and time-to-ready are
+unchanged (measured 322 ms vs 330 ms side by side).
 
 ## Adding a film
 

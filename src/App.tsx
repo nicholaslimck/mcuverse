@@ -1,4 +1,4 @@
-import React, { useState, useEffect, useCallback } from "react";
+import React, { useState, useEffect, useCallback, useMemo } from "react";
 import { Home, Quote, Searchbar } from "./components";
 import "./App.scss";
 import {
@@ -11,17 +11,11 @@ import {
   Phase6,
   type Movie,
 } from "./movies/index";
-import Fuse from "fuse.js";
-
-interface FuseEntry {
-  id: Movie["id"];
-  sub: string;
-  i: number;
-}
+import { buildIndex, search as runSearch, type SearchIndex } from "./search";
 
 export default function App() {
   const [movies, setMovies] = useState<Movie[]>([]);
-  const [fuse, setFuse] = useState<Fuse<FuseEntry>>(new Fuse([]));
+  const [index, setIndex] = useState<SearchIndex | null>(null);
 
   const [linkQuote, setlinkQuote] =
     useState<ReturnType<typeof matchQuoteFromLocation>>(undefined);
@@ -34,7 +28,13 @@ export default function App() {
     Promise.all([Phase1, Phase2, Phase3_1, Phase3_2, Phase4, Phase5, Phase6])
       .then(([s1, s2, s3_1, s3_2, s4, s5, s6]) => {
         console.log("Loaded!");
-        setMovies(s1.concat(s2, s3_1, s3_2, s4, s5, s6));
+        const all = s1.concat(s2, s3_1, s3_2, s4, s5, s6);
+        setMovies(all);
+        // Build the inverted index after the first paint so the page becomes
+        // usable right away; a query typed sooner triggers a synchronous build.
+        requestAnimationFrame(() => {
+          setTimeout(() => setIndex(buildIndex(all)), 0);
+        });
       })
       .catch(console.error);
   }, []);
@@ -63,25 +63,6 @@ export default function App() {
     }
   }, [movies]);
   useEffect(() => {
-    if (movies.length > 0) {
-      // Movies loaded
-      // Build index
-      setFuse(
-        new Fuse(
-          movies.flatMap((x) =>
-            x.subs.map((y, i) => ({ id: x.id, sub: y.sub.join(" "), i: i }))
-          ),
-          {
-            keys: ["sub"],
-            includeMatches: true,
-            threshold: 0.3,
-            ignoreLocation: true,
-            minMatchCharLength: 3,
-            ignoreFieldNorm: true,
-          }
-        )
-      );
-    }
     // Search quote from URL
     setlinkQuote(matchQuoteFromLocation());
   }, [movies, matchQuoteFromLocation]);
@@ -89,45 +70,32 @@ export default function App() {
   const handleSearchChange: React.ChangeEventHandler<HTMLInputElement> = (
     event
   ) => {
+    if (!index && movies.length > 0) setIndex(buildIndex(movies));
     setSearch(event.target.value.toLowerCase());
     setlinkQuote(undefined);
   };
 
-  const showSubs = () => {
-    const finded = fuse.search(search, { limit: 50 });
-    return finded.flatMap((row) => {
-      const movie = movies.find((movie) => movie.id === row.item.id);
-      if (movie) {
-        if (row.matches) {
-          let matched: [number, number] = [0, 0];
-          row.matches.forEach((match) => {
-            // for every match
-            match.indices.forEach((idx) => {
-              if (idx[1] - idx[0] > matched[1] - matched[0]) {
-                // this match is longer, highlight this one
-                matched = [idx[0], idx[1]];
-              }
-            });
-          });
-          return (
-            <Quote
-              key={movie.id + row.item.i}
-              subIndex={row.item.i}
-              highlight={[matched[0], matched[1] + 1]}
-              movie={movie}
-              handle={setCopyAlert}
-              startingShowModal={false}
-            />
-          );
-        } else {
-          console.error("Matches not found", row);
-        }
-      } else {
-        console.error("Movie not found", row);
-      }
-      return <div key={row.item.id + "-miss-" + row.item.i} />;
+  // Search results are recomputed only when the query or the index changes
+  // (typing, or the index finishing its build), not on unrelated re-renders.
+  const hits = useMemo(
+    () => (index && search.length >= 3 ? runSearch(index, search, 50) : []),
+    [index, search]
+  );
+
+  const showSubs = () =>
+    hits.map((h) => {
+      const movie = movies[h.movieIndex];
+      return (
+        <Quote
+          key={movie.id + h.cueIndex}
+          subIndex={h.cueIndex}
+          highlight={h.highlight}
+          movie={movie}
+          handle={setCopyAlert}
+          startingShowModal={false}
+        />
+      );
     });
-  };
   let body: React.ReactNode = <div />;
   if (linkQuote) {
     body = (
