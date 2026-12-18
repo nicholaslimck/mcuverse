@@ -1,5426 +1,4959 @@
 [
   {
-    "time": "4:00",
+    "index": 0,
     "sub": [
-      "\u00c8 pronto?"
+      "Is it ready?"
     ],
-    "index": 0
+    "time": "4:02"
   },
   {
-    "time": "4:16",
+    "index": 2,
     "sub": [
-      "Ehi! Che bel colpo."
+      "Hey! That's a great punch."
     ],
-    "index": 1
+    "time": "4:18"
   },
   {
-    "time": "4:38",
+    "index": 5,
     "sub": [
-      "Fame?"
+      "Fear no good.",
+      "So emotion and control."
     ],
-    "index": 2
+    "time": "5:05"
   },
   {
-    "time": "4:40",
+    "index": 7,
     "sub": [
-      "Fame."
+      "Breathe. Breathe."
     ],
-    "index": 3
+    "time": "5:33"
   },
   {
-    "time": "4:57",
+    "index": 11,
     "sub": [
-      "Lavoriamo sulla respirazione."
+      "Wait."
     ],
-    "index": 4
+    "time": "5:43"
   },
   {
-    "time": "4:59",
-    "sub": [
-      "Qui, emozione."
-    ],
-    "index": 5
-  },
-  {
-    "time": "5:03",
-    "sub": [
-      "Paura non buona.",
-      "Cos\u00ec, emozione e controllo."
-    ],
-    "index": 6
-  },
-  {
-    "time": "5:10",
-    "sub": [
-      "Usa il diaframma."
-    ],
-    "index": 7
-  },
-  {
-    "time": "5:23",
-    "sub": [
-      "Per controllare la rabbia"
-    ],
-    "index": 8
-  },
-  {
-    "time": "5:26",
-    "sub": [
-      "devi controllare il tuo corpo."
-    ],
-    "index": 9
-  },
-  {
-    "time": "5:29",
-    "sub": [
-      "Controllare il tuo battito."
-    ],
-    "index": 10
-  },
-  {
-    "time": "5:31",
-    "sub": [
-      "Respira. Respira."
-    ],
-    "index": 11
-  },
-  {
-    "time": "5:36",
-    "sub": [
-      "Respira."
-    ],
-    "index": 12
-  },
-  {
-    "time": "5:41",
-    "sub": [
-      "Aspetta."
-    ],
-    "index": 13
-  },
-  {
-    "time": "6:53",
+    "index": 18,
     "sub": [
       "Okay."
     ],
-    "index": 14
+    "time": "6:55"
   },
   {
-    "time": "6:59",
+    "index": 19,
     "sub": [
-      "Posso farlo funzionare per un po',",
-      "ma serve..."
+      "I can make it work for a while,",
+      "but you need..."
     ],
-    "index": 15
+    "time": "7:01"
   },
   {
-    "time": "7:06",
+    "index": 21,
     "sub": [
-      "Serve una fabbrica nuova."
+      "Okay. Okay."
     ],
-    "index": 16
+    "time": "7:11"
   },
   {
-    "time": "7:09",
+    "index": 22,
     "sub": [
-      "Okay."
+      "Shut that off! Turn it off!"
     ],
-    "index": 17
+    "time": "7:30"
   },
   {
-    "time": "7:12",
+    "index": 23,
     "sub": [
-      "Sono cinque mesi che lavori per me cos\u00ec."
+      "Watch out!"
     ],
-    "index": 18
+    "time": "7:36"
   },
   {
-    "time": "7:14",
-    "sub": [
-      "Sei troppo in gamba per fare il precario."
-    ],
-    "index": 19
-  },
-  {
-    "time": "7:17",
-    "sub": [
-      "Voglio assumerti."
-    ],
-    "index": 20
-  },
-  {
-    "time": "7:28",
-    "sub": [
-      "Ferma tutto! Spegni!"
-    ],
-    "index": 21
-  },
-  {
-    "time": "7:34",
-    "sub": [
-      "Attento!"
-    ],
-    "index": 22
-  },
-  {
-    "time": "8:06",
+    "index": 25,
     "sub": [
       "Okay!"
     ],
-    "index": 23
+    "time": "8:08"
   },
   {
-    "time": "9:10",
+    "index": 30,
     "sub": [
-      "Ti va di pranzare con me?"
+      "That's not right."
     ],
-    "index": 24
+    "time": "9:35"
   },
   {
-    "time": "9:13",
+    "index": 33,
     "sub": [
-      "Sparisci, Gringo."
+      "Oh, you."
     ],
-    "index": 25
+    "time": "10:02"
   },
   {
-    "time": "9:21",
+    "index": 35,
     "sub": [
-      "Hai qualche problema?"
+      "You see that? See that?",
+      "My ticket out of here."
     ],
-    "index": 26
+    "time": "10:13"
   },
   {
-    "time": "9:24",
+    "index": 36,
     "sub": [
-      "Troppo tardi."
+      "Damn it!"
     ],
-    "index": 27
+    "time": "11:51"
   },
   {
-    "time": "9:26",
+    "index": 38,
     "sub": [
-      "Non farmi... affamare."
+      "SPARR: Here's something",
+      "a bit more interesting."
     ],
-    "index": 28
+    "time": "12:56"
   },
   {
-    "time": "9:28",
+    "index": 39,
     "sub": [
-      "Guarda che non ti piaccio quando sono..."
+      "It's a possible gamma sickness. Milwaukee."
     ],
-    "index": 29
+    "time": "12:59"
   },
   {
-    "time": "9:30",
+    "index": 40,
     "sub": [
-      "affamato."
+      "A man drank one of those guarana sodas."
     ],
-    "index": 30
+    "time": "13:04"
   },
   {
-    "time": "9:33",
+    "index": 41,
     "sub": [
-      "Non credo sia cos\u00ec in portoghese."
+      "Guess it had a little more kick",
+      "than he was looking for."
     ],
-    "index": 31
+    "time": "13:08"
   },
   {
-    "time": "9:59",
+    "index": 42,
     "sub": [
-      "Ah."
+      "Wow."
     ],
-    "index": 32
+    "time": "13:12"
   },
   {
-    "time": "10:10",
+    "index": 43,
     "sub": [
-      "Lo vedi questo? Lo vedi questo?",
-      "\u00c8 il modo per andar via da qui."
+      "Where was it bottled?",
+      "Porto Verde, Brazil."
     ],
-    "index": 33
+    "time": "13:17"
   },
   {
-    "time": "10:30",
+    "index": 44,
     "sub": [
-      "Blue, ci sei?"
+      "Have our people look for a white man",
+      "at the bottling plant."
     ],
-    "index": 34
+    "time": "13:20"
   },
   {
-    "time": "10:35",
+    "index": 45,
     "sub": [
-      "Mr. Green!"
+      "Tell them no contact!",
+      "If he even sees them, he's gone!"
     ],
-    "index": 35
+    "time": "13:24"
   },
   {
-    "time": "10:36",
+    "index": 46,
     "sub": [
-      "Bello risentirti,",
-      "mio misterioso amico!"
+      "I got you who I could.",
+      "Short notice, but they're all quality."
     ],
-    "index": 36
+    "time": "13:49"
   },
   {
-    "time": "10:40",
+    "index": 47,
     "sub": [
-      "L'ho trovato."
+      "And I pulled you one ace."
     ],
-    "index": 37
+    "time": "13:52"
   },
   {
-    "time": "10:42",
-    "sub": [
-      "Finalmente."
-    ],
-    "index": 38
-  },
-  {
-    "time": "10:43",
-    "sub": [
-      "\u00c8 un bel fiorellino, non \u00e8 vero?"
-    ],
-    "index": 39
-  },
-  {
-    "time": "10:49",
-    "sub": [
-      "- Provane una dose bella forte.",
-      "- Buona fortuna :)"
-    ],
-    "index": 40
-  },
-  {
-    "time": "11:49",
-    "sub": [
-      "Porca miseria!"
-    ],
-    "index": 41
-  },
-  {
-    "time": "11:51",
-    "sub": [
-      "Un altro fallimento"
-    ],
-    "index": 42
-  },
-  {
-    "time": "11:55",
-    "sub": [
-      ":( Quanto ne hai usato?"
-    ],
-    "index": 43
-  },
-  {
-    "time": "12:01",
-    "sub": [
-      "Tutto quanto."
-    ],
-    "index": 44
-  },
-  {
-    "time": "12:04",
-    "sub": [
-      "Allora \u00e8 tempo di incontrarci"
-    ],
-    "index": 45
-  },
-  {
-    "time": "12:10",
-    "sub": [
-      "Non sicuro."
-    ],
-    "index": 46
-  },
-  {
-    "time": "12:12",
-    "sub": [
-      "Vivere con i raggi GAMMA",
-      "non \u00e8 sicuro."
-    ],
-    "index": 47
-  },
-  {
-    "time": "12:14",
-    "sub": [
-      "Basta cogliere fiori"
-    ],
-    "index": 48
-  },
-  {
-    "time": "12:16",
-    "sub": [
-      "Inviami un campione di sangue"
-    ],
-    "index": 49
-  },
-  {
-    "time": "12:20",
-    "sub": [
-      "Non posso aiutarti",
-      "se non me lo permetti."
-    ],
-    "index": 50
-  },
-  {
-    "time": "12:54",
-    "sub": [
-      "C'\u00e8 qualcosa di pi\u00f9 interessante."
-    ],
-    "index": 51
-  },
-  {
-    "time": "12:57",
-    "sub": [
-      "Possibili sintomi da gamma. Milwaukee."
-    ],
-    "index": 52
-  },
-  {
-    "time": "13:02",
-    "sub": [
-      "Un uomo ha bevuto una bibita al guaran\u00e0."
-    ],
-    "index": 53
-  },
-  {
-    "time": "13:05",
-    "sub": [
-      "Forse era pi\u00f9 energetica di quanto volesse."
-    ],
-    "index": 54
-  },
-  {
-    "time": "13:10",
-    "sub": [
-      "Per\u00f2."
-    ],
-    "index": 55
-  },
-  {
-    "time": "13:15",
-    "sub": [
-      "- Dove \u00e8 stata imbottigliata?",
-      "- A Porto Verde, in Brasile."
-    ],
-    "index": 56
-  },
-  {
-    "time": "13:18",
-    "sub": [
-      "Chiedi ai nostri uomini di cercare",
-      "un uomo bianco in quello stabilimento."
-    ],
-    "index": 57
-  },
-  {
-    "time": "13:22",
-    "sub": [
-      "Digli di non contattarlo.",
-      "Lo perderemmo se si accorgesse di loro."
-    ],
-    "index": 58
-  },
-  {
-    "time": "13:46",
-    "sub": [
-      "Ho trovato chi c'era.",
-      "Preavviso breve, ma tutti qualificati."
-    ],
-    "index": 59
-  },
-  {
-    "time": "13:50",
-    "sub": [
-      "E ho rimediato un fuoriclasse."
-    ],
-    "index": 60
-  },
-  {
-    "time": "13:56",
+    "index": 48,
     "sub": [
       "Emil Blonsky.",
-      "Nato in Russia, cresciuto in Inghilterra."
+      "Born in Russia, raised in England."
     ],
-    "index": 61
+    "time": "13:59"
   },
   {
-    "time": "14:01",
+    "index": 49,
     "sub": [
-      "Passato dalla Royal Marine ai nostri."
+      "And on loan to SOCOM",
+      "from the Royal Marines."
     ],
-    "index": 62
+    "time": "14:03"
   },
   {
-    "time": "14:09",
+    "index": 50,
     "sub": [
-      "So che le \u00e8 costato molto",
-      "ottenere questo, Joe."
+      "GENERAL: I know you",
+      "cashed in some chips for this, Joe."
     ],
-    "index": 63
+    "time": "14:12"
   },
   {
-    "time": "14:12",
+    "index": 51,
     "sub": [
-      "Felice di poterla aiutare. Basta che funzioni."
+      "Glad I could help. Just make it good."
     ],
-    "index": 64
+    "time": "14:14"
   },
   {
-    "time": "14:25",
+    "index": 52,
     "sub": [
-      "Ecco l'obiettivo e la localit\u00e0.",
-      "Prelevare, catturare vivo."
+      "SPARR: This is the target and the location.",
+      "Snatch and grab, live capture."
     ],
-    "index": 65
+    "time": "14:27"
   },
   {
-    "time": "14:28",
+    "index": 53,
     "sub": [
-      "Avrete il caricatore con i sedativi",
-      "e le munizioni letali,"
+      "You'll have your dart clips",
+      "and suppression ordnance,"
     ],
-    "index": 66
+    "time": "14:30"
   },
   {
-    "time": "14:30",
+    "index": 54,
     "sub": [
-      "ma potrete fare fuoco solo se necessario."
+      "but live fire is for backup only."
     ],
-    "index": 67
+    "time": "14:32"
   },
   {
-    "time": "14:33",
+    "index": 55,
     "sub": [
-      "Quelli del luogo sono con noi,",
-      "ma vogliamo una cosa tranquilla."
+      "We got local out there,",
+      "but we want it tight and quiet."
     ],
-    "index": 68
+    "time": "14:35"
   },
   {
-    "time": "14:35",
+    "index": 56,
     "sub": [
-      "\u00c8 un violento?"
+      "Is he a fighter?"
     ],
-    "index": 69
+    "time": "14:38"
   },
   {
-    "time": "14:38",
+    "index": 57,
     "sub": [
-      "Il vostro obiettivo \u00e8 un ricercato",
-      "dal governo degli Stati Uniti"
+      "Your target is a fugitive",
+      "from the US government"
     ],
-    "index": 70
+    "time": "14:40"
   },
   {
-    "time": "14:41",
+    "index": 58,
     "sub": [
-      "che ha rubato segreti militari."
+      "who stole military secrets."
     ],
-    "index": 71
+    "time": "14:44"
   },
   {
-    "time": "14:44",
+    "index": 59,
     "sub": [
-      "\u00c8 anche implicato",
-      "nella morte di due scienziati,"
+      "He is also implicated",
+      "in the deaths of two scientists,"
     ],
-    "index": 72
+    "time": "14:46"
   },
   {
-    "time": "14:48",
+    "index": 60,
     "sub": [
-      "di un ufficiale, di un poliziotto dell'Idaho",
-      "e forse di due cacciatori canadesi."
+      "a military officer, an Idaho state trooper",
+      "and possibly two Canadian hunters."
     ],
-    "index": 73
+    "time": "14:51"
   },
   {
-    "time": "14:52",
+    "index": 61,
     "sub": [
-      "Non aspettate di vedere se \u00e8 un violento!"
+      "So don't wait to see if he's a fighter!"
     ],
-    "index": 74
+    "time": "14:55"
   },
   {
-    "time": "14:56",
+    "index": 62,
     "sub": [
-      "Sedatelo e consegnatelo a me."
+      "Tranq him and bring him back."
     ],
-    "index": 75
+    "time": "14:58"
   },
   {
-    "time": "15:16",
+    "index": 64,
     "sub": [
-      "Buone notizie"
+      "Oh, come on."
     ],
-    "index": 76
+    "time": "15:42"
   },
   {
-    "time": "15:19",
+    "index": 70,
     "sub": [
-      "I primi esami sul sangue",
-      "indicano significativa riduzione gamma."
+      "Camera."
     ],
-    "index": 77
+    "time": "16:47"
   },
   {
-    "time": "15:28",
+    "index": 72,
     "sub": [
-      "Mi curer\u00e0?"
+      "Here we go."
     ],
-    "index": 78
+    "time": "16:51"
   },
   {
-    "time": "15:31",
+    "index": 73,
     "sub": [
-      "S\u00ec"
+      "Get rid of the damn dog."
     ],
-    "index": 79
+    "time": "17:04"
   },
   {
-    "time": "15:38",
+    "index": 74,
     "sub": [
-      "- Ma...",
-      "- mi servono pi\u00f9 DATI"
+      "Take him!"
     ],
-    "index": 80
+    "time": "17:18"
   },
   {
-    "time": "15:40",
+    "index": 75,
     "sub": [
-      "Oh, ma ti prego."
+      "Target's on the move."
     ],
-    "index": 81
+    "time": "17:31"
   },
   {
-    "time": "15:42",
+    "index": 80,
     "sub": [
-      "Livelli di esposizione - concentrazione",
-      "gamma - saturazione cellulare"
+      "Where is he?"
     ],
-    "index": 82
+    "time": "17:41"
   },
   {
-    "time": "15:47",
+    "index": 83,
     "sub": [
-      "Impossibile. I dati non sono qui."
+      "He's on the ground."
     ],
-    "index": 83
+    "time": "17:49"
   },
   {
-    "time": "15:51",
+    "index": 84,
     "sub": [
-      "Dove sono?"
+      "Let's go!",
+      "COMMANDO: Go!"
     ],
-    "index": 84
+    "time": "17:50"
   },
   {
-    "time": "16:03",
+    "index": 85,
     "sub": [
-      "A CASA."
+      "Move, move!"
     ],
-    "index": 85
+    "time": "17:53"
   },
   {
-    "time": "16:45",
+    "index": 86,
     "sub": [
-      "Videosonda."
+      "Go, go, go!"
     ],
-    "index": 86
+    "time": "18:16"
   },
   {
-    "time": "16:48",
+    "index": 87,
     "sub": [
-      "Eccoci qui."
+      "Go! Go!"
     ],
-    "index": 87
+    "time": "18:19"
   },
   {
-    "time": "17:02",
+    "index": 89,
     "sub": [
-      "Liberatevi di quel cane maledetto."
+      "COMMANDO: Clear everyone out!"
     ],
-    "index": 88
+    "time": "18:23"
   },
   {
-    "time": "17:16",
+    "index": 90,
     "sub": [
-      "Prendetelo!"
+      "Do not lose him!"
     ],
-    "index": 89
+    "time": "18:27"
   },
   {
-    "time": "17:28",
-    "sub": [
-      "L'obiettivo \u00e8 in movimento."
-    ],
-    "index": 90
-  },
-  {
-    "time": "17:39",
-    "sub": [
-      "Dov'\u00e8 andato?"
-    ],
-    "index": 91
-  },
-  {
-    "time": "17:46",
-    "sub": [
-      "\u00c8 in strada."
-    ],
-    "index": 92
-  },
-  {
-    "time": "17:48",
-    "sub": [
-      "- Avanti!",
-      "- Vai!"
-    ],
-    "index": 93
-  },
-  {
-    "time": "17:51",
-    "sub": [
-      "Muoversi, muoversi!"
-    ],
-    "index": 94
-  },
-  {
-    "time": "17:55",
-    "sub": [
-      "Grazie."
-    ],
-    "index": 95
-  },
-  {
-    "time": "18:14",
-    "sub": [
-      "Via, via, via!"
-    ],
-    "index": 96
-  },
-  {
-    "time": "18:17",
-    "sub": [
-      "Forza, forza!"
-    ],
-    "index": 97
-  },
-  {
-    "time": "18:21",
-    "sub": [
-      "Via, largo!"
-    ],
-    "index": 98
-  },
-  {
-    "time": "18:24",
-    "sub": [
-      "Non fatevelo scappare!"
-    ],
-    "index": 99
-  },
-  {
-    "time": "19:11",
+    "index": 92,
     "sub": [
       "Oh! No!"
     ],
-    "index": 100
+    "time": "19:13"
   },
   {
-    "time": "20:24",
+    "index": 99,
     "sub": [
-      "Prendetelo alle spalle!"
+      "Get around behind him!"
     ],
-    "index": 101
+    "time": "20:27"
   },
   {
-    "time": "20:27",
+    "index": 100,
     "sub": [
-      "L'obiettivo si sposta",
-      "oltre l'unit\u00e0 mobile 0-9-0."
+      "Target moving past mobile unit 090."
     ],
-    "index": 102
+    "time": "20:29"
   },
   {
-    "time": "20:44",
-    "sub": [
-      "Oh, no."
-    ],
-    "index": 103
-  },
-  {
-    "time": "20:47",
-    "sub": [
-      "Non ci posso credere."
-    ],
-    "index": 104
-  },
-  {
-    "time": "21:19",
-    "sub": [
-      "- Dov'\u00e8?",
-      "- Obiettivo localizzato."
-    ],
-    "index": 105
-  },
-  {
-    "time": "21:35",
-    "sub": [
-      "Gringo!"
-    ],
-    "index": 106
-  },
-  {
-    "time": "21:52",
-    "sub": [
-      "Andiamo."
-    ],
-    "index": 107
-  },
-  {
-    "time": "22:07",
-    "sub": [
-      "No!"
-    ],
-    "index": 108
-  },
-  {
-    "time": "22:09",
-    "sub": [
-      "Ti prego! No!"
-    ],
-    "index": 109
-  },
-  {
-    "time": "22:13",
-    "sub": [
-      "Il computer no!"
-    ],
-    "index": 110
-  },
-  {
-    "time": "22:14",
-    "sub": [
-      "Dammelo! No!"
-    ],
-    "index": 111
-  },
-  {
-    "time": "22:22",
-    "sub": [
-      "Non fai pi\u00f9 il duro, adesso, eh?"
-    ],
-    "index": 112
-  },
-  {
-    "time": "22:24",
-    "sub": [
-      "Riprovaci con quelle mosse."
-    ],
-    "index": 113
-  },
-  {
-    "time": "22:25",
-    "sub": [
-      "Dai."
-    ],
-    "index": 114
-  },
-  {
-    "time": "22:27",
-    "sub": [
-      "Basta. Per favore."
-    ],
-    "index": 115
-  },
-  {
-    "time": "22:30",
-    "sub": [
-      "Io... arrabbiato..."
-    ],
-    "index": 116
-  },
-  {
-    "time": "22:32",
-    "sub": [
-      "molto brutto."
-    ],
-    "index": 117
-  },
-  {
-    "time": "22:33",
-    "sub": [
-      "Tu brutto arrabbiato, G?",
-      "Io brutto arrabbiato!"
-    ],
-    "index": 118
-  },
-  {
-    "time": "22:41",
+    "index": 101,
     "sub": [
       "Oh, no."
     ],
-    "index": 119
+    "time": "20:47"
   },
   {
-    "time": "22:44",
+    "index": 103,
     "sub": [
-      "Non capisci!",
-      "Sta per succedere qualcosa di molto brutto!"
+      "You got to be kidding me."
     ],
-    "index": 120
+    "time": "20:49"
   },
   {
-    "time": "22:48",
+    "index": 110,
     "sub": [
-      "S\u00ec... molto brutto."
+      "GENERAL ON RADIO: Where is he?",
+      "Target acquired."
     ],
-    "index": 121
+    "time": "21:22"
   },
   {
-    "time": "23:05",
+    "index": 113,
     "sub": [
-      "Qualcun altro vedr\u00e0 questo video?"
+      "MAN: Gringo!"
     ],
-    "index": 122
+    "time": "21:37"
   },
   {
-    "time": "23:41",
+    "index": 115,
     "sub": [
-      "Oggetto non identificato. Chiedo istruzioni."
+      "Let's go."
     ],
-    "index": 123
+    "time": "21:54"
   },
   {
-    "time": "23:43",
-    "sub": [
-      "\u00c8 lui l'obiettivo!",
-      "Usate tutti i sedativi che avete!"
-    ],
-    "index": 124
-  },
-  {
-    "time": "23:46",
-    "sub": [
-      "Agite subito!"
-    ],
-    "index": 125
-  },
-  {
-    "time": "23:55",
-    "sub": [
-      "Sparate! Sparate!"
-    ],
-    "index": 126
-  },
-  {
-    "time": "23:57",
-    "sub": [
-      "- Muovetevi!",
-      "- Levatevi di mezzo!"
-    ],
-    "index": 127
-  },
-  {
-    "time": "24:00",
+    "index": 117,
     "sub": [
       "No!"
     ],
-    "index": 128
+    "time": "22:09"
   },
   {
-    "time": "24:33",
+    "index": 118,
     "sub": [
-      "\u00c8 dietro di noi! Muovetevi!"
+      "BRUCE: Please! No!"
     ],
-    "index": 129
+    "time": "22:11"
   },
   {
-    "time": "24:45",
+    "index": 119,
     "sub": [
-      "Prendetelo!"
+      "Not the computer!"
     ],
-    "index": 130
+    "time": "22:15"
   },
   {
-    "time": "24:47",
+    "index": 120,
     "sub": [
-      "Fuoco a volont\u00e0!"
+      "Gimme that! No!"
     ],
-    "index": 131
+    "time": "22:17"
   },
   {
-    "time": "25:03",
+    "index": 121,
     "sub": [
-      "Lasciami in pace."
+      "You bad angry, G?",
+      "I very bad angry."
     ],
-    "index": 132
+    "time": "22:35"
   },
   {
-    "time": "26:17",
+    "index": 122,
+    "sub": [
+      "Oh, no."
+    ],
+    "time": "22:44"
+  },
+  {
+    "index": 123,
+    "sub": [
+      "You don't understand! Something really bad",
+      "is about to happen here!"
+    ],
+    "time": "22:46"
+  },
+  {
+    "index": 127,
+    "sub": [
+      "Anybody else seeing this?"
+    ],
+    "time": "23:08"
+  },
+  {
+    "index": 133,
+    "sub": [
+      "COMMANDO 1: We've got a bogey",
+      "of some kind. Please advice."
+    ],
+    "time": "23:43"
+  },
+  {
+    "index": 134,
+    "sub": [
+      "That is the target!",
+      "Use every tranq you've got!"
+    ],
+    "time": "23:45"
+  },
+  {
+    "index": 135,
+    "sub": [
+      "Do it now!"
+    ],
+    "time": "23:48"
+  },
+  {
+    "index": 137,
+    "sub": [
+      "Go live! Go live! Go live!"
+    ],
+    "time": "23:57"
+  },
+  {
+    "index": 138,
+    "sub": [
+      "COMMANDO 1: Move!",
+      "COMMANDO 2: Get out of the way!"
+    ],
+    "time": "24:00"
+  },
+  {
+    "index": 139,
+    "sub": [
+      "No!"
+    ],
+    "time": "24:02"
+  },
+  {
+    "index": 142,
+    "sub": [
+      "COMMANDO 2: It's behind us! Move! Move!"
+    ],
+    "time": "24:36"
+  },
+  {
+    "index": 143,
+    "sub": [
+      "COMMANDO 1: Get him!"
+    ],
+    "time": "24:47"
+  },
+  {
+    "index": 144,
+    "sub": [
+      "Shoot!"
+    ],
+    "time": "24:50"
+  },
+  {
+    "index": 146,
+    "sub": [
+      "HULK: Leave me alone."
+    ],
+    "time": "25:06"
+  },
+  {
+    "index": 149,
     "sub": [
       "No! No!"
     ],
-    "index": 133
+    "time": "26:19"
   },
   {
-    "time": "26:31",
+    "index": 152,
     "sub": [
-      "Ho capito che c'era qualcosa di diverso",
-      "prima di sparare."
+      "I knew something was different",
+      "before I got the shot off."
     ],
-    "index": 134
+    "time": "26:33"
   },
   {
-    "time": "26:33",
+    "index": 153,
     "sub": [
-      "L'aveva addosso quando \u00e8 scappato."
+      "He had it on him when he bolted."
     ],
-    "index": 135
+    "time": "26:35"
   },
   {
-    "time": "26:42",
+    "index": 154,
     "sub": [
-      "\u00c8 una fidanzata? Forse lo aiuta?"
+      "Is that a girlfriend? She helps him, maybe?"
     ],
-    "index": 136
+    "time": "26:44"
   },
   {
-    "time": "26:48",
+    "index": 155,
     "sub": [
-      "Lei non \u00e8 pi\u00f9 rilevante."
+      "She is no longer a factor."
     ],
-    "index": 137
+    "time": "26:50"
   },
   {
-    "time": "26:51",
+    "index": 156,
     "sub": [
-      "Gli abbiamo chiuso quella porta",
-      "tanto tempo fa. \u00c8 solo."
+      "We closed that door to him a long time ago.",
+      "He's alone."
     ],
-    "index": 138
+    "time": "26:53"
   },
   {
-    "time": "26:54",
+    "index": 157,
     "sub": [
-      "Vuole restare da solo.",
-      "Ma controlli se ha parlato con qualcuno."
+      "He wants to be alone.",
+      "But see if he's been talking to anybody."
     ],
-    "index": 139
+    "time": "26:57"
   },
   {
-    "time": "27:06",
+    "index": 158,
     "sub": [
-      "Mi perdoni, signore."
+      "Forgive me, sir?"
     ],
-    "index": 140
+    "time": "27:08"
   },
   {
-    "time": "27:09",
+    "index": 159,
     "sub": [
-      "Nessuno vuole parlare",
-      "di quanto \u00e8 successo l\u00e0? Perch\u00e9..."
+      "Doesn't anybody want to talk",
+      "about what went down in there? 'Cause..."
     ],
-    "index": 141
+    "time": "27:11"
   },
   {
-    "time": "27:14",
+    "index": 160,
     "sub": [
-      "Non ci ha seminati."
+      "He didn't lose us."
     ],
-    "index": 142
+    "time": "27:16"
   },
   {
-    "time": "27:15",
+    "index": 161,
     "sub": [
-      "E non era da solo, signore. Era nostro."
+      "And he was not alone, sir. We had him."
     ],
-    "index": 143
+    "time": "27:18"
   },
   {
-    "time": "27:19",
+    "index": 162,
     "sub": [
-      "E poi qualcosa ci ha colpito. Qualcosa..."
+      "And then something hit us, something..."
     ],
-    "index": 144
+    "time": "27:21"
   },
   {
-    "time": "27:22",
+    "index": 163,
     "sub": [
-      "Qualcosa di enorme ci ha colpito!"
+      "Something big hit us!"
     ],
-    "index": 145
+    "time": "27:24"
   },
   {
-    "time": "27:27",
+    "index": 164,
     "sub": [
-      "Ha lanciato un carrello elevatore",
-      "come se fosse una palla da baseball!"
+      "It threw a forklift truck like it was a softball!"
     ],
-    "index": 146
+    "time": "27:29"
   },
   {
-    "time": "27:32",
+    "index": 165,
     "sub": [
-      "\u00c8 l'essere pi\u00f9 possente",
-      "che abbia mai visto."
+      "It was the most powerful thing",
+      "I've ever seen."
     ],
-    "index": 147
+    "time": "27:34"
   },
   {
-    "time": "27:36",
+    "index": 166,
     "sub": [
-      "Se n'\u00e8 andato."
+      "Well, it's gone."
     ],
-    "index": 148
+    "time": "27:39"
   },
   {
-    "time": "27:40",
+    "index": 167,
     "sub": [
-      "Se Banner sa che cos'\u00e8 quello,"
+      "Well, if Banner knows what it is,"
     ],
-    "index": 149
+    "time": "27:42"
   },
   {
-    "time": "27:42",
+    "index": 168,
     "sub": [
-      "io lo trover\u00f2 di sicuro.",
-      "Gli metter\u00f2 un piede sulla gola"
+      "I'm gonna track him down,",
+      "I'm gonna put my foot on his throat"
     ],
-    "index": 150
+    "time": "27:44"
   },
   {
-    "time": "27:45",
+    "index": 169,
     "sub": [
-      "- e lo...",
-      "- Era Banner."
+      "and I'm gonna...",
+      "That was Banner."
     ],
-    "index": 151
+    "time": "27:47"
   },
   {
-    "time": "27:52",
+    "index": 170,
     "sub": [
-      "Quello"
+      "It"
     ],
-    "index": 152
+    "time": "27:54"
   },
   {
-    "time": "27:55",
+    "index": 171,
     "sub": [
-      "era Banner."
+      "was Banner."
     ],
-    "index": 153
+    "time": "27:57"
   },
   {
-    "time": "27:56",
+    "index": 172,
     "sub": [
-      "- Deve spiegare tale affermazione, signore.",
-      "- Non devo."
+      "You have to explain that statement, sir.",
+      "No, I don't."
     ],
-    "index": 154
+    "time": "27:59"
   },
   {
-    "time": "28:03",
+    "index": 173,
     "sub": [
-      "Avete fatto un buon lavoro."
+      "You've done a good job."
     ],
-    "index": 155
+    "time": "28:05"
   },
   {
-    "time": "28:06",
+    "index": 174,
     "sub": [
-      "Preparatevi e mettete i nostri uomini",
-      "su un aereo. Torniamo a casa."
+      "Pack up and get our men on a plane.",
+      "We're going home."
     ],
-    "index": 156
+    "time": "28:08"
   },
   {
-    "time": "29:15",
+    "index": 175,
     "sub": [
-      "Aspetti."
+      "Wait."
     ],
-    "index": 157
+    "time": "29:17"
   },
   {
-    "time": "29:19",
+    "index": 176,
     "sub": [
-      "La prego."
+      "Please."
     ],
-    "index": 158
+    "time": "29:21"
   },
   {
-    "time": "29:22",
+    "index": 177,
     "sub": [
-      "Pu\u00f2 aiutarmi?"
+      "Where am I?"
     ],
-    "index": 159
+    "time": "29:29"
   },
   {
-    "time": "29:24",
+    "index": 178,
     "sub": [
-      "Non parlo portoghese."
+      "BLONSKY: I've run into bad situations",
+      "on crap missions before."
     ],
-    "index": 160
+    "time": "30:06"
   },
   {
-    "time": "29:27",
+    "index": 179,
     "sub": [
-      "Dove sono?"
+      "I've seen good men go down"
     ],
-    "index": 161
+    "time": "30:09"
   },
   {
-    "time": "29:30",
+    "index": 180,
     "sub": [
-      "Dove sono?"
+      "purely because someone didn't let us know",
+      "what we were walking into."
     ],
-    "index": 162
+    "time": "30:11"
   },
   {
-    "time": "29:32",
+    "index": 181,
     "sub": [
-      "In Guatemala."
+      "I've moved on to the next one,",
+      "because that's what we do, right?"
     ],
-    "index": 163
+    "time": "30:14"
   },
   {
-    "time": "29:34",
+    "index": 182,
     "sub": [
-      "Vado in citt\u00e0."
+      "I mean, that's the job."
     ],
-    "index": 164
+    "time": "30:16"
   },
   {
-    "time": "29:40",
+    "index": 183,
     "sub": [
-      "Mi aiuta, per favore?"
+      "But this?"
     ],
-    "index": 165
+    "time": "30:18"
   },
   {
-    "time": "29:42",
+    "index": 184,
     "sub": [
-      "Sali."
+      "This is a whole new level of weird."
     ],
-    "index": 166
+    "time": "30:21"
   },
   {
-    "time": "29:46",
+    "index": 185,
     "sub": [
-      "Mettiti questa."
+      "And I don't feel inclined",
+      "to step away from it."
     ],
-    "index": 167
+    "time": "30:24"
   },
   {
-    "time": "29:54",
+    "index": 186,
     "sub": [
-      "Dove vai?"
+      "So if you're taking another crack at him,",
+      "I want in."
     ],
-    "index": 168
+    "time": "30:27"
   },
   {
-    "time": "29:56",
+    "index": 187,
     "sub": [
-      "A casa."
+      "And, with respect, you should be looking",
+      "for a team that's prepped and ready to fight,"
     ],
-    "index": 169
+    "time": "30:30"
   },
   {
-    "time": "30:04",
+    "index": 188,
     "sub": [
-      "Mi sono gi\u00e0 capitate situazioni difficili",
-      "in missioni schifose."
+      "because if that thing shows up again,"
     ],
-    "index": 170
+    "time": "30:34"
   },
   {
-    "time": "30:07",
+    "index": 189,
     "sub": [
-      "Ho visto uomini valorosi morire"
+      "you're gonna have a lot of professional",
+      "tough guys pissing in their pants."
     ],
-    "index": 171
+    "time": "30:37"
   },
   {
-    "time": "30:08",
+    "index": 190,
     "sub": [
-      "solo perch\u00e9 qualcuno non ci aveva detto",
-      "cosa ci aspettava."
+      "Sir."
     ],
-    "index": 172
+    "time": "30:42"
   },
   {
-    "time": "30:12",
+    "index": 196,
     "sub": [
-      "Non ho mollato",
-      "perch\u00e9 questo \u00e8 il nostro dovere, no?"
+      "Tienes m��s stretchy?"
     ],
-    "index": 173
+    "time": "31:33"
   },
   {
-    "time": "30:14",
+    "index": 197,
     "sub": [
-      "Il nostro lavoro \u00e8 cos\u00ec."
+      "Yeah. Perfecto."
     ],
-    "index": 174
+    "time": "31:36"
   },
   {
-    "time": "30:16",
+    "index": 199,
     "sub": [
-      "Ma questo?"
+      "Let me emphasise",
+      "that what I'm about to share with you"
     ],
-    "index": 175
+    "time": "32:10"
   },
   {
-    "time": "30:19",
+    "index": 200,
     "sub": [
-      "Questo arriva all'assurdo pi\u00f9 assurdo."
+      "is tremendously sensitive,",
+      "both to me personally and the Army."
     ],
-    "index": 176
+    "time": "32:12"
   },
   {
-    "time": "30:22",
+    "index": 201,
     "sub": [
-      "E non ho voglia di arrendermi."
+      "You're aware that we've got an",
+      "Infantry Weapons Development programme."
     ],
-    "index": 177
+    "time": "32:19"
   },
   {
-    "time": "30:25",
+    "index": 202,
     "sub": [
-      "Quindi se volesse riprovare a prenderlo,",
-      "io voglio esserci."
+      "Well, in WWll, they initiated a subprogram"
     ],
-    "index": 178
+    "time": "32:22"
   },
   {
-    "time": "30:28",
+    "index": 203,
     "sub": [
-      "E, con tutto il rispetto, dovrebbe cercare",
-      "uomini preparati e pronti a tutto,"
+      "for BioTech Force Enhancement."
     ],
-    "index": 179
+    "time": "32:27"
   },
   {
-    "time": "30:32",
+    "index": 204,
     "sub": [
-      "perch\u00e9 se quella cosa si rifar\u00e0 viva"
+      "Yeah, Super Soldier."
     ],
-    "index": 180
+    "time": "32:29"
   },
   {
-    "time": "30:35",
+    "index": 205,
     "sub": [
-      "ci saranno tanti duri di professione",
-      "che se la faranno nei pantaloni."
+      "Yes."
     ],
-    "index": 181
+    "time": "32:34"
   },
   {
-    "time": "30:39",
+    "index": 206,
     "sub": [
-      "Signore."
+      "An oversimplification, but yes."
     ],
-    "index": 182
+    "time": "32:35"
   },
   {
-    "time": "31:31",
+    "index": 207,
     "sub": [
-      "\"Tienes mas\" elastici?"
+      "And I dusted it off, got 'em doing",
+      "serious work again, bold work."
     ],
-    "index": 183
+    "time": "32:39"
   },
   {
-    "time": "31:34",
+    "index": 208,
     "sub": [
-      "Ah, s\u00ec. \"Perfecto.\""
+      "Across the hall,",
+      "they were trying to arm you better."
     ],
-    "index": 184
+    "time": "32:43"
   },
   {
-    "time": "32:08",
+    "index": 209,
     "sub": [
-      "Mi lasci sottolineare",
-      "che quanto sto per rivelarle"
+      "We were tryin' to make you better."
     ],
-    "index": 185
+    "time": "32:45"
   },
   {
-    "time": "32:10",
+    "index": 210,
     "sub": [
-      "\u00e8 assolutamente riservato,",
-      "sia per me che per lo Stato Maggiore."
+      "Banner's work was very early phase.",
+      "It wasn't even weapons application."
     ],
-    "index": 186
+    "time": "32:51"
   },
   {
-    "time": "32:16",
+    "index": 211,
     "sub": [
-      "Lei sa del nostro programma",
-      "di sviluppo di armi per la fanteria."
+      "He thought he was working",
+      "on radiation resistance."
     ],
-    "index": 187
+    "time": "32:56"
   },
   {
-    "time": "32:20",
+    "index": 212,
     "sub": [
-      "Durante la seconda guerra mondiale,",
-      "diedero inizio a un sotto programma"
+      "I would never have told him",
+      "what the project really was."
     ],
-    "index": 188
+    "time": "32:59"
   },
   {
-    "time": "32:24",
+    "index": 213,
     "sub": [
-      "per il perfezionamento",
-      "della bio-tecnica militare."
+      "But he was so sure of what he was onto,",
+      "that he tested it on himself."
     ],
-    "index": 189
+    "time": "33:02"
   },
   {
-    "time": "32:27",
+    "index": 214,
     "sub": [
-      "S\u00ec, il Super Soldato."
+      "And something went very wrong."
     ],
-    "index": 190
+    "time": "33:07"
   },
   {
-    "time": "32:31",
+    "index": 215,
     "sub": [
-      "S\u00ec."
+      "Or it went very right."
     ],
-    "index": 191
+    "time": "33:12"
   },
   {
-    "time": "32:33",
+    "index": 216,
     "sub": [
-      "\u00c8 una super-semplificazione, ma \u00e8 cos\u00ec."
+      "As far as I'm concerned, that man's",
+      "whole body is the property of the US Army."
     ],
-    "index": 192
+    "time": "33:15"
   },
   {
-    "time": "32:36",
+    "index": 217,
     "sub": [
-      "Io l'ho rispolverato. Li ho messi",
-      "di nuovo a fare un lavoro serio e audace."
+      "You said he wasn't working",
+      "on weapons, right?"
     ],
-    "index": 193
+    "time": "33:19"
   },
   {
-    "time": "32:40",
+    "index": 218,
     "sub": [
-      "Il laboratorio cercava di armarvi meglio."
+      "No.",
+      "But you were. You were, weren't you?"
     ],
-    "index": 194
+    "time": "33:22"
   },
   {
-    "time": "32:43",
+    "index": 219,
     "sub": [
-      "Noi cercavamo di rendere voi migliori."
+      "You were trying other things."
     ],
-    "index": 195
+    "time": "33:24"
   },
   {
-    "time": "32:49",
+    "index": 220,
     "sub": [
-      "Banner lavorava a una fase molto iniziale,",
-      "non ancora applicata."
+      "One serum we developed"
     ],
-    "index": 196
+    "time": "33:27"
   },
   {
-    "time": "32:54",
+    "index": 221,
     "sub": [
-      "Lui credeva di lavorare",
-      "sulla resistenza alle radiazioni."
+      "was very promising."
     ],
-    "index": 197
+    "time": "33:31"
   },
   {
-    "time": "32:57",
+    "index": 222,
     "sub": [
-      "Non gli avrei mai svelato il vero progetto."
+      "So why did he run?",
+      "He's a scientist."
     ],
-    "index": 198
+    "time": "33:32"
   },
   {
-    "time": "33:00",
+    "index": 223,
     "sub": [
-      "Ma era talmente sicuro della sua scoperta,",
-      "che l'ha sperimentata su se stesso."
+      "He is not one of us."
     ],
-    "index": 199
+    "time": "33:36"
   },
   {
-    "time": "33:05",
+    "index": 224,
     "sub": [
-      "E qualcosa \u00e8 andato molto male."
+      "Blonsky, how old are you? 45?",
+      "39."
     ],
-    "index": 200
+    "time": "33:41"
   },
   {
-    "time": "33:10",
+    "index": 225,
     "sub": [
-      "Oppure \u00e8 andato molto bene."
+      "It takes a toll, doesn't it?",
+      "Yes, it does."
     ],
-    "index": 201
+    "time": "33:46"
   },
   {
-    "time": "33:13",
+    "index": 226,
     "sub": [
-      "Per quanto mi riguarda, quell'uomo",
-      "appartiene all'esercito degli Stati uniti."
+      "So get out of the trenches."
     ],
-    "index": 202
+    "time": "33:50"
   },
   {
-    "time": "33:17",
+    "index": 227,
     "sub": [
-      "Ha detto che non lavorava sulle armi, vero?"
+      "You should be a Colonel by now,",
+      "with your record."
     ],
-    "index": 203
+    "time": "33:51"
   },
   {
-    "time": "33:20",
+    "index": 228,
     "sub": [
-      "- No.",
-      "- Ma voi s\u00ec. Giusto?"
+      "No, I'm a fighter.",
+      "I'll be one for as long as I can."
     ],
-    "index": 204
+    "time": "33:54"
   },
   {
-    "time": "33:22",
+    "index": 229,
     "sub": [
-      "Voi sperimentavate altre cose."
+      "You know, if I could take what I know now,",
+      "put it in the body I had ten years ago,"
     ],
-    "index": 205
+    "time": "33:58"
   },
   {
-    "time": "33:24",
+    "index": 230,
     "sub": [
-      "Un siero che elaborammo"
+      "that would be someone",
+      "I wouldn't want to fight."
     ],
-    "index": 206
+    "time": "34:01"
   },
   {
-    "time": "33:28",
+    "index": 231,
     "sub": [
-      "era molto promettente."
+      "I could probably arrange",
+      "something like that."
     ],
-    "index": 207
+    "time": "34:06"
   },
   {
-    "time": "33:30",
+    "index": 232,
     "sub": [
-      "- Allora perch\u00e9 \u00e8 fuggito?",
-      "- \u00c8 uno scienziato."
+      "Take care, kids."
     ],
-    "index": 208
+    "time": "36:30"
   },
   {
-    "time": "33:34",
+    "index": 233,
     "sub": [
-      "Non \u00e8 uno di noi."
+      "Stan, I give you my word,"
     ],
-    "index": 209
+    "time": "36:43"
   },
   {
-    "time": "33:39",
+    "index": 234,
     "sub": [
-      "- Blonsky, quanti anni ha? 45?",
-      "- 39."
+      "whatever you've heard about me,",
+      "it's not true."
     ],
-    "index": 210
+    "time": "36:45"
   },
   {
-    "time": "33:44",
+    "index": 235,
     "sub": [
-      "- Si invecchia precocemente, vero?",
-      "- S\u00ec, \u00e8 vero."
+      "Oh, I know it. I always knew it."
     ],
-    "index": 211
+    "time": "36:46"
   },
   {
-    "time": "33:48",
+    "index": 236,
     "sub": [
-      "Allora lasci la trincea."
+      "I mean, you know how I felt about you two."
     ],
-    "index": 212
+    "time": "36:50"
   },
   {
-    "time": "33:49",
+    "index": 237,
     "sub": [
-      "Dovrebbe essere colonnello,",
-      "col suo stato di servizio."
+      "Have you talked to her?",
+      "No."
     ],
-    "index": 213
+    "time": "36:55"
   },
   {
-    "time": "33:51",
+    "index": 238,
     "sub": [
-      "No, sono un combattente.",
-      "Lo sar\u00f2 fino a che potr\u00f2."
+      "She doesn't know that I'm here."
     ],
-    "index": 214
+    "time": "36:58"
   },
   {
-    "time": "33:56",
+    "index": 239,
     "sub": [
-      "Se potessi mettere la mia esperienza",
-      "nel corpo che avevo 10 anni fa,"
+      "She's with somebody?",
+      "Yeah, he's a head shrink."
     ],
-    "index": 215
+    "time": "37:02"
   },
   {
-    "time": "33:59",
+    "index": 240,
     "sub": [
-      "ci sarebbe un uomo",
-      "che avrei paura di affrontare."
+      "They say he's one of the best.",
+      "But a really nice guy."
     ],
-    "index": 216
+    "time": "37:07"
   },
   {
-    "time": "34:04",
+    "index": 241,
     "sub": [
-      "Forse potrei organizzare",
-      "una cosa del genere."
+      "Good. That's good."
     ],
-    "index": 217
+    "time": "37:13"
   },
   {
-    "time": "36:28",
+    "index": 242,
     "sub": [
-      "Ci vediamo, ragazzi."
+      "Bruce, what can I do to help you?",
+      "I could use a bed for a few nights."
     ],
-    "index": 218
+    "time": "37:15"
   },
   {
-    "time": "36:30",
+    "index": 243,
     "sub": [
-      "Chiuso"
+      "You can have the spare room upstairs.",
+      "That'd be so great."
     ],
-    "index": 219
+    "time": "37:20"
   },
   {
-    "time": "36:41",
+    "index": 244,
     "sub": [
-      "Stan, ti do la mia parola."
+      "There is one other thing."
     ],
-    "index": 220
+    "time": "37:26"
   },
   {
-    "time": "36:42",
+    "index": 245,
     "sub": [
-      "Ci\u00f2 che hai sentito sul mio conto",
-      "non \u00e8 vero."
+      "Excuse me. Pardon me."
     ],
-    "index": 221
+    "time": "37:32"
   },
   {
-    "time": "36:44",
+    "index": 246,
     "sub": [
-      "Lo so. L'ho sempre saputo."
+      "Coming through."
     ],
-    "index": 222
+    "time": "37:36"
   },
   {
-    "time": "36:47",
+    "index": 247,
     "sub": [
-      "Lo sai cosa provavo per voi due."
+      "Hey, pal. I got a delivery on five."
     ],
-    "index": 223
+    "time": "37:42"
   },
   {
-    "time": "36:53",
+    "index": 248,
     "sub": [
-      "- Hai parlato con lei?",
-      "- No."
+      "I don't think there's anybody up there."
     ],
-    "index": 224
+    "time": "37:45"
   },
   {
-    "time": "36:56",
+    "index": 249,
     "sub": [
-      "Lei non sa che sono qui."
+      "Oh, man. I'm gonna catch hell",
+      "if I don't collect. You got to let me try."
     ],
-    "index": 225
+    "time": "37:46"
   },
   {
-    "time": "37:00",
+    "index": 250,
     "sub": [
-      "- Sta con qualcuno?",
-      "- S\u00ec, lui \u00e8 uno psichiatra."
+      "I'll tell you what. I got an extra medium.",
+      "Take it on the house."
     ],
-    "index": 226
+    "time": "37:53"
   },
   {
-    "time": "37:05",
+    "index": 251,
     "sub": [
-      "Dicono che sia uno dei migliori.",
-      "Per\u00f2 \u00e8 un tipo simpatico."
+      "You are the man.",
+      "God bless you, brother."
     ],
-    "index": 227
+    "time": "38:03"
   },
   {
-    "time": "37:11",
+    "index": 252,
     "sub": [
-      "Bene. Va bene."
+      "All right."
     ],
-    "index": 228
+    "time": "38:09"
   },
   {
-    "time": "37:13",
-    "sub": [
-      "- Bruce, come ti posso aiutare?",
-      "- Se potessi avere un letto per qualche notte."
-    ],
-    "index": 229
-  },
-  {
-    "time": "37:18",
-    "sub": [
-      "- Puoi prendere la camera degli ospiti.",
-      "- Sarebbe grandioso."
-    ],
-    "index": 230
-  },
-  {
-    "time": "37:24",
-    "sub": [
-      "C'\u00e8 un'altra cosa."
-    ],
-    "index": 231
-  },
-  {
-    "time": "37:30",
-    "sub": [
-      "Scusate. Permesso."
-    ],
-    "index": 232
-  },
-  {
-    "time": "37:33",
-    "sub": [
-      "Pista!"
-    ],
-    "index": 233
-  },
-  {
-    "time": "37:40",
-    "sub": [
-      "Scusa, ho una consegna al quinto."
-    ],
-    "index": 234
-  },
-  {
-    "time": "37:42",
-    "sub": [
-      "Non c'\u00e8 nessuno di sopra."
-    ],
-    "index": 235
-  },
-  {
-    "time": "37:44",
-    "sub": [
-      "Porca miseria. E chi li sente",
-      "se non riscuoto? Fammi provare."
-    ],
-    "index": 236
-  },
-  {
-    "time": "37:50",
-    "sub": [
-      "Senti, ho una pizza in pi\u00f9. Offre la casa."
-    ],
-    "index": 237
-  },
-  {
-    "time": "38:01",
-    "sub": [
-      "- Sei un amico.",
-      "- Dio ti benedica, fratello."
-    ],
-    "index": 238
-  },
-  {
-    "time": "38:07",
-    "sub": [
-      "Bene."
-    ],
-    "index": 239
-  },
-  {
-    "time": "39:05",
+    "index": 254,
     "sub": [
       "Okay."
     ],
-    "index": 240
+    "time": "39:08"
   },
   {
-    "time": "39:46",
+    "index": 255,
     "sub": [
-      "Mr. Green! Come va la ricerca?"
+      "We're pretty well closed here, folks.",
+      "I'm sorry."
     ],
-    "index": 241
+    "time": "40:22"
   },
   {
-    "time": "39:49",
+    "index": 256,
     "sub": [
-      "I dati sono scomparsi."
+      "Oh, come on, Stan. It's Friday night."
     ],
-    "index": 242
+    "time": "40:25"
   },
   {
-    "time": "39:52",
+    "index": 257,
     "sub": [
-      "Senza quelli..."
+      "Oh, kids."
     ],
-    "index": 243
+    "time": "40:28"
   },
   {
-    "time": "39:54",
+    "index": 258,
     "sub": [
-      "non posso aiutarti"
+      "I got nothing but marinara now."
     ],
-    "index": 244
+    "time": "40:30"
   },
   {
-    "time": "39:59",
+    "index": 259,
     "sub": [
-      "E ora che facciamo?"
+      "Oh, I got to have a Mister Pink, please."
     ],
-    "index": 245
+    "time": "40:33"
   },
   {
-    "time": "40:01",
+    "index": 260,
     "sub": [
-      "Devo continuare a spostarmi."
+      "She worked through dinner again,",
+      "of course."
     ],
-    "index": 246
+    "time": "40:35"
   },
   {
-    "time": "40:20",
-    "sub": [
-      "Stiamo per chiudere, signori. Mi dispiace."
-    ],
-    "index": 247
-  },
-  {
-    "time": "40:23",
-    "sub": [
-      "Ti prego, Stan. \u00c8 venerd\u00ec sera."
-    ],
-    "index": 248
-  },
-  {
-    "time": "40:26",
-    "sub": [
-      "Oh, ragazzi."
-    ],
-    "index": 249
-  },
-  {
-    "time": "40:28",
-    "sub": [
-      "Vi posso fare soltanto la marinara."
-    ],
-    "index": 250
-  },
-  {
-    "time": "40:31",
-    "sub": [
-      "Ho tanta voglia di una Mister Pink, ti prego."
-    ],
-    "index": 251
-  },
-  {
-    "time": "40:33",
-    "sub": [
-      "Anche oggi ha lavorato all'ora di pranzo."
-    ],
-    "index": 252
-  },
-  {
-    "time": "40:43",
+    "index": 261,
     "sub": [
       "Stan?"
     ],
-    "index": 253
+    "time": "40:45"
   },
   {
-    "time": "40:45",
+    "index": 262,
     "sub": [
-      "Cos\u00ec ho detto: \"Allora, dov'eri finito?\""
+      "And he... I go, \"So, yeah,",
+      "I mean, where were you?"
     ],
-    "index": 254
+    "time": "40:47"
   },
   {
-    "time": "40:50",
+    "index": 263,
     "sub": [
-      "\"Non sapevo dove fossi, Cecil.\""
+      "\"I can't... I don't know",
+      "where you were, Cecil.\""
     ],
-    "index": 255
+    "time": "40:52"
   },
   {
-    "time": "40:52",
+    "index": 264,
     "sub": [
-      "E lui fa: \"Non dove'eri tu.\""
+      "And he goes, \"Not where you been at.\""
     ],
-    "index": 256
+    "time": "40:54"
   },
   {
-    "time": "40:54",
+    "index": 265,
     "sub": [
-      "Ho pensato: \"Oh, mio Dio.\"",
-      "Mi sono sentito uno stupido."
+      "I thought, \"Oh, my God.\" I just felt so awful."
     ],
-    "index": 257
+    "time": "40:56"
   },
   {
-    "time": "41:26",
+    "index": 267,
     "sub": [
       "Bruce?"
     ],
-    "index": 258
+    "time": "41:28"
   },
   {
-    "time": "41:34",
+    "index": 268,
     "sub": [
-      "Betty? Che sta succedendo?"
+      "Betty? What's going on?"
     ],
-    "index": 259
+    "time": "41:36"
   },
   {
-    "time": "41:52",
+    "index": 269,
     "sub": [
       "Betty..."
     ],
-    "index": 260
+    "time": "41:54"
   },
   {
-    "time": "41:53",
+    "index": 270,
     "sub": [
-      "Devi solo dirmi se ho visto",
-      "chi credo di aver visto."
+      "Just tell me if I saw what I think I saw."
     ],
-    "index": 261
+    "time": "41:55"
   },
   {
-    "time": "41:58",
+    "index": 271,
     "sub": [
-      "- Non so che cosa dire.",
-      "- Ti prego, dimmi solo la verit\u00e0."
+      "I don't know what to say.",
+      "Please, just tell me the truth."
     ],
-    "index": 262
+    "time": "42:00"
   },
   {
-    "time": "42:43",
+    "index": 272,
     "sub": [
-      "Non andare via. Non andare."
+      "BETTY: Don't go. Don't go."
     ],
-    "index": 263
+    "time": "42:45"
   },
   {
-    "time": "42:55",
+    "index": 273,
     "sub": [
-      "Voglio che tu venga con me adesso."
+      "I want you to come with me now."
     ],
-    "index": 264
+    "time": "42:57"
   },
   {
-    "time": "42:57",
+    "index": 274,
     "sub": [
-      "Ti prego. Vieni con me."
+      "Please. Come with me."
     ],
-    "index": 265
+    "time": "42:59"
   },
   {
-    "time": "43:01",
+    "index": 275,
     "sub": [
-      "Ti prego."
+      "Please."
     ],
-    "index": 266
+    "time": "43:03"
   },
   {
-    "time": "43:32",
+    "index": 276,
     "sub": [
-      "Sono i nostri dati."
+      "BETTY: It's our data."
     ],
-    "index": 267
+    "time": "43:34"
   },
   {
-    "time": "43:35",
+    "index": 277,
     "sub": [
-      "Sono andata l\u00ec",
-      "prima che portassero via tutto."
+      "I got in there before they carted it all away."
     ],
-    "index": 268
+    "time": "43:37"
   },
   {
-    "time": "43:40",
+    "index": 278,
     "sub": [
-      "Speravo che un giorno in qualche modo",
-      "potessero dirci qualcosa."
+      "I hoped somewhere that it might tell us",
+      "something someday."
     ],
-    "index": 269
+    "time": "43:42"
   },
   {
-    "time": "43:46",
+    "index": 279,
     "sub": [
-      "- Il generale sa che lii hai?",
-      "- No, non credo proprio."
+      "Does the General know that you have this?",
+      "No, I don't think so."
     ],
-    "index": 270
+    "time": "43:48"
   },
   {
-    "time": "43:51",
+    "index": 280,
     "sub": [
-      "Non parlo pi\u00f9 con lui da un paio di anni."
+      "I haven't spoken to him in a couple of years."
     ],
-    "index": 271
+    "time": "43:53"
   },
   {
-    "time": "43:53",
+    "index": 281,
     "sub": [
-      "Devi esserne sicura."
+      "You have to be sure."
     ],
-    "index": 272
+    "time": "43:55"
   },
   {
-    "time": "43:55",
+    "index": 282,
     "sub": [
-      "Bruce, non capisco perch\u00e9",
-      "non possiamo provare a parlare con lui."
+      "Bruce, I don't understand why we can't",
+      "just go in there together and talk to him."
     ],
-    "index": 273
+    "time": "43:57"
   },
   {
-    "time": "44:00",
+    "index": 283,
     "sub": [
-      "Mi ha detto quello che intendeva fare.",
-      "Vuole il mio DNA."
+      "He told me what he wanted to do.",
+      "He wants it out of me."
     ],
-    "index": 274
+    "time": "44:02"
   },
   {
-    "time": "44:05",
+    "index": 284,
     "sub": [
-      "Vuole decodificarlo per poterlo riprodurre."
+      "He wants to dissect it",
+      "so that he can replicate it."
     ],
-    "index": 275
+    "time": "44:07"
   },
   {
-    "time": "44:08",
+    "index": 285,
     "sub": [
-      "Vuole farne un'arma."
+      "He wants to make it a weapon."
     ],
-    "index": 276
+    "time": "44:10"
   },
   {
-    "time": "45:02",
+    "index": 286,
     "sub": [
-      "- Ciao.",
-      "- Ciao."
+      "Hi.",
+      "Hi."
     ],
-    "index": 277
+    "time": "45:05"
   },
   {
-    "time": "45:05",
+    "index": 287,
     "sub": [
-      "- Ho pensato che volessi...",
-      "- Grazie."
+      "I thought you might want to...",
+      "Thanks."
     ],
-    "index": 278
+    "time": "45:07"
   },
   {
-    "time": "45:11",
+    "index": 288,
     "sub": [
-      "Senti, dovrei andarmene presto,",
-      "il prima possibile."
+      "Listen, I should leave early,",
+      "as early as I can."
     ],
-    "index": 279
+    "time": "45:13"
   },
   {
-    "time": "45:14",
+    "index": 289,
     "sub": [
-      "Davvero? Non puoi restare qualche giorno?"
+      "Really? You can't stay at all?"
     ],
-    "index": 280
+    "time": "45:16"
   },
   {
-    "time": "45:18",
+    "index": 290,
     "sub": [
-      "Vorrei, ma non \u00e8 sicuro per me stare qui."
+      "I want to,",
+      "but it's just not safe for me to be here."
     ],
-    "index": 281
+    "time": "45:20"
   },
   {
-    "time": "45:24",
+    "index": 291,
     "sub": [
-      "- Se potessi prestarmi dei soldi...",
-      "- Certo."
+      "Lf I could borrow some cash...",
+      "Of course."
     ],
-    "index": 282
+    "time": "45:26"
   },
   {
-    "time": "45:26",
+    "index": 292,
     "sub": [
-      "Devo prendere un pullman."
+      "I need to take a bus."
     ],
-    "index": 283
+    "time": "45:29"
   },
   {
-    "time": "45:28",
+    "index": 293,
     "sub": [
-      "Almeno lascia",
-      "che ti accompagni alla stazione."
+      "Well, at least let me walk you to the station."
     ],
-    "index": 284
+    "time": "45:30"
   },
   {
-    "time": "45:33",
+    "index": 294,
     "sub": [
       "Okay."
     ],
-    "index": 285
+    "time": "45:35"
   },
   {
-    "time": "45:38",
+    "index": 295,
     "sub": [
-      "- Hai tutto quello che ti serve?",
-      "- S\u00ec."
+      "You have everything you need?",
+      "Yeah."
     ],
-    "index": 286
+    "time": "45:40"
   },
   {
-    "time": "45:43",
+    "index": 296,
     "sub": [
-      "Io..."
+      "I..."
     ],
-    "index": 287
+    "time": "45:46"
   },
   {
-    "time": "45:46",
+    "index": 297,
     "sub": [
-      "Che c'\u00e8?"
+      "What?"
     ],
-    "index": 288
+    "time": "45:48"
   },
   {
-    "time": "45:49",
+    "index": 298,
     "sub": [
-      "- Buonanotte.",
-      "- Buonanotte."
+      "Good night.",
+      "Good night."
     ],
-    "index": 289
+    "time": "45:52"
   },
   {
-    "time": "45:52",
+    "index": 299,
     "sub": [
-      "Spero che tu riesca a riposare."
+      "I hope you get some rest."
     ],
-    "index": 290
+    "time": "45:54"
   },
   {
-    "time": "46:36",
+    "index": 300,
     "sub": [
-      "Le daremo soltanto",
-      "un dosaggio molto basso."
+      "We're giving you a very low dose only."
     ],
-    "index": 291
+    "time": "46:38"
   },
   {
-    "time": "46:39",
+    "index": 301,
     "sub": [
-      "La voglio vigile e disciplinato."
+      "I need you sharp out there and disciplined."
     ],
-    "index": 292
+    "time": "46:41"
   },
   {
-    "time": "46:41",
+    "index": 302,
     "sub": [
-      "Al primo segno di effetti collaterali,"
+      "First sign of any side effect,"
     ],
-    "index": 293
+    "time": "46:44"
   },
   {
-    "time": "46:43",
+    "index": 303,
     "sub": [
-      "ci fermiamo e finch\u00e9 non si riprende",
-      "\u00e8 fuori dalla squadra."
+      "we stop and you're off team",
+      "until you straighten out."
     ],
-    "index": 294
+    "time": "46:46"
   },
   {
-    "time": "46:48",
+    "index": 304,
     "sub": [
-      "- D'accordo?",
-      "- D'accordo."
+      "Agreed?",
+      "Agreed."
     ],
-    "index": 295
+    "time": "46:50"
   },
   {
-    "time": "46:54",
+    "index": 305,
     "sub": [
-      "Faremo delle iniezioni separate."
+      "You'll get two separate infusions."
     ],
-    "index": 296
+    "time": "46:56"
   },
   {
-    "time": "46:56",
+    "index": 306,
     "sub": [
-      "Una intramuscolare e una nel midollo osseo."
+      "One into the deep muscle,",
+      "one into the bone marrow centres."
     ],
-    "index": 297
+    "time": "46:59"
   },
   {
-    "time": "47:01",
+    "index": 307,
     "sub": [
-      "Quella nel midollo far\u00e0 male."
+      "The bone ones are going to hurt."
     ],
-    "index": 298
+    "time": "47:03"
   },
   {
-    "time": "47:50",
+    "index": 309,
     "sub": [
-      "Tutto bene?"
+      "Is everything okay?"
     ],
-    "index": 299
+    "time": "47:52"
   },
   {
-    "time": "47:53",
+    "index": 310,
     "sub": [
-      "Credo di s\u00ec."
+      "I think so."
     ],
-    "index": 300
+    "time": "47:56"
   },
   {
-    "time": "48:03",
+    "index": 312,
     "sub": [
-      "Vieni qui."
+      "Come here."
     ],
-    "index": 301
+    "time": "48:05"
   },
   {
-    "time": "48:06",
+    "index": 313,
     "sub": [
-      "- Voglio solo fare questo.",
-      "- Oh."
+      "I just wanna do this.",
+      "Oh."
     ],
-    "index": 302
+    "time": "48:08"
   },
   {
-    "time": "48:09",
+    "index": 314,
     "sub": [
-      "- Cos\u00ec stai meglio.",
-      "- S\u00ec?"
+      "It's better like that.",
+      "Yeah?"
     ],
-    "index": 303
+    "time": "48:12"
   },
   {
-    "time": "48:16",
+    "index": 315,
     "sub": [
-      "\u00c8 troppo stretto."
+      "It feels too tight, huh?"
     ],
-    "index": 304
+    "time": "48:18"
   },
   {
-    "time": "48:18",
+    "index": 316,
     "sub": [
-      "- S\u00ec, un po'.",
-      "- Okay."
+      "Yeah, a little.",
+      "Okay."
     ],
-    "index": 305
+    "time": "48:20"
   },
   {
-    "time": "48:27",
+    "index": 317,
     "sub": [
-      "- Che c'\u00e8?",
-      "- Sono qui."
+      "What?",
+      "They're here."
     ],
-    "index": 306
+    "time": "48:29"
   },
   {
-    "time": "48:30",
+    "index": 318,
     "sub": [
-      "- Betty, guardami!",
-      "- Bruce!"
+      "Betty, look at me, look at me!",
+      "Bruce!"
     ],
-    "index": 307
+    "time": "48:33"
   },
   {
-    "time": "48:32",
+    "index": 319,
     "sub": [
-      "Devi allontanarti da me pi\u00f9 che puoi."
+      "You have to go far away",
+      "from me as you can!"
     ],
-    "index": 308
+    "time": "48:34"
   },
   {
-    "time": "48:33",
+    "index": 320,
     "sub": [
-      "- Non discutere. Vai!",
-      "- Bruce!"
+      "Don't argue with me, just go. Go!",
+      "Bruce!"
     ],
-    "index": 309
+    "time": "48:35"
   },
   {
-    "time": "48:46",
+    "index": 322,
     "sub": [
-      "Avremmo avuto i cecchini fra tre minuti."
+      "Damn it! We'd have had snipers on target",
+      "in three more minutes."
     ],
-    "index": 310
+    "time": "48:48"
   },
   {
-    "time": "48:48",
+    "index": 323,
     "sub": [
-      "Chi \u00e8 stato cos\u00ec precipitoso?"
+      "I wanna know who jumped the gun."
     ],
-    "index": 311
+    "time": "48:50"
   },
   {
-    "time": "48:52",
+    "index": 324,
     "sub": [
-      "Si dirige verso 2-7-0."
+      "He's heading 270."
     ],
-    "index": 312
+    "time": "48:54"
   },
   {
-    "time": "49:10",
+    "index": 325,
     "sub": [
-      "Blonsky! Non ancora!"
+      "Blonsky! Not yet!"
     ],
-    "index": 313
+    "time": "49:13"
   },
   {
-    "time": "49:13",
+    "index": 326,
     "sub": [
-      "Signore."
+      "Sir."
     ],
-    "index": 314
+    "time": "49:16"
   },
   {
-    "time": "49:16",
+    "index": 327,
     "sub": [
-      "All'\u00e9rta, pu\u00f2 diventare interessante."
+      "Look alive. This could get interesting."
     ],
-    "index": 315
+    "time": "49:18"
   },
   {
-    "time": "50:06",
+    "index": 328,
     "sub": [
-      "Lo vedo!"
+      "I got him!"
     ],
-    "index": 316
+    "time": "50:08"
   },
   {
-    "time": "50:07",
+    "index": 329,
     "sub": [
-      "Fermi! Fermi!"
+      "Stop! Stop!"
     ],
-    "index": 317
+    "time": "50:09"
   },
   {
-    "time": "50:12",
+    "index": 330,
     "sub": [
-      "So che \u00e8 l\u00ec dentro!"
+      "I know you're in there!"
     ],
-    "index": 318
+    "time": "50:14"
   },
   {
-    "time": "50:15",
+    "index": 331,
     "sub": [
-      "Generale, la prego!"
+      "General, please!"
     ],
-    "index": 319
+    "time": "50:18"
   },
   {
-    "time": "50:19",
+    "index": 332,
     "sub": [
-      "Signore?"
+      "Sir?"
     ],
-    "index": 320
+    "time": "50:22"
   },
   {
-    "time": "50:21",
+    "index": 333,
     "sub": [
-      "Pap\u00e0!"
+      "Dad!"
     ],
-    "index": 321
+    "time": "50:23"
   },
   {
-    "time": "50:30",
+    "index": 334,
     "sub": [
-      "- Pap\u00e0, ti prego non farlo.",
-      "- Non puoi ragionare lucidamente. Ora sali."
+      "Dad, please don't do this.",
+      "You can't see this clearly. Now, get inside."
     ],
-    "index": 322
+    "time": "50:32"
   },
   {
-    "time": "50:34",
+    "index": 335,
     "sub": [
-      "Eccolo!"
+      "There he is!"
     ],
-    "index": 323
+    "time": "50:36"
   },
   {
-    "time": "50:36",
+    "index": 336,
     "sub": [
-      "L'obiettivo \u00e8 nel passaggio.",
-      "Ho il contatto visivo."
+      "SOLDIER 1 ON RADIO:",
+      "Target is in the overpass. We have a visual."
     ],
-    "index": 324
+    "time": "50:38"
   },
   {
-    "time": "50:38",
+    "index": 337,
     "sub": [
-      "Non attaccate! Ripeto, non attaccate!"
+      "Do not engage! Repeat, do not engage!"
     ],
-    "index": 325
+    "time": "50:40"
   },
   {
-    "time": "50:46",
+    "index": 338,
     "sub": [
-      "\u00c8 bloccato all'interno."
+      "SOLDIER 2: He's locked in."
     ],
-    "index": 326
+    "time": "50:48"
   },
   {
-    "time": "50:54",
+    "index": 339,
     "sub": [
-      "Sparate due lacrimogeni."
+      "Put two canisters in there with him."
     ],
-    "index": 327
+    "time": "50:56"
   },
   {
-    "time": "50:56",
+    "index": 340,
     "sub": [
-      "Fuoco!"
+      "SOLDIER: Fire!"
     ],
-    "index": 328
+    "time": "50:58"
   },
   {
-    "time": "51:16",
+    "index": 341,
     "sub": [
-      "Riportatela qui!"
+      "Get her back here!"
     ],
-    "index": 329
+    "time": "51:18"
   },
   {
-    "time": "51:52",
+    "index": 343,
     "sub": [
-      "Ora vedr\u00e0."
+      "Now she'll see."
     ],
-    "index": 330
+    "time": "51:54"
   },
   {
-    "time": "52:16",
+    "index": 347,
     "sub": [
-      "Team Alfa?"
+      "Alpha team?"
     ],
-    "index": 331
+    "time": "52:18"
   },
   {
-    "time": "52:19",
+    "index": 348,
     "sub": [
-      "Fuoco a volont\u00e0."
+      "Let him have all of it."
     ],
-    "index": 332
+    "time": "52:21"
   },
   {
-    "time": "52:26",
+    "index": 349,
     "sub": [
-      "Dai, sparategli!"
+      "SOLDIER 2: Come on, light him up!"
     ],
-    "index": 333
+    "time": "52:28"
   },
   {
-    "time": "52:31",
+    "index": 350,
     "sub": [
-      "Dove sono i calibri da 50? Muovete il culo!"
+      "Where are the fifty cals? Move your asses!"
     ],
-    "index": 334
+    "time": "52:33"
   },
   {
-    "time": "53:22",
+    "index": 352,
     "sub": [
-      "Oh, mio Dio!"
+      "Oh, my God!"
     ],
-    "index": 335
+    "time": "53:25"
   },
   {
-    "time": "53:27",
+    "index": 353,
     "sub": [
-      "Blonsky, tocca a te!"
+      "Blonsky, now you're up!"
     ],
-    "index": 336
+    "time": "53:29"
   },
   {
-    "time": "53:29",
+    "index": 354,
     "sub": [
-      "Signore?"
+      "Sir?"
     ],
-    "index": 337
+    "time": "53:31"
   },
   {
-    "time": "53:31",
+    "index": 355,
     "sub": [
-      "Copritemi."
+      "Cover me."
     ],
-    "index": 338
+    "time": "53:33"
   },
   {
-    "time": "53:51",
+    "index": 357,
     "sub": [
-      "Ti ricordi di me?"
+      "Remember me?"
     ],
-    "index": 339
+    "time": "53:53"
   },
   {
-    "time": "54:12",
+    "index": 358,
     "sub": [
-      "Mio Dio, gli tiene testa."
+      "My God, he's doing it."
     ],
-    "index": 340
+    "time": "54:14"
   },
   {
-    "time": "54:18",
+    "index": 359,
     "sub": [
-      "Mandalo verso i cannoni!"
+      "Move him toward the cannons!"
     ],
-    "index": 341
+    "time": "54:21"
   },
   {
-    "time": "54:26",
+    "index": 360,
     "sub": [
-      "Muoversi!"
+      "SOLDIER: Move!"
     ],
-    "index": 342
+    "time": "54:28"
   },
   {
-    "time": "54:41",
+    "index": 362,
     "sub": [
-      "Mantenete la posizione!"
+      "Hold your position!"
     ],
-    "index": 343
+    "time": "54:43"
   },
   {
-    "time": "54:42",
+    "index": 363,
     "sub": [
-      "Sparate! Adesso!"
+      "BLONSKY: Do it now!"
     ],
-    "index": 344
+    "time": "54:44"
   },
   {
-    "time": "55:09",
+    "index": 366,
     "sub": [
-      "Ti prego, no!"
+      "Please, please, please, no!"
     ],
-    "index": 345
+    "time": "55:11"
   },
   {
-    "time": "55:11",
+    "index": 367,
     "sub": [
-      "- Ti supplico!",
-      "- Portatela via!"
+      "Please, please, please!",
+      "Get her back!"
     ],
-    "index": 346
+    "time": "55:13"
   },
   {
-    "time": "55:12",
+    "index": 368,
     "sub": [
-      "Cos\u00ec lo ucciderai!"
+      "You're killing him!"
     ],
-    "index": 347
+    "time": "55:14"
   },
   {
-    "time": "55:13",
+    "index": 369,
     "sub": [
-      "Fermi! Lasciatemi!"
+      "BETTY: Stop! Get off of me!"
     ],
-    "index": 348
+    "time": "55:16"
   },
   {
-    "time": "55:16",
+    "index": 370,
     "sub": [
       "Bruce!"
     ],
-    "index": 349
+    "time": "55:18"
   },
   {
-    "time": "55:20",
+    "index": 371,
     "sub": [
       "Bruce! Bruce!"
     ],
-    "index": 350
+    "time": "55:22"
   },
   {
-    "time": "55:54",
+    "index": 372,
     "sub": [
-      "Dov'\u00e8 l'elicottero?"
+      "Where's the gunship?"
     ],
-    "index": 351
+    "time": "55:56"
   },
   {
-    "time": "56:15",
+    "index": 373,
     "sub": [
-      "\u00c8 tutto qui?"
+      "Is that it?"
     ],
-    "index": 352
+    "time": "56:17"
   },
   {
-    "time": "56:16",
+    "index": 374,
     "sub": [
-      "Blonsky, ritirati subito."
+      "Blonsky, pull back now."
     ],
-    "index": 353
+    "time": "56:18"
   },
   {
-    "time": "56:18",
+    "index": 375,
     "sub": [
-      "Ritirati!"
+      "Pull back!"
     ],
-    "index": 354
+    "time": "56:20"
   },
   {
-    "time": "56:22",
+    "index": 376,
     "sub": [
-      "\u00c8 tutto quello che sai fare?"
+      "Is that all you got?"
     ],
-    "index": 355
+    "time": "56:25"
   },
   {
-    "time": "56:32",
+    "index": 378,
     "sub": [
-      "- Tornate indietro!",
-      "- Indietro, forza!"
+      "Fall back!",
+      "SOLDIER 3: Fall back! Let's go, let's go!"
     ],
-    "index": 356
+    "time": "56:34"
   },
   {
-    "time": "56:34",
+    "index": 379,
     "sub": [
-      "Mettetevi al riparo!"
+      "GENERAL: Find cover!"
     ],
-    "index": 357
+    "time": "56:37"
   },
   {
-    "time": "56:40",
+    "index": 380,
     "sub": [
       "Betty!"
     ],
-    "index": 358
+    "time": "56:42"
   },
   {
-    "time": "56:54",
+    "index": 381,
     "sub": [
-      "Fuoco, per la miseria!"
+      "Fire, goddamn it!"
     ],
-    "index": 359
+    "time": "56:57"
   },
   {
-    "time": "56:58",
+    "index": 382,
     "sub": [
       "Bruce?"
     ],
-    "index": 360
+    "time": "57:00"
   },
   {
-    "time": "57:12",
+    "index": 384,
     "sub": [
-      "Cessate il fuoco!"
+      "Stop firing!"
     ],
-    "index": 361
+    "time": "57:14"
   },
   {
-    "time": "57:27",
+    "index": 385,
     "sub": [
       "No!"
     ],
-    "index": 362
+    "time": "57:29"
   },
   {
-    "time": "58:18",
+    "index": 387,
     "sub": [
-      "Ha fatto bene a chiamarci."
+      "You did the right thing, calling us."
     ],
-    "index": 363
+    "time": "58:21"
   },
   {
-    "time": "58:23",
+    "index": 388,
     "sub": [
-      "Devo sapere dove vanno."
+      "I need to know where they're going."
     ],
-    "index": 364
+    "time": "58:25"
   },
   {
-    "time": "58:26",
+    "index": 389,
     "sub": [
-      "Corre un pericolo enorme",
-      "finch\u00e9 resta con lui."
+      "She'll be in incredible danger",
+      "as long as she's with him."
     ],
-    "index": 365
+    "time": "58:28"
   },
   {
-    "time": "58:28",
+    "index": 390,
     "sub": [
-      "Da parte di chi?"
+      "From who?"
     ],
-    "index": 366
+    "time": "58:31"
   },
   {
-    "time": "58:31",
+    "index": 391,
     "sub": [
-      "Lui l'ha protetta.",
-      "\u00c8 lei ad averla quasi uccisa."
+      "He protected her. You almost killed her."
     ],
-    "index": 367
+    "time": "58:33"
   },
   {
-    "time": "58:33",
+    "index": 392,
     "sub": [
-      "Mi creda, la sua incolumit\u00e0 \u00e8 la mia unica",
-      "preoccupazione, a questo punto."
+      "I give you my word, her safety",
+      "is my main concern at this point."
     ],
-    "index": 368
+    "time": "58:35"
   },
   {
-    "time": "58:37",
+    "index": 393,
     "sub": [
-      "Sa, \u00e8 un mio punto",
-      "di orgoglio professionale"
+      "You know, it's a point",
+      "of professional pride with me"
     ],
-    "index": 369
+    "time": "58:39"
   },
   {
-    "time": "58:40",
+    "index": 394,
     "sub": [
-      "capire sempre quando una persona mente."
+      "that I can always tell",
+      "when somebody's lying."
     ],
-    "index": 370
+    "time": "58:42"
   },
   {
-    "time": "58:43",
+    "index": 395,
     "sub": [
-      "E lei mente."
+      "And you are."
     ],
-    "index": 371
+    "time": "58:45"
   },
   {
-    "time": "58:45",
+    "index": 396,
     "sub": [
-      "Non so dove lui stia andando."
+      "I don't know where he's going."
     ],
-    "index": 372
+    "time": "58:48"
   },
   {
-    "time": "58:49",
+    "index": 397,
     "sub": [
-      "- So che Betty, se pu\u00f2, lo aiuter\u00e0.",
-      "- Allora aiuter\u00e0 un ricercato."
+      "I know she'll help him, if she can.",
+      "Then she's aiding a fugitive."
     ],
-    "index": 373
+    "time": "58:51"
   },
   {
-    "time": "58:54",
+    "index": 398,
     "sub": [
-      "E io non potr\u00f2 aiutare nessuno dei due."
+      "And I can't help either one of them."
     ],
-    "index": 374
+    "time": "58:56"
   },
   {
-    "time": "59:02",
+    "index": 399,
     "sub": [
-      "Mi domandavo",
-      "perch\u00e9 non parlasse mai di lei."
+      "I used to wonder",
+      "why she never talked about you."
     ],
-    "index": 375
+    "time": "59:04"
   },
   {
-    "time": "59:05",
+    "index": 400,
     "sub": [
-      "Ora lo so!"
+      "Now I know!"
     ],
-    "index": 376
+    "time": "59:07"
   },
   {
-    "time": "59:12",
+    "index": 401,
     "sub": [
-      "Mia figlia dove li trova questi uomini?"
+      "GENERAL: Where does she meet these guys?"
     ],
-    "index": 377
+    "time": "59:14"
   },
   {
-    "time": "60:03",
+    "index": 404,
     "sub": [
       "Bruce?"
     ],
-    "index": 378
+    "time": "60:06"
   },
   {
-    "time": "60:15",
+    "index": 405,
     "sub": [
       "Bruce."
     ],
-    "index": 379
+    "time": "60:17"
   },
   {
-    "time": "60:36",
+    "index": 407,
     "sub": [
-      "Non \u00e8 niente."
+      "It's okay. It's okay."
     ],
-    "index": 380
+    "time": "60:38"
   },
   {
-    "time": "60:51",
+    "index": 408,
     "sub": [
-      "Vieni qui. Vieni da questa parte."
+      "Come here. Come this way."
     ],
-    "index": 381
+    "time": "60:54"
   },
   {
-    "time": "60:57",
+    "index": 409,
     "sub": [
-      "Attento alla testa."
+      "Watch your head."
     ],
-    "index": 382
+    "time": "61:00"
   },
   {
-    "time": "61:14",
-    "sub": [
-      "Okay."
-    ],
-    "index": 383
-  },
-  {
-    "time": "61:26",
-    "sub": [
-      "Siamo al sicuro."
-    ],
-    "index": 384
-  },
-  {
-    "time": "61:32",
-    "sub": [
-      "Non \u00e8 niente."
-    ],
-    "index": 385
-  },
-  {
-    "time": "61:35",
-    "sub": [
-      "\u00c8 solo la pioggia."
-    ],
-    "index": 386
-  },
-  {
-    "time": "61:46",
-    "sub": [
-      "Potr\u00e0 ancora camminare?"
-    ],
-    "index": 387
-  },
-  {
-    "time": "61:49",
-    "sub": [
-      "Quasi tutte le ossa del corpo",
-      "sono ridotte in frantumi."
-    ],
-    "index": 388
-  },
-  {
-    "time": "61:52",
-    "sub": [
-      "Devo ammettere una cosa, per\u00f2.",
-      "Ha il cuore di una macchina."
-    ],
-    "index": 389
-  },
-  {
-    "time": "61:56",
-    "sub": [
-      "Solo nei cavalli da corsa",
-      "ho visto una cosa del genere."
-    ],
-    "index": 390
-  },
-  {
-    "time": "63:02",
-    "sub": [
-      "Vieni."
-    ],
-    "index": 391
-  },
-  {
-    "time": "63:05",
+    "index": 410,
     "sub": [
       "Okay."
     ],
-    "index": 392
+    "time": "61:16"
   },
   {
-    "time": "63:46",
+    "index": 411,
+    "sub": [
+      "We're okay."
+    ],
+    "time": "61:28"
+  },
+  {
+    "index": 412,
+    "sub": [
+      "It's okay."
+    ],
+    "time": "61:34"
+  },
+  {
+    "index": 413,
+    "sub": [
+      "It's just the rain."
+    ],
+    "time": "61:38"
+  },
+  {
+    "index": 414,
+    "sub": [
+      "GENERAL: Will he ever walk again?"
+    ],
+    "time": "61:49"
+  },
+  {
+    "index": 415,
+    "sub": [
+      "DOCTOR: Most of the bones in his body",
+      "look like crushed gravel right now."
+    ],
+    "time": "61:51"
+  },
+  {
+    "index": 416,
+    "sub": [
+      "I will say this for him.",
+      "He's got a heart like a machine."
+    ],
+    "time": "61:55"
+  },
+  {
+    "index": 417,
+    "sub": [
+      "Never seen anything like it,",
+      "outside of a racehorse."
+    ],
+    "time": "61:58"
+  },
+  {
+    "index": 418,
+    "sub": [
+      "Here."
+    ],
+    "time": "63:04"
+  },
+  {
+    "index": 419,
+    "sub": [
+      "Okay."
+    ],
+    "time": "63:07"
+  },
+  {
+    "index": 423,
     "sub": [
       "Bruce?"
     ],
-    "index": 393
+    "time": "63:49"
   },
   {
-    "time": "63:49",
+    "index": 424,
     "sub": [
-      "Oh, ciao."
+      "Oh, hi."
     ],
-    "index": 394
+    "time": "63:51"
   },
   {
-    "time": "63:51",
+    "index": 425,
     "sub": [
-      "Stai bene?"
+      "Are you okay?"
     ],
-    "index": 395
+    "time": "63:53"
   },
   {
-    "time": "63:53",
+    "index": 426,
     "sub": [
-      "S\u00ec."
+      "Yeah."
     ],
-    "index": 396
+    "time": "63:55"
   },
   {
-    "time": "63:54",
+    "index": 427,
     "sub": [
-      "S\u00ec, in effetti mi sento molto meglio."
+      "Yeah, actually, I feel a lot better."
     ],
-    "index": 397
+    "time": "63:56"
   },
   {
-    "time": "63:56",
+    "index": 428,
     "sub": [
-      "- Bene.",
-      "- Dovevo solo recuperare i miei dati."
+      "Good.",
+      "I just had to get my data back."
     ],
-    "index": 398
+    "time": "63:59"
   },
   {
-    "time": "64:01",
+    "index": 429,
     "sub": [
-      "Te li eri mangiati?"
+      "You ate it?"
     ],
-    "index": 399
+    "time": "64:03"
   },
   {
-    "time": "64:02",
+    "index": 430,
     "sub": [
-      "Sai, le circostanze",
-      "richiedevano un po' di improvvisazione."
+      "Well, you know, the circumstances",
+      "called for a little improvisation."
     ],
-    "index": 400
+    "time": "64:04"
   },
   {
-    "time": "64:06",
+    "index": 431,
     "sub": [
-      "Per\u00f2."
+      "Wow."
     ],
-    "index": 401
+    "time": "64:08"
   },
   {
-    "time": "64:09",
+    "index": 432,
     "sub": [
-      "Non c'era molto da scegliere,",
-      "ma ti ho preso qualcosa."
+      "Okay, so they didn't have a great selection,",
+      "but I got you some options."
     ],
-    "index": 402
+    "time": "64:11"
   },
   {
-    "time": "64:13",
+    "index": 433,
     "sub": [
-      "Prima le cose pi\u00f9 importanti."
+      "First thing's first."
     ],
-    "index": 403
+    "time": "64:15"
   },
   {
-    "time": "64:16",
+    "index": 434,
     "sub": [
-      "Non posso crederci."
+      "Oh, you're kidding me."
     ],
-    "index": 404
+    "time": "64:18"
   },
   {
-    "time": "64:28",
+    "index": 435,
     "sub": [
-      "Che c'\u00e8?"
+      "What?"
     ],
-    "index": 405
+    "time": "64:30"
   },
   {
-    "time": "64:29",
+    "index": 436,
     "sub": [
-      "- No.",
-      "- Sono i pi\u00f9 elastici che avevano."
+      "No.",
+      "They were the stretchiest pair they had."
     ],
-    "index": 406
+    "time": "64:32"
   },
   {
-    "time": "64:32",
+    "index": 437,
     "sub": [
-      "Correr\u00f2 il rischio."
+      "I'll take my chances."
     ],
-    "index": 407
+    "time": "64:35"
   },
   {
-    "time": "64:34",
+    "index": 438,
     "sub": [
-      "Continuano le voci su un violento scontro"
+      "FEMALE REPORTER: Rumours continue",
+      "to swirl about a violent clash"
     ],
-    "index": 408
+    "time": "64:36"
   },
   {
-    "time": "64:37",
+    "index": 439,
     "sub": [
-      "tra forze armate degli Stati Uniti",
-      "e un avversario sconosciuto"
+      "between forces of the US military",
+      "and an unknown adversary"
     ],
-    "index": 409
+    "time": "64:39"
   },
   {
-    "time": "64:40",
+    "index": 440,
     "sub": [
-      "avvenuto oggi alla Culver University."
+      "on the campus of Culver University",
+      "earlier today."
     ],
-    "index": 410
+    "time": "64:43"
   },
   {
-    "time": "64:43",
+    "index": 441,
     "sub": [
-      "Gli studenti Jack McGhee e Jim Wilson",
-      "hanno assistito a parte della battaglia."
+      "Sophomores Jack McGhee and Jim Wilson",
+      "witnessed some of the battle."
     ],
-    "index": 411
+    "time": "64:46"
   },
   {
-    "time": "64:47",
+    "index": 442,
     "sub": [
-      "Era grandissimo."
+      "JIM: It was so big."
     ],
-    "index": 412
+    "time": "64:49"
   },
   {
-    "time": "64:48",
+    "index": 443,
     "sub": [
-      "- Era enorme, come un gigante!",
-      "- S\u00ec."
+      "It was like this huge, like, hulk!",
+      "Yeah."
     ],
-    "index": 413
+    "time": "64:50"
   },
   {
-    "time": "64:51",
+    "index": 444,
     "sub": [
-      "McGhee, che \u00e8 un reporter",
-      "del giornale universitario,"
+      "FEMALE REPORTER: McGhee, who happens",
+      "to be a reporter for the campus paper,"
     ],
-    "index": 414
+    "time": "64:53"
   },
   {
-    "time": "64:54",
+    "index": 445,
     "sub": [
-      "ha ripreso questo col cellulare."
+      "captured this on his cell phone."
     ],
-    "index": 415
+    "time": "64:57"
   },
   {
-    "time": "64:56",
+    "index": 446,
     "sub": [
-      "Le ricerche del misterioso \"gigante\""
+      "Further search for the mysterious \"hulk\""
     ],
-    "index": 416
+    "time": "64:58"
   },
   {
-    "time": "64:58",
+    "index": 447,
     "sub": [
-      "sono state rimandate per i forti temporali",
-      "abbattutisi sulle Smoky Mountains."
+      "was postponed by powerful thunderstorms",
+      "in the Smoky Mountain National Forest."
     ],
-    "index": 417
+    "time": "65:00"
   },
   {
-    "time": "65:10",
+    "index": 448,
     "sub": [
-      "Non troppo corti dietro."
+      "Not too short back there."
     ],
-    "index": 418
+    "time": "65:12"
   },
   {
-    "time": "65:13",
+    "index": 449,
     "sub": [
-      "Li ho gi\u00e0 tagliati in passato."
+      "I have done this before, you know."
     ],
-    "index": 419
+    "time": "65:15"
   },
   {
-    "time": "65:31",
+    "index": 450,
     "sub": [
-      "Non so come abbia potuto",
-      "farlo da solo per tanto tempo."
+      "I don't know how you've done this",
+      "on your own for all this time."
     ],
-    "index": 420
+    "time": "65:34"
   },
   {
-    "time": "65:34",
+    "index": 451,
     "sub": [
-      "Di solito con le forbici."
+      "With clippers, usually."
     ],
-    "index": 421
+    "time": "65:36"
   },
   {
-    "time": "66:31",
+    "index": 455,
     "sub": [
-      "- Aspetta, aspetta.",
-      "- Che c'\u00e8?"
+      "Wait, wait, wait. Wait.",
+      "What? What?"
     ],
-    "index": 422
+    "time": "66:33"
   },
   {
-    "time": "66:33",
+    "index": 456,
     "sub": [
-      "Non possiamo farlo."
+      "We can't do this."
     ],
-    "index": 423
+    "time": "66:36"
   },
   {
-    "time": "66:35",
+    "index": 457,
     "sub": [
-      "- Va bene, lo voglio fare anch'io.",
-      "- No."
+      "It's okay. I want to.",
+      "No."
     ],
-    "index": 424
+    "time": "66:37"
   },
   {
-    "time": "66:38",
+    "index": 458,
     "sub": [
       "No."
     ],
-    "index": 425
+    "time": "66:40"
   },
   {
-    "time": "66:40",
+    "index": 459,
     "sub": [
-      "Non posso."
+      "I can't."
     ],
-    "index": 426
+    "time": "66:43"
   },
   {
-    "time": "66:45",
+    "index": 461,
     "sub": [
-      "Non posso eccitarmi troppo."
+      "I can't get too excited."
     ],
-    "index": 427
+    "time": "66:47"
   },
   {
-    "time": "66:50",
+    "index": 463,
     "sub": [
-      "E neanche eccitarti un po'?"
+      "Not even a little excited?"
     ],
-    "index": 428
+    "time": "66:52"
   },
   {
-    "time": "66:55",
+    "index": 465,
     "sub": [
-      "Non fa niente."
+      "BETTY: It's okay."
     ],
-    "index": 429
+    "time": "66:57"
   },
   {
-    "time": "67:01",
+    "index": 466,
     "sub": [
-      "Signore, \u00e8 Blonsky."
+      "Sir, it's Blonsky."
     ],
-    "index": 430
+    "time": "67:03"
   },
   {
-    "time": "67:05",
+    "index": 467,
     "sub": [
-      "Qualcuno ha scoperto",
-      "se ha amici o parenti?"
+      "Has anyone found out",
+      "if he has next of kin or family?"
     ],
-    "index": 431
+    "time": "67:07"
   },
   {
-    "time": "67:09",
+    "index": 468,
     "sub": [
-      "Glielo chieda lei stesso."
+      "Ask him yourself."
     ],
-    "index": 432
+    "time": "67:11"
   },
   {
-    "time": "67:14",
+    "index": 469,
     "sub": [
-      "Signore?"
+      "Sir?"
     ],
-    "index": 433
+    "time": "67:16"
   },
   {
-    "time": "67:35",
+    "index": 470,
     "sub": [
-      "- Sono lieto di rivederla in forma, soldato.",
-      "- Grazie, signore."
+      "Good to see you back on your feet, soldier.",
+      "Thank you, sir."
     ],
-    "index": 434
+    "time": "67:38"
   },
   {
-    "time": "67:46",
+    "index": 471,
     "sub": [
-      "Come ti senti?"
+      "How do you feel?"
     ],
-    "index": 435
+    "time": "67:49"
   },
   {
-    "time": "67:50",
+    "index": 472,
     "sub": [
-      "Incazzato e pronto per il terzo round."
+      "Pissed off and ready for round three."
     ],
-    "index": 436
+    "time": "67:52"
   },
   {
-    "time": "67:58",
+    "index": 473,
     "sub": [
-      "In pratica non possiamo usare niente,",
-      "perch\u00e9 se no ci localizzano."
+      "Basically, we can't use any of this,",
+      "because they can track all of it."
     ],
-    "index": 437
+    "time": "68:01"
   },
   {
-    "time": "68:03",
+    "index": 474,
     "sub": [
-      "E col mio rossetto? Ci localizzano?"
+      "Well, my lip gloss? Can they track that?"
     ],
-    "index": 438
+    "time": "68:05"
   },
   {
-    "time": "68:06",
+    "index": 475,
     "sub": [
-      "- No. Il rossetto puoi tenerlo.",
-      "- Grazie."
+      "No. You can take your lip gloss.",
+      "Thank you."
     ],
-    "index": 439
+    "time": "68:09"
   },
   {
-    "time": "68:10",
+    "index": 476,
     "sub": [
-      "- Be', mi servono gli occhiali.",
-      "- Puoi prendere"
+      "Well, I need my glasses.",
+      "Well, you can take"
     ],
-    "index": 440
+    "time": "68:12"
   },
   {
-    "time": "68:13",
+    "index": 477,
     "sub": [
-      "- occhiali e orologio.",
-      "- Okay."
+      "your glasses and your watch, okay?",
+      "Okay."
     ],
-    "index": 441
+    "time": "68:15"
   },
   {
-    "time": "68:14",
+    "index": 478,
     "sub": [
-      "Possiamo usare tutto, a parte",
-      "carte di credito, documenti e telefono."
+      "We can use most of it. We just can't use",
+      "the credit cards, the ID or the phone."
     ],
-    "index": 442
+    "time": "68:16"
   },
   {
-    "time": "68:18",
+    "index": 479,
     "sub": [
-      "- Non accenderlo neanche.",
-      "- Okay."
+      "Don't even turn that on.",
+      "Okay."
     ],
-    "index": 443
+    "time": "68:20"
   },
   {
-    "time": "68:20",
+    "index": 480,
     "sub": [
-      "E prenderemo i contanti, \u00e8 ovvio."
+      "And we'll take the cash, obviously."
     ],
-    "index": 444
+    "time": "68:22"
   },
   {
-    "time": "68:22",
+    "index": 481,
     "sub": [
-      "Come arriveremo dove dobbiamo andare",
-      "con 40 dollari e senza carte di credito?"
+      "How will we get where we need to go",
+      "on $40 and no credit cards?"
     ],
-    "index": 445
+    "time": "68:24"
   },
   {
-    "time": "68:29",
+    "index": 482,
     "sub": [
-      "Be', potremmo vendere questo."
+      "Well, we could sell this."
     ],
-    "index": 446
+    "time": "68:31"
   },
   {
-    "time": "68:32",
+    "index": 483,
     "sub": [
-      "No, \u00e8 l'unica cosa che ti rimane di lei."
+      "No. No, that's the only thing",
+      "you have left from her. No."
     ],
-    "index": 447
+    "time": "68:34"
   },
   {
-    "time": "68:38",
+    "index": 484,
     "sub": [
-      "Potremmo recuperarlo poi."
+      "Well, we'll have to try and get it back."
     ],
-    "index": 448
+    "time": "68:40"
   },
   {
-    "time": "68:41",
+    "index": 485,
     "sub": [
-      "I federali stanno controllando telefoni,",
-      "carte e email della dott.ssa Ross,"
+      "SPARR: Federal is",
+      "already monitoring phones,"
     ],
-    "index": 449
+    "time": "68:43"
   },
   {
-    "time": "68:46",
+    "index": 486,
     "sub": [
-      "e la polizia locale \u00e8 stata allertata."
+      "plastic and Dr Ross's web accounts,"
     ],
-    "index": 450
+    "time": "68:45"
   },
   {
-    "time": "68:48",
+    "index": 487,
     "sub": [
-      "Da qualche parte si faranno vivi",
-      "e noi lo sapremo."
+      "and local PD have been placed on alert."
     ],
-    "index": 451
+    "time": "68:48"
   },
   {
-    "time": "68:51",
+    "index": 488,
     "sub": [
-      "Non si faranno vivi."
+      "They'll pop up somewhere",
+      "and when they do, it comes straight to us."
     ],
-    "index": 452
+    "time": "68:50"
   },
   {
-    "time": "68:53",
+    "index": 489,
     "sub": [
-      "Lui ce l'ha fatta per 5 anni",
-      "e ha passato i confini senza fare errori."
+      "GENERAL: They're not gonna just pop up."
     ],
-    "index": 453
+    "time": "68:53"
   },
   {
-    "time": "68:56",
+    "index": 490,
     "sub": [
-      "Non user\u00e0 la carta di credito ora."
+      "He made it five years and got across borders",
+      "without making any mistakes."
     ],
-    "index": 454
+    "time": "68:55"
   },
   {
-    "time": "68:58",
+    "index": 491,
     "sub": [
-      "Se volesse fuggire, l'avrebbe gi\u00e0 fatto."
+      "He's not gonna use a damn credit card now."
     ],
-    "index": 455
+    "time": "68:58"
   },
   {
-    "time": "69:00",
+    "index": 492,
     "sub": [
-      "Non cerca di fuggire."
+      "If he was trying to escape,",
+      "he'd be long gone."
     ],
-    "index": 456
+    "time": "69:00"
   },
   {
-    "time": "69:01",
+    "index": 493,
     "sub": [
-      "Cerca aiuto. Per questo lo prenderemo."
+      "He's not trying to escape this time."
     ],
-    "index": 457
+    "time": "69:02"
   },
   {
-    "time": "69:04",
+    "index": 494,
     "sub": [
-      "Sappiamo cosa cerca",
-      "ed \u00e8 in contatto con qualcuno."
+      "He's looking for help",
+      "and that's how we're gonna get him."
     ],
-    "index": 458
+    "time": "69:03"
   },
   {
-    "time": "69:06",
+    "index": 495,
     "sub": [
-      "Avete le copie della corrispondenza."
+      "We know what they're after and we know",
+      "he's been talking to somebody."
     ],
-    "index": 459
+    "time": "69:06"
   },
   {
-    "time": "69:09",
+    "index": 496,
     "sub": [
-      "Gli pseudonimi Green e Blue"
+      "You all have copies of the correspondence."
     ],
-    "index": 460
+    "time": "69:09"
   },
   {
-    "time": "69:11",
+    "index": 497,
     "sub": [
-      "sono nel database operativo."
+      "The aliases Mr Green and Mr Blue"
     ],
-    "index": 461
+    "time": "69:11"
   },
   {
-    "time": "69:12",
+    "index": 498,
     "sub": [
-      "Soggetto: File da Mr. Green"
+      "have been added to the",
+      "SHIELD Operations Database."
     ],
-    "index": 462
+    "time": "69:13"
   },
   {
-    "time": "69:14",
+    "index": 499,
     "sub": [
-      "Se uscir\u00e0 allo scoperto, saremo l\u00ec."
+      "If he comes up for air, we'll be waiting."
     ],
-    "index": 463
+    "time": "69:16"
   },
   {
-    "time": "69:15",
+    "index": 500,
     "sub": [
-      "Mr. Blue. Ecco i dati.",
-      "\u00c8 ora di incontrarci. - Mr. Green."
+      "If he makes a peep, we'll hear him."
     ],
-    "index": 464
+    "time": "69:19"
   },
   {
-    "time": "69:17",
+    "index": 501,
     "sub": [
-      "Se sospirer\u00e0, lo sentiremo."
+      "And when he slips up, we'll be ready."
     ],
-    "index": 465
+    "time": "69:21"
   },
   {
-    "time": "69:19",
+    "index": 502,
     "sub": [
-      "E al suo primo passo falso, saremo pronti."
+      "Hey."
     ],
-    "index": 466
+    "time": "70:07"
   },
   {
-    "time": "69:37",
+    "index": 503,
     "sub": [
-      "[Mr. Blue. Ecco i dati.",
-      "\u00c8 ora di incontrarci. - Mr. Green."
+      "Smile."
     ],
-    "index": 467
+    "time": "70:10"
   },
   {
-    "time": "70:04",
+    "index": 504,
     "sub": [
-      "Ehi."
+      "What is it like?"
     ],
-    "index": 468
+    "time": "70:21"
   },
   {
-    "time": "70:07",
+    "index": 505,
     "sub": [
-      "Sorridi."
+      "When it happens, what do you experience?"
     ],
-    "index": 469
+    "time": "70:25"
   },
   {
-    "time": "70:19",
+    "index": 506,
     "sub": [
-      "Com'\u00e8 la sensazione?"
+      "Remember those experiments",
+      "we volunteered for at Harvard?"
     ],
-    "index": 470
+    "time": "70:28"
   },
   {
-    "time": "70:23",
+    "index": 507,
     "sub": [
-      "Quando ti capita, che cosa provi?"
+      "Those induced hallucinations?"
     ],
-    "index": 471
+    "time": "70:31"
   },
   {
-    "time": "70:26",
+    "index": 508,
     "sub": [
-      "Ricordi gli esperimenti",
-      "per cui ci offrimmo volontari a Harvard?"
+      "It's a lot like that,",
+      "just a thousand times amplified."
     ],
-    "index": 472
+    "time": "70:34"
   },
   {
-    "time": "70:29",
+    "index": 509,
     "sub": [
-      "Le allucinazioni indotte?"
+      "It's like someone's poured",
+      "a litre of acid into my brain."
     ],
-    "index": 473
+    "time": "70:39"
   },
   {
-    "time": "70:32",
+    "index": 510,
     "sub": [
-      "\u00c8 una cosa del genere,",
-      "ma amplificata mille volte."
+      "Do you remember anything?",
+      "Just fragments. Images."
     ],
-    "index": 474
+    "time": "70:43"
   },
   {
-    "time": "70:37",
+    "index": 511,
     "sub": [
-      "\u00c8 come se mi versassero",
-      "un litro d'acido nel cervello."
+      "There's too much noise.",
+      "I can never derive anything out of it."
     ],
-    "index": 475
+    "time": "70:48"
   },
   {
-    "time": "70:41",
+    "index": 512,
     "sub": [
-      "- Ricordi qualcosa?",
-      "- Solo frammenti, immagini."
+      "But then it's still you inside it.",
+      "No. No, it's not."
     ],
-    "index": 476
+    "time": "70:52"
   },
   {
-    "time": "70:46",
+    "index": 513,
     "sub": [
-      "C'\u00e8 troppo rumore,",
-      "non riesco mai a capirci niente."
+      "I don't know.",
+      "In the cave, I really felt like it knew me."
     ],
-    "index": 477
+    "time": "70:58"
   },
   {
-    "time": "70:49",
+    "index": 514,
     "sub": [
-      "- Ma ci sei sempre tu, dentro di lui.",
-      "- No, non \u00e8 vero."
+      "Maybe your mind is in there,"
     ],
-    "index": 478
+    "time": "71:03"
   },
   {
-    "time": "70:55",
+    "index": 515,
     "sub": [
-      "Non lo so. Nella caverna avevo",
-      "la netta sensazione che mi conoscesse."
+      "it's just overcharged",
+      "and can't process what's happening."
     ],
-    "index": 479
+    "time": "71:04"
   },
   {
-    "time": "71:00",
+    "index": 516,
     "sub": [
-      "Forse la tua mente \u00e8 l\u00ec dentro,"
+      "I don't want to control it.",
+      "I want to get rid of it."
     ],
-    "index": 480
+    "time": "71:07"
   },
   {
-    "time": "71:02",
+    "index": 517,
     "sub": [
-      "ma \u00e8 sovraccarica",
-      "e non elabora quello che accade."
+      "Are you ready?"
     ],
-    "index": 481
+    "time": "71:23"
   },
   {
-    "time": "71:05",
+    "index": 518,
     "sub": [
-      "Io non voglio controllarlo.",
-      "Me ne voglio liberare."
+      "Let's even the playing field a little."
     ],
-    "index": 482
+    "time": "71:25"
   },
   {
-    "time": "71:21",
+    "index": 519,
     "sub": [
-      "\u00c8 pronto, soldato?"
+      "Gentlemen."
     ],
-    "index": 483
+    "time": "71:30"
   },
   {
-    "time": "71:23",
+    "index": 521,
     "sub": [
-      "Cerchiamo di giocare alla pari."
+      "BETTY: Bruce, wake up.",
+      "There's something going on."
     ],
-    "index": 484
+    "time": "71:35"
   },
   {
-    "time": "71:28",
+    "index": 522,
     "sub": [
-      "Signori."
+      "We got to go. Walk toward the back.",
+      "Just don't move too fast."
     ],
-    "index": 485
+    "time": "71:50"
   },
   {
-    "time": "71:33",
+    "index": 523,
     "sub": [
-      "Bruce, svegliati. Sta succedendo qualcosa."
+      "All right. Come."
     ],
-    "index": 486
+    "time": "72:09"
   },
   {
-    "time": "71:48",
+    "index": 524,
     "sub": [
-      "Dobbiamo andarcene. Andiamo a piedi.",
-      "Muoviti con calma."
+      "BETTY: It is a long way uptown.",
+      "I think the subway's probably quickest."
     ],
-    "index": 487
+    "time": "72:24"
   },
   {
-    "time": "72:06",
+    "index": 525,
     "sub": [
-      "D'accordo, a bordo."
+      "Me in a metal tube, deep underground,"
     ],
-    "index": 488
+    "time": "72:29"
   },
   {
-    "time": "72:22",
+    "index": 526,
     "sub": [
-      "\u00c8 lunga, fino alla parte nord di Manhattan.",
-      "La metropolitana \u00e8 il mezzo pi\u00f9 veloce."
+      "with hundreds of people",
+      "in the most aggressive city in the world?"
     ],
-    "index": 489
+    "time": "72:31"
   },
   {
-    "time": "72:27",
+    "index": 527,
     "sub": [
-      "Io in un vagone di metallo, sottoterra,"
+      "Right. Let's get a cab."
     ],
-    "index": 490
+    "time": "72:34"
   },
   {
-    "time": "72:29",
+    "index": 528,
     "sub": [
-      "con centinaia di persone",
-      "nella citt\u00e0 pi\u00f9 aggressiva del mondo?"
+      "CAB DRIVER: Come on, now! Let's go!",
+      "You're too slow! You drive like a woman!"
     ],
-    "index": 491
+    "time": "72:37"
   },
   {
-    "time": "72:32",
+    "index": 530,
     "sub": [
-      "Giusto. Prendiamo un taxi."
+      "Very nice. You see her?",
+      "Oh, my."
     ],
-    "index": 492
+    "time": "72:46"
   },
   {
-    "time": "72:34",
+    "index": 531,
     "sub": [
-      "E muoviti, forza! Vai troppo lento!",
-      "Guidi come una donna!"
+      "Very pretty. Watch out, you goat!"
     ],
-    "index": 493
+    "time": "72:47"
   },
   {
-    "time": "72:43",
+    "index": 532,
     "sub": [
-      "- Ma bravo! Hai visto quella?",
-      "- Oddio."
+      "Breathe, breathe, breathe."
     ],
-    "index": 494
+    "time": "72:51"
   },
   {
-    "time": "72:45",
+    "index": 533,
     "sub": [
-      "\u00c8 proprio carina. Ehi, svegliati, somaro!"
+      "Are you out of your mind?"
     ],
-    "index": 495
+    "time": "72:56"
   },
   {
-    "time": "72:48",
+    "index": 534,
     "sub": [
-      "Respira, respira."
+      "What is wrong with you?",
+      "What's the matter, baby?"
     ],
-    "index": 496
+    "time": "72:59"
   },
   {
-    "time": "72:54",
+    "index": 535,
     "sub": [
-      "Ma sei impazzito?"
+      "You don't like a good ride?"
     ],
-    "index": 497
+    "time": "73:00"
   },
   {
-    "time": "72:56",
+    "index": 537,
     "sub": [
-      "- Che cosa hai?",
-      "- Che ti prende, principessa?"
+      "Asshole!"
     ],
-    "index": 498
+    "time": "73:04"
   },
   {
-    "time": "72:58",
+    "index": 539,
     "sub": [
-      "Non ti \u00e8 piaciuta la corsa?"
+      "You know, I know a few",
+      "techniques could help you"
     ],
-    "index": 499
+    "time": "73:08"
   },
   {
-    "time": "73:01",
+    "index": 540,
     "sub": [
-      "Stronzo!"
+      "manage that anger very effectively.",
+      "You zip it. We're walking."
     ],
-    "index": 500
+    "time": "73:11"
   },
   {
-    "time": "73:06",
-    "sub": [
-      "Conosco delle tecniche di grande efficacia",
-      "per aiutarti"
-    ],
-    "index": 501
-  },
-  {
-    "time": "73:08",
-    "sub": [
-      "- a controllare la rabbia",
-      "- Chiudi il becco. Andiamo a piedi."
-    ],
-    "index": 502
-  },
-  {
-    "time": "73:13",
-    "sub": [
-      "D'accordo."
-    ],
-    "index": 503
-  },
-  {
-    "time": "73:22",
-    "sub": [
-      "Mi scusi. Il dott. Sterns?"
-    ],
-    "index": 504
-  },
-  {
-    "time": "73:24",
-    "sub": [
-      "- S\u00ec.",
-      "- Scusi se la disturbo. Sono Elizabeth Ross."
-    ],
-    "index": 505
-  },
-  {
-    "time": "73:27",
-    "sub": [
-      "Oh! Dott.ssa Ross!"
-    ],
-    "index": 506
-  },
-  {
-    "time": "73:29",
-    "sub": [
-      "- C'\u00e8 una persona che vorrebbe incontrarla.",
-      "- Va bene."
-    ],
-    "index": 507
-  },
-  {
-    "time": "73:35",
-    "sub": [
-      "Lei \u00e8 Mr. Blue, vero?"
-    ],
-    "index": 508
-  },
-  {
-    "time": "73:38",
-    "sub": [
-      "Mr. Green?"
-    ],
-    "index": 509
-  },
-  {
-    "time": "73:41",
-    "sub": [
-      "Devo dirtelo.",
-      "Mi chiedevo se esistessi davvero."
-    ],
-    "index": 510
-  },
-  {
-    "time": "73:45",
-    "sub": [
-      "E, nel caso, che aspetto avessi."
-    ],
-    "index": 511
-  },
-  {
-    "time": "73:47",
-    "sub": [
-      "Un uomo con tutto quel potere",
-      "in agguato dentro di s\u00e9."
-    ],
-    "index": 512
-  },
-  {
-    "time": "73:52",
-    "sub": [
-      "Niente poteva sorprendermi pi\u00f9"
-    ],
-    "index": 513
-  },
-  {
-    "time": "73:54",
-    "sub": [
-      "di questo uomo comune",
-      "che mi stringe la mano."
-    ],
-    "index": 514
-  },
-  {
-    "time": "73:56",
-    "sub": [
-      "Ma guardate che non sar\u00e0 una passeggiata."
-    ],
-    "index": 515
-  },
-  {
-    "time": "73:59",
-    "sub": [
-      "Anche se tutto va per il meglio,"
-    ],
-    "index": 516
-  },
-  {
-    "time": "74:01",
-    "sub": [
-      "se induciamo un episodio,",
-      "se troviamo il dosaggio giusto,"
-    ],
-    "index": 517
-  },
-  {
-    "time": "74:06",
-    "sub": [
-      "sar\u00e0 una cura definitiva"
-    ],
-    "index": 518
-  },
-  {
-    "time": "74:08",
-    "sub": [
-      "o soltanto un antidoto",
-      "per reprimere quella specifica crisi?"
-    ],
-    "index": 519
-  },
-  {
-    "time": "74:13",
-    "sub": [
-      "Chi lo sa?"
-    ],
-    "index": 520
-  },
-  {
-    "time": "74:16",
-    "sub": [
-      "Quello che voglio dire \u00e8 che basta eccedere",
-      "di una infinitesimale quantit\u00e0,"
-    ],
-    "index": 521
-  },
-  {
-    "time": "74:21",
-    "sub": [
-      "perch\u00e9 si tratta di concentrazioni",
-      "a straordinario livello di tossicit\u00e0."
-    ],
-    "index": 522
-  },
-  {
-    "time": "74:26",
-    "sub": [
-      "- Insomma potrebbe ucciderlo.",
-      "- Ucciderlo? S\u00ec, potrebbe rimanerci secco."
-    ],
-    "index": 523
-  },
-  {
-    "time": "74:33",
-    "sub": [
-      "Dovresti sapere",
-      "che c'\u00e8 anche un altro aspetto."
-    ],
-    "index": 524
-  },
-  {
-    "time": "74:35",
-    "sub": [
-      "Se sbagliamo per difetto, se induciamo",
-      "la crisi e l'esperimento fallisce,"
-    ],
-    "index": 525
-  },
-  {
-    "time": "74:38",
-    "sub": [
-      "sar\u00e0 molto pericoloso per te."
-    ],
-    "index": 526
-  },
-  {
-    "time": "74:43",
-    "sub": [
-      "Senti, io sono sempre stato",
-      "pi\u00f9 curioso che cauto"
-    ],
-    "index": 527
-  },
-  {
-    "time": "74:47",
-    "sub": [
-      "e finora mi \u00e8 andata molto bene.",
-      "Allora, ci vogliamo provare?"
-    ],
-    "index": 528
-  },
-  {
-    "time": "75:46",
-    "sub": [
-      "Allora come si sente?"
-    ],
-    "index": 529
-  },
-  {
-    "time": "75:49",
-    "sub": [
-      "Come un mostro."
-    ],
-    "index": 530
-  },
-  {
-    "time": "76:11",
-    "sub": [
-      "Okay. Sul lettino."
-    ],
-    "index": 531
-  },
-  {
-    "time": "76:13",
-    "sub": [
-      "Queste ti proteggeranno da te stesso",
-      "se avrai una reazione forte."
-    ],
-    "index": 532
-  },
-  {
-    "time": "76:20",
-    "sub": [
-      "Me lo dirai dopo se pensi che sia stata forte."
-    ],
-    "index": 533
-  },
-  {
-    "time": "76:27",
-    "sub": [
-      "Oh, andiamo! Stupidi studentelli."
-    ],
-    "index": 534
-  },
-  {
-    "time": "76:36",
+    "index": 541,
     "sub": [
       "Okay."
     ],
-    "index": 535
+    "time": "73:15"
   },
   {
-    "time": "76:38",
+    "index": 542,
     "sub": [
-      "Tu, tu e tu."
+      "Excuse me. Dr Sterns?"
     ],
-    "index": 536
+    "time": "73:24"
   },
   {
-    "time": "76:41",
+    "index": 543,
     "sub": [
-      "Questa sar\u00e0 in qualche modo",
-      "una sensazione insolita."
+      "Yes.",
+      "I'm sorry to bother you. I'm Elizabeth Ross."
     ],
-    "index": 537
+    "time": "73:26"
   },
   {
-    "time": "76:47",
+    "index": 544,
     "sub": [
-      "Abbiamo cominciato."
+      "Oh! Dr Ross!"
     ],
-    "index": 538
+    "time": "73:29"
   },
   {
-    "time": "76:51",
+    "index": 545,
     "sub": [
-      "La macchina della dialisi",
-      "mischier\u00e0 l'antidoto con il tuo sangue,"
+      "I have someone who'd like to meet you.",
+      "Okay."
     ],
-    "index": 539
+    "time": "73:31"
   },
   {
-    "time": "76:54",
+    "index": 546,
     "sub": [
-      "ma l'antidoto funzioner\u00e0 solo",
-      "una volta raggiunta la reazione completa."
+      "It's Mr Blue, isn't it?"
     ],
-    "index": 540
+    "time": "73:37"
   },
   {
-    "time": "76:58",
+    "index": 547,
     "sub": [
-      "Rilassati."
+      "Mr Green?"
     ],
-    "index": 541
+    "time": "73:40"
   },
   {
-    "time": "77:00",
+    "index": 548,
     "sub": [
-      "Bene. Stiamo iniettando il fluido."
+      "I got to tell you,",
+      "I've been wondering if you were even real."
     ],
-    "index": 542
+    "time": "73:44"
   },
   {
-    "time": "77:07",
+    "index": 549,
     "sub": [
-      "Ecco fatto."
+      "And if you were, what would it look like?"
     ],
-    "index": 543
+    "time": "73:48"
   },
   {
-    "time": "77:18",
+    "index": 550,
     "sub": [
-      "Allora, sei pronto per la scarica?"
+      "A person with that much",
+      "power lurking in him."
     ],
-    "index": 544
+    "time": "73:49"
   },
   {
-    "time": "77:23",
+    "index": 551,
     "sub": [
-      "Io toglierei le mani."
+      "Nothing could have surprised me more"
     ],
-    "index": 545
+    "time": "73:54"
   },
   {
-    "time": "77:45",
+    "index": 552,
     "sub": [
-      "Oh, mio Dio!"
+      "than this unassuming man",
+      "shaking my hand."
     ],
-    "index": 546
+    "time": "73:56"
   },
   {
-    "time": "78:01",
+    "index": 553,
     "sub": [
-      "Aspetti! Non \u00e8 ancora pronto!"
+      "But, look. We're not strolling",
+      "into the park for a picnic, here."
     ],
-    "index": 547
+    "time": "73:59"
   },
   {
-    "time": "78:14",
+    "index": 554,
     "sub": [
-      "- Ora! Okay, ora!",
-      "- Aspetti."
+      "Even if everything goes perfectly,"
     ],
-    "index": 548
+    "time": "74:02"
   },
   {
-    "time": "78:16",
+    "index": 555,
     "sub": [
-      "Lo faccia ora! Ora!"
+      "if we induce an episode,",
+      "if we get the dosage exactly right,"
     ],
-    "index": 549
+    "time": "74:03"
   },
   {
-    "time": "78:26",
+    "index": 556,
     "sub": [
-      "Bruce! Bruce, guardami negli occhi."
+      "is that going to be a lasting cure"
     ],
-    "index": 550
+    "time": "74:08"
   },
   {
-    "time": "78:29",
+    "index": 557,
     "sub": [
-      "Resta con me. L'antidoto, Ora!",
-      "Sterns, lo faccia adesso!"
+      "or just some antidote to suppress",
+      "that specific flareup?"
     ],
-    "index": 551
+    "time": "74:10"
   },
   {
-    "time": "78:35",
+    "index": 558,
     "sub": [
-      "Bruce, guardami. Guardami negli occhi."
+      "I don't know."
     ],
-    "index": 552
+    "time": "74:16"
   },
   {
-    "time": "78:39",
+    "index": 559,
     "sub": [
-      "Non riesco a crederci!"
+      "What I'm saying is that if we overshoot this",
+      "by even the smallest integer"
     ],
-    "index": 553
+    "time": "74:18"
   },
   {
-    "time": "79:02",
+    "index": 560,
+    "sub": [
+      "we're dealing with concentrations",
+      "with extraordinary levels of toxicity."
+    ],
+    "time": "74:24"
+  },
+  {
+    "index": 561,
+    "sub": [
+      "You mean it could kill him.",
+      "Kill him? Yeah. I should say so."
+    ],
+    "time": "74:29"
+  },
+  {
+    "index": 562,
+    "sub": [
+      "You should know that there's",
+      "a flip side to this, too."
+    ],
+    "time": "74:35"
+  },
+  {
+    "index": 563,
+    "sub": [
+      "If we miss on the low side,",
+      "if we induce me and it fails,"
+    ],
+    "time": "74:37"
+  },
+  {
+    "index": 564,
+    "sub": [
+      "this will be very dangerous for you."
+    ],
+    "time": "74:41"
+  },
+  {
+    "index": 565,
+    "sub": [
+      "Look. I've always been",
+      "more curious than cautious,"
+    ],
+    "time": "74:45"
+  },
+  {
+    "index": 566,
+    "sub": [
+      "and that's served me pretty well.",
+      "So, are we going to do this?"
+    ],
+    "time": "74:49"
+  },
+  {
+    "index": 567,
+    "sub": [
+      "How you feeling, man?"
+    ],
+    "time": "75:48"
+  },
+  {
+    "index": 568,
+    "sub": [
+      "Like a monster."
+    ],
+    "time": "75:52"
+  },
+  {
+    "index": 569,
+    "sub": [
+      "Okay. On the table."
+    ],
+    "time": "76:13"
+  },
+  {
+    "index": 570,
+    "sub": [
+      "These will protect you from yourself",
+      "if you have a strong reaction."
+    ],
+    "time": "76:16"
+  },
+  {
+    "index": 571,
+    "sub": [
+      "You can tell me later",
+      "if you thought it was strong."
+    ],
+    "time": "76:22"
+  },
+  {
+    "index": 572,
+    "sub": [
+      "Oh, come on! Stupid graduate students."
+    ],
+    "time": "76:30"
+  },
+  {
+    "index": 573,
+    "sub": [
+      "Okay..."
+    ],
+    "time": "76:39"
+  },
+  {
+    "index": 574,
+    "sub": [
+      "You, you, you."
+    ],
+    "time": "76:40"
+  },
+  {
+    "index": 575,
+    "sub": [
+      "This will be a somewhat novel sensation."
+    ],
+    "time": "76:43"
+  },
+  {
+    "index": 577,
+    "sub": [
+      "We have begun."
+    ],
+    "time": "76:50"
+  },
+  {
+    "index": 578,
+    "sub": [
+      "The dialysis machine will mix the antidote",
+      "with your blood."
+    ],
+    "time": "76:53"
+  },
+  {
+    "index": 579,
+    "sub": [
+      "Except the antidote will only take hold",
+      "once we've achieved a full reaction."
+    ],
+    "time": "76:56"
+  },
+  {
+    "index": 580,
+    "sub": [
+      "Just relax."
+    ],
+    "time": "77:01"
+  },
+  {
+    "index": 581,
+    "sub": [
+      "Okay. We are comprehensive."
+    ],
+    "time": "77:02"
+  },
+  {
+    "index": 582,
+    "sub": [
+      "Here you go."
+    ],
+    "time": "77:09"
+  },
+  {
+    "index": 583,
+    "sub": [
+      "All right. We set to pop?"
+    ],
+    "time": "77:20"
+  },
+  {
+    "index": 584,
+    "sub": [
+      "I'd take your hands off him."
+    ],
+    "time": "77:25"
+  },
+  {
+    "index": 586,
+    "sub": [
+      "Oh, my God!"
+    ],
+    "time": "77:47"
+  },
+  {
+    "index": 589,
+    "sub": [
+      "Wait, wait! There's more! Wait!"
+    ],
+    "time": "78:03"
+  },
+  {
+    "index": 590,
+    "sub": [
+      "Now. Okay, now!",
+      "STERNS: Wait."
+    ],
+    "time": "78:16"
+  },
+  {
+    "index": 591,
+    "sub": [
+      "Now, do it! Do it!"
+    ],
+    "time": "78:19"
+  },
+  {
+    "index": 592,
+    "sub": [
+      "Bruce! Bruce, look at me."
+    ],
+    "time": "78:29"
+  },
+  {
+    "index": 593,
+    "sub": [
+      "Stay with me. The antidote, now!",
+      "Sterns, do it now!"
+    ],
+    "time": "78:31"
+  },
+  {
+    "index": 594,
+    "sub": [
+      "Bruce, look at me. Look in my eyes.",
+      "Please, look in my eyes."
+    ],
+    "time": "78:37"
+  },
+  {
+    "index": 596,
+    "sub": [
+      "Oh, you've got to be kidding me!"
+    ],
+    "time": "78:42"
+  },
+  {
+    "index": 598,
     "sub": [
       "Bruce."
     ],
-    "index": 554
+    "time": "79:05"
   },
   {
-    "time": "79:03",
+    "index": 599,
     "sub": [
-      "Oh, mio Dio!"
+      "Oh, my God."
     ],
-    "index": 555
+    "time": "79:06"
   },
   {
-    "time": "79:16",
+    "index": 600,
     "sub": [
-      "Bruce? Bruce, riesci a sentirmi?"
+      "Bruce? Bruce, can you hear me?"
     ],
-    "index": 556
+    "time": "79:19"
   },
   {
-    "time": "79:23",
+    "index": 601,
     "sub": [
       "Bruce?"
     ],
-    "index": 557
+    "time": "79:26"
   },
   {
-    "time": "79:33",
+    "index": 603,
     "sub": [
-      "\u00c8 tutto okay. Tu stai bene."
+      "It's okay. You're okay. You're okay."
     ],
-    "index": 558
+    "time": "79:36"
   },
   {
-    "time": "79:40",
+    "index": 604,
     "sub": [
-      "Ce l'hai fatta!"
+      "You did it."
     ],
-    "index": 559
+    "time": "79:42"
   },
   {
-    "time": "79:42",
+    "index": 605,
     "sub": [
-      "Sta bene. \u00c8 fantastico."
+      "He's fine. This is fantastic."
     ],
-    "index": 560
+    "time": "79:44"
   },
   {
-    "time": "79:44",
+    "index": 606,
     "sub": [
-      "\u00c8 tutto finito."
+      "BETTY: It's over."
     ],
-    "index": 561
+    "time": "79:47"
   },
   {
-    "time": "79:47",
+    "index": 607,
     "sub": [
-      "Ciao."
+      "Hi."
     ],
-    "index": 562
+    "time": "79:49"
   },
   {
-    "time": "79:48",
+    "index": 608,
     "sub": [
-      "Ciao."
+      "Hi."
     ],
-    "index": 563
+    "time": "79:50"
   },
   {
-    "time": "79:58",
+    "index": 609,
     "sub": [
-      "Questa \u00e8 stata la cosa pi\u00f9 straordinaria",
-      "che abbia mai visto in tutta la mia vita!"
+      "That was the most extraordinary thing",
+      "I have seen in my entire life!"
     ],
-    "index": 564
+    "time": "80:00"
   },
   {
-    "time": "80:04",
+    "index": 610,
     "sub": [
-      "Senta, la smetta, la prego."
+      "Okay, you know what? Stop, please."
     ],
-    "index": 565
+    "time": "80:06"
   },
   {
-    "time": "80:05",
+    "index": 611,
     "sub": [
-      "Dobbiamo esaminare",
-      "quanto \u00e8 successo l\u00e0 dentro."
+      "We need to go back and talk",
+      "about what just happened in there."
     ],
-    "index": 566
+    "time": "80:08"
   },
   {
-    "time": "80:08",
+    "index": 612,
     "sub": [
-      "Assolutamente s\u00ec. L'impulso gamma",
-      "\u00e8 iniziato a livello della amigdala."
+      "Absolutely. Okay. The gamma pulse",
+      "came from the amygdala."
     ],
-    "index": 567
+    "time": "80:10"
   },
   {
-    "time": "80:12",
+    "index": 613,
     "sub": [
-      "- La sequenza primer della dott.ssa Ross...",
-      "- Stai bene?"
+      "I think Dr Ross's primer...",
+      "Are you okay?"
     ],
-    "index": 568
+    "time": "80:14"
   },
   {
-    "time": "80:13",
+    "index": 614,
     "sub": [
-      "...lascia che le cellule assorbano l'energia,",
-      "ma poi l'effetto svanisce."
+      "...lets the cells absorb the energy",
+      "temporarily, and then it abates."
     ],
-    "index": 569
+    "time": "80:16"
   },
   {
-    "time": "80:17",
+    "index": 615,
     "sub": [
-      "Ecco perch\u00e9 non sei morto",
-      "per le radiazioni anni fa!"
+      "That's why you didn't die",
+      "of radiation sickness years ago!"
     ],
-    "index": 570
+    "time": "80:19"
   },
   {
-    "time": "80:20",
+    "index": 616,
     "sub": [
-      "Adesso, o abbiamo neutralizzato",
-      "tali cellule per sempre"
+      "Now, maybe we've neutralised",
+      "those cells permanently,"
     ],
-    "index": 571
+    "time": "80:22"
   },
   {
-    "time": "80:22",
+    "index": 617,
     "sub": [
-      "o abbiamo solo soppresso questo episodio."
+      "or maybe we just suppressed that event."
     ],
-    "index": 572
+    "time": "80:25"
   },
   {
-    "time": "80:24",
+    "index": 618,
     "sub": [
-      "Questo \u00e8 pi\u00f9 probabile,",
-      "ma \u00e8 difficile saperlo"
+      "I'm inclined to think the latter,",
+      "but it's hard to know"
     ],
-    "index": 573
+    "time": "80:27"
   },
   {
-    "time": "80:27",
+    "index": 619,
     "sub": [
-      "perch\u00e9 nessuna cavia \u00e8 sopravvissuta."
+      "because none of our",
+      "test subjects ever survived."
     ],
-    "index": 574
+    "time": "80:29"
   },
   {
-    "time": "80:29",
+    "index": 620,
     "sub": [
-      "- Non gli era stato inserito il primer!",
-      "- Aspetta."
+      "Of course, they weren't getting the primer!",
+      "Wait, wait."
     ],
-    "index": 575
+    "time": "80:31"
   },
   {
-    "time": "80:30",
+    "index": 621,
     "sub": [
-      "- Cos'hai detto?",
-      "- Non gli era stato"
+      "Wait, what did you just say?",
+      "They weren't getting"
     ],
-    "index": 576
+    "time": "80:33"
   },
   {
-    "time": "80:32",
+    "index": 622,
     "sub": [
-      "- inoculato il primer della miostatina...",
-      "- No. Cavie?"
+      "the myostatin primer...",
+      "No, no, no. Test subjects?"
     ],
-    "index": 577
+    "time": "80:34"
   },
   {
-    "time": "80:36",
+    "index": 623,
     "sub": [
-      "Quali cavie?"
+      "What test subjects?"
     ],
-    "index": 578
+    "time": "80:38"
   },
   {
-    "time": "80:38",
+    "index": 624,
     "sub": [
-      "Venite con me."
+      "Come with me."
     ],
-    "index": 579
+    "time": "80:40"
   },
   {
-    "time": "80:56",
+    "index": 625,
     "sub": [
-      "- Com'\u00e8 il livello di attivit\u00e0?",
-      "- I tiratori scelti coprono il settore Alfa."
+      "SPARR: What's the activity level?",
+      "Snipers are covering Alpha sector."
     ],
-    "index": 580
+    "time": "80:58"
   },
   {
-    "time": "81:01",
+    "index": 626,
     "sub": [
-      "Abbiamo iniziato con topolini e ratti,"
+      "STERNS ON RADIO:",
+      "We started on rats and mice,"
     ],
-    "index": 581
+    "time": "81:03"
   },
   {
-    "time": "81:02",
+    "index": 627,
     "sub": [
-      "ma friggevano letteralmente,",
-      "cos\u00ec abbiamo usato cavie pi\u00f9 grandi."
+      "but it just completely fried them,",
+      "so we had to go bigger."
     ],
-    "index": 582
+    "time": "81:05"
   },
   {
-    "time": "81:05",
+    "index": 628,
     "sub": [
-      "Non sappiamo se siano pi\u00f9 tossici",
-      "i raggi gamma o il tuo sangue."
+      "And we still don't know which is more toxic,",
+      "the gamma or your blood."
     ],
-    "index": 583
+    "time": "81:08"
   },
   {
-    "time": "81:08",
+    "index": 629,
     "sub": [
-      "- Che significa, il mio sangue?",
-      "- Bruce, questo \u00e8 tutto tuo."
+      "What do you mean, my blood?",
+      "Bruce, this is all you."
     ],
-    "index": 584
+    "time": "81:11"
   },
   {
-    "time": "81:13",
+    "index": 630,
     "sub": [
-      "Non me ne hai mandato molto,",
-      "cos\u00ec ho dovuto riprodurne altro."
+      "You didn't send me much to work with,",
+      "so I had to concentrate it and make more."
     ],
-    "index": 585
+    "time": "81:15"
   },
   {
-    "time": "81:17",
+    "index": 631,
     "sub": [
-      "Con una sperimentazione pi\u00f9 vasta,",
-      "non c'\u00e8 limite a ci\u00f2 che potremo fare."
+      "With a little more trial and error,",
+      "there's no end to what we can do!"
     ],
-    "index": 586
+    "time": "81:19"
   },
   {
-    "time": "81:20",
+    "index": 632,
     "sub": [
-      "Questo pu\u00f2 essere un potenziale Olimpo!"
+      "This is potentially Olympian!"
     ],
-    "index": 587
+    "time": "81:23"
   },
   {
-    "time": "81:24",
+    "index": 633,
     "sub": [
-      "Questa tecnologia gamma",
-      "ha applicazioni illimitate."
+      "This gamma technology",
+      "has limitless applications."
     ],
-    "index": 588
+    "time": "81:27"
   },
   {
-    "time": "81:28",
+    "index": 634,
     "sub": [
-      "Scopriremo centinaia di cure."
+      "We'll unlock hundreds of cures."
     ],
-    "index": 589
+    "time": "81:30"
   },
   {
-    "time": "81:30",
+    "index": 635,
     "sub": [
-      "Renderemo gli esseri umani",
-      "immuni alle malattie!"
+      "We will make humans",
+      "impervious to disease!"
     ],
-    "index": 590
+    "time": "81:32"
   },
   {
-    "time": "81:47",
+    "index": 636,
     "sub": [
-      "No, dobbiamo distruggerli."
+      "No, no, we've got to destroy it."
     ],
-    "index": 591
+    "time": "81:50"
   },
   {
-    "time": "81:49",
+    "index": 637,
     "sub": [
-      "- Distruggere cosa?",
-      "- Tutto."
+      "Wait, what?",
+      "All of it."
     ],
-    "index": 592
+    "time": "81:52"
   },
   {
-    "time": "81:51",
+    "index": 638,
     "sub": [
-      "Stanotte inceneriremo tutto."
+      "Tonight. We're gonna incinerate it."
     ],
-    "index": 593
+    "time": "81:54"
   },
   {
-    "time": "81:53",
+    "index": 639,
     "sub": [
-      "- Questi sono tutti i campioni?",
-      "- Che cosa?"
+      "Is this the whole supply?",
+      "What..."
     ],
-    "index": 594
+    "time": "81:55"
   },
   {
-    "time": "81:55",
+    "index": 640,
     "sub": [
-      "Potremmo avere il Nobel!"
+      "We could get the Nobel for this!"
     ],
-    "index": 595
+    "time": "81:58"
   },
   {
-    "time": "81:57",
+    "index": 641,
     "sub": [
-      "Non capisci il potere di questa cosa."
+      "You don't understand",
+      "the power of this thing."
     ],
-    "index": 596
+    "time": "81:59"
   },
   {
-    "time": "81:59",
+    "index": 642,
     "sub": [
-      "Lui \u00e8 troppo pericoloso.",
-      "Non pu\u00f2 essere controllato."
+      "It is too dangerous. It cannot be controlled."
     ],
-    "index": 597
+    "time": "82:01"
   },
   {
-    "time": "82:02",
+    "index": 643,
     "sub": [
-      "A tua discrezione, tiratore."
+      "At your discretion, shooter."
     ],
-    "index": 598
+    "time": "82:05"
   },
   {
-    "time": "82:04",
+    "index": 644,
     "sub": [
-      "- ...tutti e tre! Questo \u00e8 il fuoco di Prometeo!",
-      "- \u00c8 troppo..."
+      "STERNS ON RADIO: Three of us!",
+      "This is Promethean fire!"
     ],
-    "index": 599
+    "time": "82:06"
   },
   {
-    "time": "82:07",
+    "index": 645,
     "sub": [
-      "Non ancora."
+      "BRUCE ON RADIO: It's just..."
     ],
-    "index": 600
+    "time": "82:08"
   },
   {
-    "time": "82:11",
+    "index": 646,
     "sub": [
-      "Blonsky sta entrando."
+      "SOLDIER ON RADIO: No shot."
     ],
-    "index": 601
+    "time": "82:09"
   },
   {
-    "time": "82:15",
+    "index": 647,
     "sub": [
-      "Blonsky, si fermi. C'\u00e8 mia figlia l\u00e0 dentro!"
+      "Blonsky's going in."
     ],
-    "index": 602
+    "time": "82:14"
   },
   {
-    "time": "82:21",
+    "index": 648,
     "sub": [
-      "Ora abbiamo l'antidoto."
+      "GENERAL: Blonsky, stand down.",
+      "My daughter's in there!"
     ],
-    "index": 603
+    "time": "82:18"
   },
   {
-    "time": "82:22",
+    "index": 649,
     "sub": [
-      "Loro non vogliono l'antidoto!",
-      "Vogliono farne un'arma!"
+      "We have the antidote now."
     ],
-    "index": 604
+    "time": "82:23"
   },
   {
-    "time": "82:32",
+    "index": 650,
     "sub": [
-      "Se glielo lasciamo, non lo riavremo mai."
+      "They don't want the antidote!",
+      "They want to make it a weapon!"
     ],
-    "index": 605
+    "time": "82:24"
   },
   {
-    "time": "82:34",
+    "index": 652,
     "sub": [
-      "Non hai idea di quanto sia potente."
+      "And if we let it go, we will never get it back."
     ],
-    "index": 606
+    "time": "82:34"
   },
   {
-    "time": "82:36",
+    "index": 653,
     "sub": [
-      "Io detesto il governo come tutti,"
+      "You don't know how powerful this thing is."
     ],
-    "index": 607
+    "time": "82:36"
   },
   {
-    "time": "82:38",
+    "index": 654,
     "sub": [
-      "ma tu sei un po' paranoico, non credi?"
+      "I hate the government",
+      "just as much as anyone,"
     ],
-    "index": 608
+    "time": "82:38"
   },
   {
-    "time": "82:48",
+    "index": 655,
+    "sub": [
+      "but you're being a little paranoid,",
+      "don't you think?"
+    ],
+    "time": "82:40"
+  },
+  {
+    "index": 657,
     "sub": [
       "Bruce! Bruce!"
     ],
-    "index": 609
+    "time": "82:50"
   },
   {
-    "time": "82:51",
+    "index": 658,
     "sub": [
-      "Scappa."
+      "Get out."
     ],
-    "index": 610
+    "time": "82:53"
   },
   {
-    "time": "82:55",
+    "index": 660,
     "sub": [
-      "Dov'\u00e8? Andiamo, dov'\u00e8?"
+      "Where is it? Come on, where is it?"
     ],
-    "index": 611
+    "time": "82:58"
   },
   {
-    "time": "83:02",
+    "index": 663,
     "sub": [
-      "Voglio vederlo."
+      "Show him to me."
     ],
-    "index": 612
+    "time": "83:05"
   },
   {
-    "time": "83:06",
+    "index": 664,
     "sub": [
       "Blonsky!"
     ],
-    "index": 613
+    "time": "83:08"
   },
   {
-    "time": "83:15",
+    "index": 666,
     "sub": [
-      "Signorina!"
+      "SOLDIER: Miss!"
     ],
-    "index": 614
+    "time": "83:18"
   },
   {
-    "time": "83:18",
+    "index": 667,
     "sub": [
-      "Prenda questa."
+      "Take this."
     ],
-    "index": 615
+    "time": "83:20"
   },
   {
-    "time": "83:23",
+    "index": 668,
     "sub": [
-      "Se me l'hai portato via, ti chiudo in un buco",
-      "per il resto della tua vita."
+      "If you took it from me, I'm gonna",
+      "put you in a hole for the rest of your life."
     ],
-    "index": 616
+    "time": "83:25"
   },
   {
-    "time": "83:33",
+    "index": 669,
     "sub": [
       "Betty."
     ],
-    "index": 617
+    "time": "83:35"
   },
   {
-    "time": "83:36",
+    "index": 670,
     "sub": [
-      "Non ti perdoner\u00f2 mai",
-      "per quello che gli hai fatto."
+      "I will never forgive what you've done to him."
     ],
-    "index": 618
+    "time": "83:39"
   },
   {
-    "time": "83:39",
+    "index": 671,
     "sub": [
-      "\u00c8 un ricercato."
+      "He's a fugitive."
     ],
-    "index": 619
+    "time": "83:42"
   },
   {
-    "time": "83:41",
+    "index": 672,
     "sub": [
-      "Tu ne hai fatto un ricercato"
+      "You made him a fugitive"
     ],
-    "index": 620
+    "time": "83:43"
   },
   {
-    "time": "83:43",
+    "index": 673,
     "sub": [
-      "per nascondere i tuoi fallimenti",
-      "e difendere la tua carriera."
+      "to cover your failures",
+      "and to protect your career."
     ],
-    "index": 621
+    "time": "83:45"
   },
   {
-    "time": "83:47",
+    "index": 674,
     "sub": [
-      "Non parlarmi mai pi\u00f9 come a una figlia."
+      "Don't ever speak to me",
+      "as your daughter again."
     ],
-    "index": 622
+    "time": "83:49"
   },
   {
-    "time": "83:52",
+    "index": 675,
     "sub": [
-      "\u00c8 soltanto perch\u00e9 sei mia figlia",
-      "che non hai le manette anche tu."
+      "It's only because you're my daughter",
+      "that you're not in handcuffs, too."
     ],
-    "index": 623
+    "time": "83:55"
   },
   {
-    "time": "84:00",
+    "index": 676,
     "sub": [
-      "Vuole dire che pu\u00f2 crearne altri come lui?"
+      "SPARR: Are you telling me",
+      "you can make more like him?"
     ],
-    "index": 624
+    "time": "84:03"
   },
   {
-    "time": "84:02",
+    "index": 677,
     "sub": [
-      "No! Non ancora. Ho qualche elemento,",
-      "ma non posso mettere insieme"
+      "No! Not yet. I sorted out a few pieces,",
+      "but it's not like I can put together"
     ],
-    "index": 625
+    "time": "84:04"
   },
   {
-    "time": "84:07",
+    "index": 678,
     "sub": [
-      "lo stesso pupazzo al pistacchio,",
-      "se mi sta chiedendo questo."
+      "the same Humpty Dumpty,",
+      "if that's what you're asking."
     ],
-    "index": 626
+    "time": "84:09"
   },
   {
-    "time": "84:10",
+    "index": 679,
     "sub": [
-      "Lui \u00e8 stato un incidente casuale!",
-      "L'obiettivo \u00e8 farlo meglio!"
+      "He was a freak accident!",
+      "The goal is to do it better!"
     ],
-    "index": 627
+    "time": "84:13"
   },
   {
-    "time": "84:14",
+    "index": 680,
     "sub": [
-      "Quindi Banner \u00e8 l'unico..."
+      "So Banner's the only..."
     ],
-    "index": 628
+    "time": "84:16"
   },
   {
-    "time": "84:20",
+    "index": 681,
     "sub": [
-      "- \u00c8 solo una rompipalle.",
-      "- Perch\u00e9 hai la mano cos\u00ec pesante?"
+      "She's an annoying bitch.",
+      "Why are you always hitting people?"
     ],
-    "index": 629
+    "time": "84:22"
   },
   {
-    "time": "84:27",
+    "index": 682,
     "sub": [
-      "Se \u00e8 lecito, posso sapere che cosa ho fatto",
-      "per meritare questa aggressione?"
+      "Now what possibly could I have done",
+      "to deserve such aggression?"
     ],
-    "index": 630
+    "time": "84:29"
   },
   {
-    "time": "84:32",
+    "index": 683,
     "sub": [
-      "Non \u00e8 per quello che hai fatto,",
-      "ma per quello che farai."
+      "It's not what you've done.",
+      "It's what you're gonna do."
     ],
-    "index": 631
+    "time": "84:34"
   },
   {
-    "time": "84:36",
+    "index": 684,
     "sub": [
-      "Voglio quello che hai tirato fuori da Banner.",
-      "Voglio quello."
+      "I want what you got out of Banner.",
+      "I want that."
     ],
-    "index": 632
+    "time": "84:38"
   },
   {
-    "time": "84:42",
+    "index": 685,
     "sub": [
-      "Sembra che tu ne abbia gi\u00e0",
-      "un po' dentro, \u00e8 cos\u00ec?"
+      "You look like you've got a little",
+      "something in you already, don't you?"
     ],
-    "index": 633
+    "time": "84:44"
   },
   {
-    "time": "84:47",
+    "index": 686,
     "sub": [
-      "Ne voglio di pi\u00f9.",
-      "Hai visto come diventa, vero?"
+      "I want more.",
+      "You've seen what he becomes, right?"
     ],
-    "index": 634
+    "time": "84:49"
   },
   {
-    "time": "84:51",
+    "index": 687,
     "sub": [
-      "L'ho visto."
+      "I have."
     ],
-    "index": 635
+    "time": "84:54"
   },
   {
-    "time": "84:53",
+    "index": 688,
     "sub": [
-      "Ed \u00e8 bellissimo."
+      "And it's beautiful."
     ],
-    "index": 636
+    "time": "84:56"
   },
   {
-    "time": "84:56",
+    "index": 689,
     "sub": [
-      "Come un dio."
+      "Godlike."
     ],
-    "index": 637
+    "time": "84:58"
   },
   {
-    "time": "84:57",
+    "index": 690,
     "sub": [
-      "Be', io voglio quello."
+      "Well, I want that."
     ],
-    "index": 638
+    "time": "85:00"
   },
   {
-    "time": "85:01",
+    "index": 691,
     "sub": [
-      "Ne ho bisogno. Fammi cos\u00ec."
+      "I need that. Make me that."
     ],
-    "index": 639
+    "time": "85:03"
   },
   {
-    "time": "85:04",
+    "index": 692,
     "sub": [
-      "Non so che cosa hai gi\u00e0 dentro di te."
+      "I don't know what you've got",
+      "inside you already."
     ],
-    "index": 640
+    "time": "85:06"
   },
   {
-    "time": "85:07",
+    "index": 693,
     "sub": [
-      "La mistura potrebbe creare"
+      "The mix could be"
     ],
-    "index": 641
+    "time": "85:10"
   },
   {
-    "time": "85:09",
+    "index": 694,
     "sub": [
-      "un abominio."
+      "an abomination."
     ],
-    "index": 642
+    "time": "85:12"
   },
   {
-    "time": "85:15",
+    "index": 695,
     "sub": [
-      "Non ho detto di non volerlo fare."
+      "I didn't say I was unwilling."
     ],
-    "index": 643
+    "time": "85:17"
   },
   {
-    "time": "85:18",
+    "index": 696,
     "sub": [
-      "Mi serve solo il consenso informato"
+      "I just need informed consent."
     ],
-    "index": 644
+    "time": "85:20"
   },
   {
-    "time": "85:24",
+    "index": 697,
     "sub": [
-      "e tu me lo hai appena dato."
+      "And you've given it."
     ],
-    "index": 645
+    "time": "85:27"
   },
   {
-    "time": "86:07",
+    "index": 698,
     "sub": [
-      "\u00c8 questo che tentavo di spiegarti."
+      "This is what I was trying to explain."
     ],
-    "index": 646
+    "time": "86:09"
   },
   {
-    "time": "86:12",
+    "index": 699,
     "sub": [
-      "Non so cosa tu abbia ingurgitato,"
+      "I don't know what you've been",
+      "ladling into yourself."
     ],
-    "index": 647
+    "time": "86:14"
   },
   {
-    "time": "86:17",
+    "index": 700,
     "sub": [
-      "ma ha funzionato alla grande."
+      "But clearly it worked."
     ],
-    "index": 648
+    "time": "86:19"
   },
   {
-    "time": "86:19",
+    "index": 701,
     "sub": [
-      "\u00c8 probabile che tu non stia capendo",
-      "una parola di quello che dico,"
+      "Let's assume you don't understand",
+      "a word I'm saying,"
     ],
-    "index": 649
+    "time": "86:21"
   },
   {
-    "time": "86:22",
+    "index": 702,
     "sub": [
-      "ma se ti rimetti sul lettino"
+      "but if you'll just get back on the table,"
     ],
-    "index": 650
+    "time": "86:25"
   },
   {
-    "time": "86:27",
+    "index": 703,
     "sub": [
-      "potrei trovare un rimedio."
+      "I can fix this."
     ],
-    "index": 651
+    "time": "86:30"
   },
   {
-    "time": "86:45",
+    "index": 706,
     "sub": [
-      "- Sparagli!",
-      "- Ehi!"
+      "SOLDIER 1: Shoot it!",
+      "SOLDIER 2: Hey!"
     ],
-    "index": 652
+    "time": "86:47"
   },
   {
-    "time": "86:47",
-    "sub": [
-      "No!"
-    ],
-    "index": 653
-  },
-  {
-    "time": "86:58",
-    "sub": [
-      "Delta 4 a Leader."
-    ],
-    "index": 654
-  },
-  {
-    "time": "87:00",
-    "sub": [
-      "Hanno colpito due dei miei uomini."
-    ],
-    "index": 655
-  },
-  {
-    "time": "87:02",
-    "sub": [
-      "Blonsky e il Maggiore sono ancora dentro!"
-    ],
-    "index": 656
-  },
-  {
-    "time": "87:07",
-    "sub": [
-      "Andiamo! Vai!"
-    ],
-    "index": 657
-  },
-  {
-    "time": "87:18",
-    "sub": [
-      "\u00c8 laggi\u00f9!"
-    ],
-    "index": 658
-  },
-  {
-    "time": "87:21",
-    "sub": [
-      "Lanciale!"
-    ],
-    "index": 659
-  },
-  {
-    "time": "87:22",
-    "sub": [
-      "- Cos'\u00e8 quella cosa?",
-      "- Spara!"
-    ],
-    "index": 660
-  },
-  {
-    "time": "87:34",
-    "sub": [
-      "Oh, cavolo! Okay. Tu guida!",
-      "Andiamo! Muoviti!"
-    ],
-    "index": 661
-  },
-  {
-    "time": "87:38",
-    "sub": [
-      "- Delta 4 a Leader!",
-      "- Via, via!"
-    ],
-    "index": 662
-  },
-  {
-    "time": "87:39",
-    "sub": [
-      "\u00c8 successa una cosa pazzesca!"
-    ],
-    "index": 663
-  },
-  {
-    "time": "87:42",
-    "sub": [
-      "Generale, venga a sentire!"
-    ],
-    "index": 664
-  },
-  {
-    "time": "87:44",
-    "sub": [
-      "Hulk \u00e8 in strada! Ripeto, Hulk \u00e8 in strada!"
-    ],
-    "index": 665
-  },
-  {
-    "time": "87:50",
-    "sub": [
-      "\u00c8 impossibile.",
-      "Cerchi di controllarsi, soldato."
-    ],
-    "index": 666
-  },
-  {
-    "time": "87:52",
-    "sub": [
-      "Stia calmo. Qual \u00e8 la sua posizione?"
-    ],
-    "index": 667
-  },
-  {
-    "time": "87:54",
-    "sub": [
-      "121\u00b0 Strada, diretto a nord su Broadway!"
-    ],
-    "index": 668
-  },
-  {
-    "time": "87:57",
-    "sub": [
-      "Torna indietro."
-    ],
-    "index": 669
-  },
-  {
-    "time": "88:06",
-    "sub": [
-      "Stiamo tornando indietro.",
-      "Perch\u00e9 torniamo indietro?"
-    ],
-    "index": 670
-  },
-  {
-    "time": "88:09",
-    "sub": [
-      "Dannazione! Mi faccia vedere che succede!"
-    ],
-    "index": 671
-  },
-  {
-    "time": "88:11",
-    "sub": [
-      "S\u00ec, signore!"
-    ],
-    "index": 672
-  },
-  {
-    "time": "88:14",
-    "sub": [
-      "Cos'\u00e8 quello?"
-    ],
-    "index": 673
-  },
-  {
-    "time": "88:17",
-    "sub": [
-      "Vai, vai!"
-    ],
-    "index": 674
-  },
-  {
-    "time": "88:42",
+    "index": 707,
     "sub": [
       "No!"
     ],
-    "index": 675
+    "time": "86:50"
   },
   {
-    "time": "88:59",
+    "index": 709,
     "sub": [
-      "\u00c8 uno dei suoi?"
+      "SOLDIER 5: Delta 4 to Leader."
     ],
-    "index": 676
+    "time": "87:00"
   },
   {
-    "time": "89:01",
+    "index": 710,
     "sub": [
-      "Oh, mio Dio. Che cosa hai fatto?"
+      "They took out two of our guys,",
+      "two of our guys!"
     ],
-    "index": 677
+    "time": "87:02"
   },
   {
-    "time": "89:06",
+    "index": 711,
     "sub": [
-      "Sparagli! Sparagli!"
+      "Blonsky and the Major are still inside!"
     ],
-    "index": 678
+    "time": "87:04"
   },
   {
-    "time": "89:12",
+    "index": 713,
     "sub": [
-      "Credi che un fucile lo ferir\u00e0?"
+      "Come on! Move, move, move, move!"
     ],
-    "index": 679
+    "time": "87:10"
   },
   {
-    "time": "89:15",
+    "index": 714,
     "sub": [
-      "Andiamo!"
+      "It's over there!"
     ],
-    "index": 680
+    "time": "87:20"
   },
   {
-    "time": "89:20",
+    "index": 715,
     "sub": [
-      "Bene."
+      "SOLDIER 2: Drop them!"
     ],
-    "index": 681
+    "time": "87:23"
   },
   {
-    "time": "89:24",
+    "index": 716,
     "sub": [
-      "Benissimo!"
+      "SOLDIER 3: What is that thing?",
+      "SOLDIER 4: Shoot it!"
     ],
-    "index": 682
+    "time": "87:25"
   },
   {
-    "time": "89:43",
+    "index": 718,
     "sub": [
-      "Si tolga da l\u00ec, soldato!"
+      "Okay. All right! You... You, drive!",
+      "Let's go! Move, move!"
     ],
-    "index": 683
+    "time": "87:36"
   },
   {
-    "time": "89:48",
+    "index": 719,
+    "sub": [
+      "SOLDIER 5: Delta 4 to Leader!",
+      "SOLDIER 6: Go, go, go, go, go!"
+    ],
+    "time": "87:40"
+  },
+  {
+    "index": 720,
+    "sub": [
+      "SOLDIER 5: Something big",
+      "just went off down here!"
+    ],
+    "time": "87:42"
+  },
+  {
+    "index": 721,
+    "sub": [
+      "General, you should hear this!"
+    ],
+    "time": "87:44"
+  },
+  {
+    "index": 722,
+    "sub": [
+      "The Hulk is in the street!",
+      "I repeat, the Hulk is in the street!"
+    ],
+    "time": "87:46"
+  },
+  {
+    "index": 723,
+    "sub": [
+      "That's impossible.",
+      "You get a hold of yourself, young man."
+    ],
+    "time": "87:52"
+  },
+  {
+    "index": 724,
+    "sub": [
+      "You get it together. What is your position?"
+    ],
+    "time": "87:54"
+  },
+  {
+    "index": 725,
+    "sub": [
+      "121st Street, heading north on Broadway!"
+    ],
+    "time": "87:56"
+  },
+  {
+    "index": 726,
+    "sub": [
+      "Turn us around."
+    ],
+    "time": "87:59"
+  },
+  {
+    "index": 727,
+    "sub": [
+      "We're going back. Why are we going back?"
+    ],
+    "time": "88:08"
+  },
+  {
+    "index": 728,
+    "sub": [
+      "Damn it! Give me eyes down there!"
+    ],
+    "time": "88:11"
+  },
+  {
+    "index": 729,
+    "sub": [
+      "Yes, sir!"
+    ],
+    "time": "88:13"
+  },
+  {
+    "index": 730,
+    "sub": [
+      "What the hell was that?"
+    ],
+    "time": "88:17"
+  },
+  {
+    "index": 731,
+    "sub": [
+      "Go, go, go!"
+    ],
+    "time": "88:19"
+  },
+  {
+    "index": 733,
+    "sub": [
+      "No!"
+    ],
+    "time": "88:44"
+  },
+  {
+    "index": 736,
+    "sub": [
+      "One of yours?"
+    ],
+    "time": "89:01"
+  },
+  {
+    "index": 737,
+    "sub": [
+      "Oh, my God. What have you done?"
+    ],
+    "time": "89:03"
+  },
+  {
+    "index": 738,
+    "sub": [
+      "OFFICER: Fire at him, fire at him!"
+    ],
+    "time": "89:08"
+  },
+  {
+    "index": 739,
+    "sub": [
+      "Do you think a rifle's gonna hurt that?"
+    ],
+    "time": "89:15"
+  },
+  {
+    "index": 740,
+    "sub": [
+      "Come on!"
+    ],
+    "time": "89:17"
+  },
+  {
+    "index": 741,
+    "sub": [
+      "Sweet."
+    ],
+    "time": "89:22"
+  },
+  {
+    "index": 743,
+    "sub": [
+      "Booyah!"
+    ],
+    "time": "89:26"
+  },
+  {
+    "index": 746,
+    "sub": [
+      "Get out of there, soldier!"
+    ],
+    "time": "89:45"
+  },
+  {
+    "index": 747,
     "sub": [
       "Stacy!"
     ],
-    "index": 684
+    "time": "89:50"
   },
   {
-    "time": "90:20",
+    "index": 748,
     "sub": [
-      "Voglio un avversario vero!"
+      "Give me a real fight!"
     ],
-    "index": 685
+    "time": "90:22"
   },
   {
-    "time": "90:30",
+    "index": 749,
     "sub": [
-      "Signore?"
+      "Sir?"
     ],
-    "index": 686
+    "time": "90:32"
   },
   {
-    "time": "90:34",
+    "index": 750,
     "sub": [
-      "Signore?"
+      "Sir?"
     ],
-    "index": 687
+    "time": "90:36"
   },
   {
-    "time": "90:36",
+    "index": 751,
     "sub": [
-      "A Harlem con tutte le armi a disposizione."
+      "Tell them to bring everything they've got",
+      "and head for Harlem."
     ],
-    "index": 688
+    "time": "90:39"
   },
   {
-    "time": "90:43",
+    "index": 752,
     "sub": [
-      "Lui vuole me. Dovete riportarmi l\u00e0."
+      "It has to be me.",
+      "You have to take me back there."
     ],
-    "index": 689
+    "time": "90:45"
   },
   {
-    "time": "90:47",
+    "index": 753,
     "sub": [
-      "Che cosa dici?"
+      "What are you saying?"
     ],
-    "index": 690
+    "time": "90:49"
   },
   {
-    "time": "90:48",
+    "index": 754,
     "sub": [
-      "Credi di poterlo controllare?"
+      "You think you can control it?"
     ],
-    "index": 691
+    "time": "90:51"
   },
   {
-    "time": "90:50",
+    "index": 755,
     "sub": [
-      "No, controllarlo no,",
-      "ma spingerlo contro di lui, forse."
+      "No, no, not control it,",
+      "but, I don't know, maybe aim it."
     ],
-    "index": 692
+    "time": "90:52"
   },
   {
-    "time": "90:53",
+    "index": 756,
     "sub": [
-      "E se non ci riesci?"
+      "And what if you can't?"
     ],
-    "index": 693
+    "time": "90:55"
   },
   {
-    "time": "90:56",
+    "index": 757,
     "sub": [
-      "Abbiamo creato noi questo."
+      "We made this thing."
     ],
-    "index": 694
+    "time": "90:58"
   },
   {
-    "time": "90:58",
+    "index": 758,
     "sub": [
-      "Tutti noi."
+      "All of us."
     ],
-    "index": 695
+    "time": "91:00"
   },
   {
-    "time": "91:00",
+    "index": 759,
     "sub": [
-      "La prego."
+      "Please."
     ],
-    "index": 696
+    "time": "91:03"
   },
   {
-    "time": "91:07",
+    "index": 760,
     "sub": [
-      "- Atterra l\u00ec vicino.",
-      "- No. Mantienici in quota."
+      "Land us near it.",
+      "No, no. No, keep us high."
     ],
-    "index": 697
+    "time": "91:09"
   },
   {
-    "time": "91:11",
+    "index": 761,
     "sub": [
-      "Apri il portello posteriore."
+      "Open the back door."
     ],
-    "index": 698
+    "time": "91:13"
   },
   {
-    "time": "91:18",
+    "index": 762,
     "sub": [
-      "Bruce, fermati! Fermo! Ma che vuoi fare?"
+      "Bruce! Bruce, stop!",
+      "Stop! What are you doing?"
     ],
-    "index": 699
+    "time": "91:20"
   },
   {
-    "time": "91:23",
+    "index": 763,
     "sub": [
-      "Pensaci bene!",
-      "Non sai nemmeno se ti trasformerai!"
+      "Think about this!",
+      "You don't even know if you'll change!"
     ],
-    "index": 700
+    "time": "91:25"
   },
   {
-    "time": "91:29",
+    "index": 764,
     "sub": [
-      "Non sei obbligato a farlo!",
-      "Ti prego, questa \u00e8 una follia."
+      "You don't have to do this!",
+      "Please, this is insane!"
     ],
-    "index": 701
+    "time": "91:31"
   },
   {
-    "time": "91:32",
+    "index": 765,
     "sub": [
-      "Betty, devo provarci."
+      "Betty, I've got to try."
     ],
-    "index": 702
+    "time": "91:34"
   },
   {
-    "time": "91:36",
+    "index": 766,
     "sub": [
-      "Mi dispiace."
+      "I'm sorry."
     ],
-    "index": 703
+    "time": "91:38"
   },
   {
-    "time": "92:00",
+    "index": 767,
     "sub": [
-      "Oh, cavolo."
+      "Oh, shit!"
     ],
-    "index": 704
+    "time": "92:02"
   },
   {
-    "time": "92:05",
+    "index": 768,
     "sub": [
-      "- Portala qui!",
-      "- Venga, signorina."
+      "Get her in here!",
+      "Come on, miss."
     ],
-    "index": 705
+    "time": "92:08"
   },
   {
-    "time": "92:26",
+    "index": 770,
     "sub": [
-      "L\u00e0. Betty!"
+      "There. Betty!"
     ],
-    "index": 706
+    "time": "92:28"
   },
   {
-    "time": "92:47",
+    "index": 773,
     "sub": [
       "Hulk!"
     ],
-    "index": 707
+    "time": "92:49"
   },
   {
-    "time": "92:53",
+    "index": 774,
     "sub": [
-      "S\u00ec!"
+      "Yeah!"
     ],
-    "index": 708
+    "time": "92:55"
   },
   {
-    "time": "93:39",
+    "index": 777,
     "sub": [
-      "Forza!"
+      "Come on!"
     ],
-    "index": 709
+    "time": "93:41"
   },
   {
-    "time": "94:13",
+    "index": 778,
     "sub": [
-      "\u00c8 tutto quello che sai fare?"
+      "(INDISTINCT CHATTERING",
+      "ON POLICE RADIO)"
     ],
-    "index": 710
+    "time": "93:44"
   },
   {
-    "time": "94:28",
+    "index": 780,
     "sub": [
-      "Usi quell'affare, soldato! Gli dia una mano!"
+      "Is that all you've got?"
     ],
-    "index": 711
+    "time": "94:15"
   },
   {
-    "time": "94:31",
+    "index": 781,
     "sub": [
-      "A chi?"
+      "Use that thing, soldier! Give him some help!"
     ],
-    "index": 712
+    "time": "94:31"
   },
   {
-    "time": "94:32",
+    "index": 782,
     "sub": [
-      "Aiuti quello verde, porca miseria!",
-      "Quale, se no?"
+      "Which one?"
     ],
-    "index": 713
+    "time": "94:33"
   },
   {
-    "time": "94:35",
+    "index": 783,
     "sub": [
-      "Spezzi in due l'altro!"
+      "Help the green one, damn it!",
+      "Which one do you think?"
     ],
-    "index": 714
+    "time": "94:35"
   },
   {
-    "time": "94:39",
+    "index": 784,
+    "sub": [
+      "Cut the other one in half!"
+    ],
+    "time": "94:37"
+  },
+  {
+    "index": 785,
     "sub": [
       "Ross!"
     ],
-    "index": 715
+    "time": "94:42"
   },
   {
-    "time": "95:05",
+    "index": 786,
     "sub": [
-      "Gli stia addosso!"
+      "Keep it on him!"
     ],
-    "index": 716
+    "time": "95:08"
   },
   {
-    "time": "95:35",
+    "index": 788,
     "sub": [
-      "- Perdo quota! Devo atterrare!",
-      "- Tieniti forte!"
+      "PILOT: Look, I got to put it down!",
+      "GENERAL: Hang on!"
     ],
-    "index": 717
+    "time": "95:38"
   },
   {
-    "time": "96:46",
+    "index": 791,
     "sub": [
-      "Pap\u00e0."
+      "Dad?"
     ],
-    "index": 718
+    "time": "96:48"
   },
   {
-    "time": "96:49",
+    "index": 793,
     "sub": [
-      "Sei ferito? Ti aiuto, aspetta."
+      "Are you hurt? Let me help you."
     ],
-    "index": 719
+    "time": "96:52"
   },
   {
-    "time": "97:00",
+    "index": 794,
     "sub": [
-      "Sto bene. Cerchiamo di uscire."
+      "I'm all right. Just find a way out."
     ],
-    "index": 720
+    "time": "97:02"
   },
   {
-    "time": "97:49",
+    "index": 797,
     "sub": [
-      "Tu non meriti questo potere!",
-      "Ora guardala morire!"
+      "You don't deserve this power!",
+      "Now watch her die!"
     ],
-    "index": 721
+    "time": "97:52"
   },
   {
-    "time": "98:47",
+    "index": 799,
     "sub": [
-      "Attento!"
+      "Look out!"
     ],
-    "index": 722
+    "time": "98:49"
   },
   {
-    "time": "99:19",
+    "index": 800,
     "sub": [
-      "Generale?"
+      "General?"
     ],
-    "index": 723
+    "time": "99:21"
   },
   {
-    "time": "99:27",
+    "index": 801,
     "sub": [
-      "Le tue ultime parole?"
+      "Any last words?"
     ],
-    "index": 724
+    "time": "99:29"
   },
   {
-    "time": "99:32",
+    "index": 802,
     "sub": [
-      "Hulk spacca!"
+      "Hulk smash!"
     ],
-    "index": 725
+    "time": "99:34"
   },
   {
-    "time": "100:23",
+    "index": 804,
     "sub": [
-      "Basta!"
+      "BETTY: Stop!"
     ],
-    "index": 726
+    "time": "100:25"
   },
   {
-    "time": "101:45",
+    "index": 806,
     "sub": [
-      "\u00c8 tutto okay."
+      "It's okay."
     ],
-    "index": 727
+    "time": "101:48"
   },
   {
-    "time": "101:57",
+    "index": 807,
     "sub": [
       "Betty."
     ],
-    "index": 728
+    "time": "101:59"
   },
   {
-    "time": "104:26",
+    "index": 812,
     "sub": [
-      "Ricarica."
+      "GENERAL: Reload."
     ],
-    "index": 729
+    "time": "104:29"
   },
   {
-    "time": "104:35",
+    "index": 813,
     "sub": [
-      "Ricarica."
+      "Reload."
     ],
-    "index": 730
+    "time": "104:38"
   },
   {
-    "time": "104:53",
+    "index": 814,
     "sub": [
-      "L'odore della birra svanita e della sconfitta."
+      "TONY: The smell of stale beer and defeat."
     ],
-    "index": 731
+    "time": "104:55"
   },
   {
-    "time": "104:56",
+    "index": 815,
     "sub": [
-      "Odio dover dire: \"Gliel'avevo detto\","
+      "You know, I hate to say,",
+      "\"I told you so,\" General,"
     ],
-    "index": 732
+    "time": "104:58"
   },
   {
-    "time": "104:58",
+    "index": 816,
     "sub": [
-      "ma il progetto Super Soldato",
-      "venne messo in naftalina per una ragione."
+      "but that Super Soldier programme",
+      "was put on ice for a reason."
     ],
-    "index": 733
+    "time": "105:00"
   },
   {
-    "time": "105:02",
+    "index": 817,
     "sub": [
-      "Ho sempre pensato",
-      "che le armi pesanti fossero pi\u00f9 affidabili."
+      "I've always felt hardware was more reliable."
     ],
-    "index": 734
+    "time": "105:04"
   },
   {
-    "time": "105:05",
+    "index": 818,
     "sub": [
-      "- Stark.",
-      "- Generale."
+      "Stark.",
+      "General."
     ],
-    "index": 735
+    "time": "105:08"
   },
   {
-    "time": "105:10",
+    "index": 819,
     "sub": [
-      "Lei \u00e8 sempre vestito molto bene."
+      "You always wear such nice suits."
     ],
-    "index": 736
+    "time": "105:12"
   },
   {
-    "time": "105:13",
+    "index": 820,
     "sub": [
-      "Touch\u00e9."
+      "Touche."
     ],
-    "index": 737
+    "time": "105:16"
   },
   {
-    "time": "105:16",
+    "index": 821,
     "sub": [
-      "- Ho sentito che ha un insolito problema.",
-      "- Senti chi parla."
+      "I hear you have an unusual problem.",
+      "You should talk."
     ],
-    "index": 738
+    "time": "105:18"
   },
   {
-    "time": "105:19",
+    "index": 822,
     "sub": [
-      "Dovrebbe ascoltare."
+      "You should listen."
     ],
-    "index": 739
+    "time": "105:22"
   },
   {
-    "time": "105:24",
+    "index": 823,
     "sub": [
-      "Se le dicessi che noi stiamo",
-      "mettendo insieme una squadra?"
+      "What if I told you",
+      "we were putting a team together?"
     ],
-    "index": 740
+    "time": "105:26"
   },
   {
-    "time": "105:27",
+    "index": 824,
     "sub": [
-      "Noi chi?"
+      "Who's \"we\"?"
     ],
-    "index": 741
+    "time": "105:29"
   }
 ]

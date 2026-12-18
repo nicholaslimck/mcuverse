@@ -7,7 +7,7 @@ import type { Movie } from "../movies/index";
 import "../styles/Quote.scss";
 
 const generateUrl = (movieId?: string, subIndex?: number) => {
-  const baseUrl = `${window.location.protocol}//${window.location.hostname}:${window.location.port}${window.location.pathname}`;
+  const baseUrl = `${window.location.protocol}//${window.location.host}${window.location.pathname}`;
   if (movieId && subIndex) {
     return `${baseUrl}?movie=${movieId}&quoteIndex=${subIndex}`;
   } else {

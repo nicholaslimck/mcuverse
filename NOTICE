@@ -1,0 +1,21 @@
+The MCU Bible (this repository) is a fan project. MCU dialogue is the property
+of Marvel Studios / The Walt Disney Company; subtitles are included for
+personal, non-commercial reference only.
+
+Provenance
+==========
+
+Original idea and app (2019): /u/shonnyboymushi on Reddit
+Original code and English subtitle dataset: Sean Lennaerts
+  https://github.com/seanlennaerts/mcuverse  (deprecated; no LICENSE file)
+
+Rewrite to React + Vite + TypeScript, Italian subtitle dataset, Phase 4/5
+coverage (2020-2025): timendum
+  https://github.com/timendum/mcuverse  (no LICENSE file)
+
+English restoration, English UI, this fork (2026): nicholaslimck
+  https://github.com/nicholaslimck/mcuverse
+
+Neither upstream repository declares a license. Code and data copied from them
+remain the work of their respective authors; this repository adds no new
+restrictions and claims none over that material.

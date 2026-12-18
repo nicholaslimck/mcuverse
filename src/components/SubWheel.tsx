@@ -46,7 +46,7 @@ const SubWheel = (props: SubWheelProps) => {
       </p>
       <div className="postContextWrapper">
         <ul className="postContext">
-          <Lines subs={props.context.prev} />
+          <Lines subs={props.context.post} />
         </ul>
       </div>
     </div>

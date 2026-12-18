@@ -49,10 +49,10 @@ const Home = ({ movies }: HomeProp) => {
         </p>
       </div>
       <div className="credits">
-        Originariamente sviluppato da /u/shonnyboymushi, espanso, tradotto e
-        adattato da timendum.
+        Originally developed by /u/shonnyboymushi and seanlennaerts, rebuilt by
+        timendum, English restoration by nicholaslimck.
         <br />
-        Ultimo film aggiunto: Deadpool & Wolverine.
+        22 films, Phase 1 to Phase 3. Last film added: Avengers: Endgame.
       </div>
     </div>
   );

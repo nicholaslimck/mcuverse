@@ -1,9 +1,9 @@
 {
-  "name": "marvelquotesit",
+  "name": "mcuverse",
   "version": "0.3.0",
   "private": true,
   "type": "module",
-  "homepage": "https://timendum.github.io/mcuverse/",
+  "homepage": "https://nicholaslimck.github.io/mcuverse/",
   "dependencies": {
     "@fortawesome/fontawesome-svg-core": "^6.7.2",
     "@fortawesome/free-brands-svg-icons": "^6.7.2",
@@ -19,7 +19,8 @@
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "vite preview",
+    "deploy": "gh-pages -d build"
   },
   "devDependencies": {
     "@eslint/js": "^9",

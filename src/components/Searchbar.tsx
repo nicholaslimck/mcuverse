@@ -13,7 +13,7 @@ function Searchbar(props: SearchbarProps) {
         type="search"
         value={props.value}
         onChange={props.onSearchChange}
-        placeholder="Cerca un verso"
+        placeholder="Search for a verse"
         autoFocus
       />
     </div>
