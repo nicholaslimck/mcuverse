@@ -216,6 +216,27 @@
   .priority li::before { content:counter(pri); font-family:var(--serif); font-size:22px; color:#b7ad98; line-height:1; text-align:center; }
   .priority li b { color:#23262b; }
 
+
+  .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media (max-width: 640px) {
+    .doc { padding: 30px 18px 70px; }
+    header h1 { font-size: 31px; }
+    .lede { font-size: 14px; }
+    .study h2 { font-size: 22px; }
+    .why { font-size: 14px; }
+    .s-head { grid-template-columns: 30px 1fr; gap: 10px; }
+    .s-num { font-size: 26px; }
+    .frame.screen, .frame.tall { width: calc((100vw - 36px) / .58); zoom: .58; }
+    .frame.phone { width: 290px; height: 500px; }
+    .minis { grid-template-columns: 1fr; }
+    .mini .a-search { width: 150px; }
+    .grid2 { grid-template-columns: 1fr; }
+    .notes { grid-template-columns: 1fr; }
+    .notes li { font-size: 13px; }
+    table.tok th, table.tok td { font-size: 12px; padding: 7px 8px; }
+    .priority li { font-size: 13px; }
+  }
+
   @media (max-width: 720px) {
     header h1 { font-size:34px; }
     .s-head { grid-template-columns: 36px 1fr; }
@@ -661,6 +682,7 @@
       </div>
     </div>
 
+    <div class="tw">
     <table class="tok">
       <thead>
         <tr><th>Token</th><th>Today</th><th>Proposal</th><th>Contrast</th><th></th></tr>
@@ -675,6 +697,7 @@
         <tr><td>Placeholder</td><td>#757575 on #23272A · 3.3:1</td><td>#8B949D on #20242A</td><td>5.1:1</td><td class="pass">AA</td></tr>
       </tbody>
     </table>
+    </div>
 
     <div class="grid2">
       <div class="card">
