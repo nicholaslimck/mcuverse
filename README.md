@@ -74,6 +74,26 @@ Fuse.js stays in `devDependencies` only, for the baseline benchmark and the
 parity check in `scripts/test_search.mjs`. Home-page paint and time-to-ready are
 unchanged (measured 322 ms vs 330 ms side by side).
 
+## Interface
+
+- **Home** — the verse of the day, seeded from the local date so everyone opens
+  on the same verse, with a link into its context and an explicit `Shuffle`
+  button. The credits moved to the footer.
+- **Search** — `/` focuses the field. Results show a count plus one filter chip
+  per film that matched (`All 50` · `Iron Man 2 16` · …); every row is a
+  button, `↑↓` moves between them, `↵` opens, `esc` clears. A 1–2 character
+  query says to keep typing; zero hits shows example queries instead of a blank
+  page.
+- **Reader** — a slide-over on desktop, a bottom sheet on mobile, so the results
+  you came from stay visible. Shows the verse, six cues either side, a
+  "scene break" rule when the timestamp jumps more than 30 s (e.g. Iron Man's
+  post-credits scene), speaker labels where the subtitle has them
+  (`IRON MAN: …`), and Copy text / Link / Reddit buttons that confirm in place.
+  `?movie=<id>&quoteIndex=<n>` deep links open the reader directly; `esc` or the
+  close button returns to the list and browser back steps through both.
+- The design exploration behind this pass is published at `/design/` and its
+  source is `public/design/index.html`.
+
 ## Adding a film
 
 1. Produce a subtitle JSON in `src/movies/`: an array of

@@ -1,62 +1,76 @@
-import React, { useState } from "react";
+import { useMemo, useState } from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faShuffle } from "@fortawesome/free-solid-svg-icons";
+import type { Movie } from "../movies/index";
+import { daySeed, pickVerse, randomSeed } from "../lib/verse";
 import "../styles/Home.scss";
-import { Movie } from "../movies/index";
 
-const getRandomInt = (max: number) => {
-  return Math.floor(Math.random() * Math.floor(max));
-};
-const getRandomQuote = (movies: Movie[]) => {
-  let line = "";
-  let randMovie = null;
-  let randQuote = null;
-  do {
-    randMovie = movies[getRandomInt(movies.length)];
-    randQuote = randMovie.subs[getRandomInt(randMovie.subs.length)];
-    line = randQuote.sub.join(" ").trim();
-  } while (
-    line.split(" ").length <= 4 || // exclude: less then 4 words
-    line[0] !== line[0].toUpperCase() || // only uppercase first letter
-    line[0].toLowerCase() === line[0].toUpperCase() // not starting with a letter
-  );
-  return {
-    title: randMovie.title,
-    line: randQuote.sub.join(" "),
-    time: randQuote.time,
-  };
-};
-
-interface HomeProp {
+interface HomeProps {
   movies: Movie[];
+  onOpen: (movieIndex: number, cueIndex: number) => void;
 }
 
-const Home = ({ movies }: HomeProp) => {
-  const [quote, setQuote] = useState(getRandomQuote(movies));
-  const randomize = () => {
-    setQuote(getRandomQuote(movies));
+export function Home({ movies, onOpen }: HomeProps) {
+  const todaySeed = useMemo(() => daySeed(), []);
+  const [seed, setSeed] = useState(todaySeed);
+  const pick = useMemo(() => pickVerse(movies, seed), [movies, seed]);
+  const totalVerses = useMemo(
+    () => movies.reduce((sum, movie) => sum + movie.subs.length, 0),
+    [movies]
+  );
+
+  if (!pick) return null;
+
+  const movie = movies[pick.movieIndex];
+  const cue = movie.subs[pick.cueIndex];
+  const line = cue.sub.join(" ").trim();
+  const isDay = seed === todaySeed;
+  const dayLabel = new Date()
+    .toLocaleDateString("en-GB", { day: "numeric", month: "short" })
+    .toLowerCase();
+
+  const shuffle = () => {
+    for (let attempt = 0; attempt < 8; attempt++) {
+      const candidate = randomSeed();
+      const next = pickVerse(movies, candidate);
+      if (next && (next.movieIndex !== pick.movieIndex || next.cueIndex !== pick.cueIndex)) {
+        setSeed(candidate);
+        return;
+      }
+    }
+    setSeed(randomSeed());
   };
 
   return (
-    <div className="home">
-      <div className="randomQuote" onClick={randomize}>
-        <p>
-          {quote.line}{" "}
-          <i>
-            ({quote.title} {quote.time})
-          </i>{" "}
-          &nbsp; <FontAwesomeIcon icon={faShuffle} />{" "}
-        </p>
+    <section className="home">
+      <p className="kicker">
+        {isDay ? "verse of the day" : "random verse"} <span className="sep">·</span> {dayLabel}
+      </p>
+      <p className="verse">{line}</p>
+      <p className="cite">
+        <span className="book">{movie.title}</span>
+        <span className="ref">{cue.time}</span>
+      </p>
+      <div className="actions">
+        <button
+          type="button"
+          className="btn primary"
+          onClick={() => onOpen(pick.movieIndex, pick.cueIndex)}
+        >
+          Read in context
+        </button>
+        <button type="button" className="btn" onClick={shuffle}>
+          <FontAwesomeIcon icon={faShuffle} aria-hidden="true" /> Shuffle
+        </button>
       </div>
-      <div className="credits">
-        Originally developed by /u/shonnyboymushi and seanlennaerts, rebuilt by
-        timendum, English restoration by nicholaslimck.
-        <br />
-        37 films, Phase 1 to Phase 6. Last film added: The Fantastic Four: First
-        Steps.
-      </div>
-    </div>
+      <p className="stats">
+        {movies.length} books <span className="sep">·</span> {totalVerses.toLocaleString("en-US")}{" "}
+        verses <span className="sep">·</span> Phase 1–6
+      </p>
+      <p className="credits">
+        originally by /u/shonnyboymushi &amp; seanlennaerts · rebuilt by timendum · English
+        restoration by nicholaslimck
+      </p>
+    </section>
   );
-};
-
-export { Home };
+}

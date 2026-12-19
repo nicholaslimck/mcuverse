@@ -1,0 +1,739 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The MCU Bible — UI exploration</title>
+<style>
+  *,*::before,*::after { box-sizing: border-box; }
+  :root {
+    --doc-bg:#f4f1ea; --doc-ink:#1c1f23; --doc-muted:#6a6e76; --doc-line:#dcd6c9;
+    --serif:"Iowan Old Style","Palatino Linotype",Palatino,"Book Antiqua",Georgia,serif;
+    --sans:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+    --mono:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    /* proposal palette */
+    --abg:#17191c; --asurf:#20242a; --araised:#262b32; --aborder:#333a42;
+    --atext:#f2efe9; --amuted:#9aa3ad; --accent:#6495ED; --salmon:#E9967A;
+  }
+  body { margin:0; background:var(--doc-bg); color:var(--doc-ink); font-family:var(--sans); -webkit-font-smoothing:antialiased; }
+  .doc { max-width: 980px; margin:0 auto; padding: 44px 26px 90px; }
+
+  header .eyebrow { font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:#8a6f52; }
+  header h1 { font-family:var(--serif); font-weight:500; font-size:44px; line-height:1.08; margin:10px 0 14px; letter-spacing:-.01em; }
+  .lede { max-width:660px; color:#4a4e55; font-size:15.5px; line-height:1.6; margin:0 0 18px; }
+  .lede code { font-family:var(--mono); font-size:13px; background:#eae5da; padding:1px 5px; border-radius:4px; }
+  .legend { display:flex; gap:8px; flex-wrap:wrap; }
+  .badge { font-size:11px; padding:3px 9px; border-radius:999px; border:1px solid var(--doc-line); background:#fff; color:#555a61; }
+  .badge.css { border-color:#bcd3c0; background:#eef6ee; color:#2f6b3d; }
+  .badge.js { border-color:#c9d3ea; background:#eef1f9; color:#39508a; }
+  .badge.copy { border-color:#e3cfc2; background:#fbf0e9; color:#8a4e2b; }
+
+  .study { margin-top: 62px; }
+  .study + .study { border-top:1px solid var(--doc-line); padding-top:40px; }
+  .s-head { display:grid; grid-template-columns: 56px 1fr; gap:14px; align-items:start; }
+  .s-num { font-family:var(--serif); font-size:34px; color:#b7ad98; line-height:1; }
+  .study h2 { font-family:var(--serif); font-weight:500; font-size:27px; letter-spacing:-.01em; margin:0 0 8px; }
+  .why { margin:0; color:#4a4e55; font-size:15px; line-height:1.6; max-width:760px; }
+  .why b { color:#23262b; font-weight:600; }
+  .compare { margin-top:20px; display:flex; flex-direction:column; gap:16px; }
+  figure { margin:0; }
+  figcaption { font-size:12px; color:var(--doc-muted); margin-bottom:8px; letter-spacing:.01em; }
+  .pill { display:inline-block; font-size:10px; letter-spacing:.14em; text-transform:uppercase; padding:3px 8px; border-radius:4px; margin-right:8px; vertical-align:1px; font-weight:600; }
+  .pill.before { background:#e7e1d6; color:#5d5346; }
+  .pill.after { background:#1f2a3d; color:#cfe0ff; }
+  .notes { margin:16px 0 0; padding:0; list-style:none; display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:9px 24px; }
+  .notes li { font-size:13.5px; color:#3e434a; line-height:1.55; padding-left:15px; position:relative; }
+  .notes li::before { content:""; position:absolute; left:0; top:7px; width:5px; height:5px; border-radius:50%; background:var(--salmon); }
+  .notes li b { font-weight:600; color:#23262b; }
+  .notes li code { font-family:var(--mono); font-size:12px; background:#eae5da; padding:1px 4px; border-radius:3px; }
+  .meta-row { display:flex; gap:8px; flex-wrap:wrap; margin-top:14px; }
+
+  /* ---------- app frames ---------- */
+  .frame { position:relative; width:100%; border-radius:14px; overflow:hidden; background:#2C2F33; color:#fff; font-family:var(--sans); box-shadow:0 18px 44px -24px rgba(15,18,22,.65); }
+  .frame.screen { height:520px; }
+  .frame.tall { height:596px; }
+  .frame .tag { position:absolute; top:12px; right:14px; font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:rgba(255,255,255,.32); z-index:6; }
+  .frame.after { background:var(--abg); color:var(--atext); }
+  .frame.after .tag { color:#5d6670; }
+
+  /* ---------- BEFORE ---------- */
+  .frame.before .b-search { position:relative; margin:16px 32px 0; padding:32px; font-size:32px; line-height:1.2; color:#fff; background:#23272A; border:1px solid cornflowerblue; border-radius:16px; box-shadow:0 2px 10px 0 rgba(0,0,0,.2); white-space:nowrap; overflow:hidden; }
+  .frame.before .b-search .ph { color:#7d8287; }
+  .frame.before .b-search .x { position:absolute; right:26px; top:50%; transform:translateY(-50%); width:26px; height:26px; border-radius:50%; background:cornflowerblue; color:#fff; font-size:14px; display:flex; align-items:center; justify-content:center; }
+  .frame.before .b-caret { display:inline-block; width:2px; height:34px; background:#fff; vertical-align:-5px; margin-left:2px; }
+  .frame.before .b-body { padding:48px; }
+  .frame.before .b-home { display:flex; flex-direction:column; align-items:center; }
+  .frame.before .b-rand { color:#fff; font-size:24px; margin:0; text-align:center; max-width:780px; line-height:1.4; }
+  .frame.before .b-rand i { font-style:italic; }
+  .frame.before .b-rand svg { vertical-align:-3px; opacity:.9; }
+  .frame.before .b-credits { text-align:center; color:rgb(130,130,130); font-size:12.8px; line-height:1.55; margin-top:16px; }
+  .frame.before .b-results { padding:34px 48px; }
+  .frame.before .b-row { display:table; padding:0 16px; border-radius:6px; }
+  .frame.before .b-row p { margin:16px 0; font-size:16px; line-height:1.45; }
+  .frame.before .b-row.hov { background:darksalmon; }
+  .frame.before .b-row .hl { background:darksalmon; padding:1.5px 0; }
+
+  /* before modal */
+  .frame.before .b-under { position:absolute; inset:0; opacity:.28; pointer-events:none; }
+  .frame.before .b-modal { position:absolute; left:50%; top:0; bottom:0; width:80%; max-width:820px; transform:translateX(-50%); background:rgb(15,16,17); padding:0 32px; display:flex; flex-direction:column; }
+  .frame.before .b-wheel { flex:1 1 0; display:flex; flex-direction:column; overflow:hidden; position:relative; padding-top:26px; padding-bottom:8px; }
+  .frame.before .b-wheel::before { content:""; position:absolute; left:0; right:0; top:0; height:10%; background:linear-gradient(rgb(15,16,17),transparent); z-index:2; }
+  .frame.before .b-wheel::after { content:""; position:absolute; left:0; right:0; bottom:0; height:10%; background:linear-gradient(transparent,rgb(15,16,17)); z-index:2; }
+  .frame.before .b-pre { flex:1 1 0; display:flex; flex-direction:column; justify-content:flex-end; }
+  .frame.before .b-post { flex:1 1 0; display:flex; flex-direction:column; }
+  .frame.before .b-line { display:flex; justify-content:space-between; gap:24px; color:rgba(255,255,255,.7); padding:8px 0; font-size:15.5px; line-height:1.4; }
+  .frame.before .b-line .t { flex:none; font-variant-numeric:tabular-nums; }
+  .frame.before .b-quote { font-size:24px; padding:16px 16px 16px; }
+  .frame.before .b-quote span { display:block; }
+  .frame.before .b-quote span:nth-child(2) { text-align:right; }
+  .frame.before .b-share { display:flex; flex:none; }
+  .frame.before .b-share > div { flex:1; text-align:center; padding:16px 8px 20px; color:#fff; }
+
+  /* ---------- AFTER ---------- */
+  .frame.after .a-top { display:flex; align-items:center; gap:14px; padding:12px 18px; border-bottom:1px solid #262d35; }
+  .frame.after .a-brand { font-family:var(--serif); font-size:15px; letter-spacing:.01em; color:var(--atext); }
+  .frame.after .a-search { margin-left:auto; display:flex; align-items:center; gap:8px; width:300px; height:36px; padding:0 10px 0 12px; border-radius:9px; background:var(--asurf); border:1px solid var(--aborder); font-size:13px; }
+  .frame.after .a-search.focus { border-color:var(--accent); box-shadow:0 0 0 3px rgba(100,149,237,.18); }
+  .frame.after .a-search .ph { color:#8b949d; flex:1; }
+  .frame.after .a-search .v { color:var(--atext); flex:1; }
+  .frame.after .a-search .kbd { font-size:10px; color:#8b949d; border:1px solid #3a424c; border-radius:4px; padding:1px 5px; }
+  .frame.after .a-search .x { color:#8b949d; font-size:12px; }
+  .frame.after .a-hero { padding:64px 40px 0; display:flex; flex-direction:column; align-items:center; text-align:center; }
+  .frame.after .a-kicker { font-size:11px; letter-spacing:.18em; text-transform:uppercase; color:var(--accent); margin-bottom:22px; }
+  .frame.after .a-kicker .sep { color:#5a636d; }
+  .frame.after .a-verse { font-family:var(--serif); font-size:40px; line-height:1.25; color:#fff; margin:0; max-width:620px; text-wrap:balance; }
+  .frame.after .a-cite { margin-top:16px; display:flex; align-items:baseline; gap:10px; }
+  .frame.after .book { font-size:11px; letter-spacing:.16em; text-transform:uppercase; color:var(--amuted); }
+  .frame.after .ref { font-family:var(--serif); font-size:14px; color:var(--salmon); font-variant-numeric:tabular-nums; letter-spacing:.02em; }
+  .frame.after .a-actions { margin-top:34px; display:flex; gap:10px; }
+  .frame.after .a-btn { font:500 13px var(--sans); padding:9px 15px; border-radius:9px; border:1px solid var(--aborder); color:#cdd4db; background:transparent; }
+  .frame.after .a-btn.primary { border-color:rgba(100,149,237,.55); background:rgba(100,149,237,.16); color:#cfe0ff; }
+  .frame.after .a-stats { margin-top:52px; font-size:12px; color:var(--amuted); letter-spacing:.03em; }
+  .frame.after .a-stats .sep { color:#5a636d; padding:0 2px; }
+  .frame.after .a-foot { position:absolute; left:0; right:0; bottom:16px; text-align:center; font-size:11px; color:#7d868f; }
+
+  /* after results */
+  .frame.after .a-resbar { display:flex; align-items:baseline; justify-content:space-between; padding:16px 18px 8px; }
+  .frame.after .a-count { font-size:13px; color:#c3cbd3; }
+  .frame.after .a-count b { color:var(--atext); font-weight:600; }
+  .frame.after .a-count em { font-style:normal; color:var(--amuted); }
+  .frame.after .a-sort { font-size:11px; color:#87919b; }
+  .frame.after .a-chips { display:flex; gap:7px; padding:0 18px 10px; flex-wrap:nowrap; overflow:hidden; }
+  .frame.after .chip { font-size:12px; padding:4px 10px; border-radius:999px; border:1px solid var(--aborder); color:#a9b2bb; white-space:nowrap; }
+  .frame.after .chip.on { border-color:rgba(100,149,237,.55); background:rgba(100,149,237,.16); color:#cfe0ff; }
+  .frame.after .chip .n { color:#96a0aa; margin-left:4px; font-variant-numeric:tabular-nums; }
+  .frame.after .chip.on .n { color:#9fb8e6; }
+  .frame.after .a-results { margin:0; padding:0 10px; list-style:none; }
+  .frame.after .a-row { padding:9px 10px 10px; border-radius:10px; }
+  .frame.after .a-row.hov { background:var(--araised); }
+  .frame.after .a-text { font-family:var(--serif); font-size:17px; line-height:1.4; color:#ece8e1; }
+  .frame.after .a-text mark { background:rgba(233,150,122,.24); color:#fff; border-radius:2px; padding:1px 2px; box-shadow:inset 0 -1.5px 0 rgba(233,150,122,.85); }
+  .frame.after .a-rcite { display:flex; align-items:baseline; gap:7px; margin-top:3px; }
+  .frame.after .a-rcite .ref { font-size:12px; }
+  .frame.after .a-hint { position:absolute; right:16px; bottom:10px; font-size:11px; color:#87919b; }
+  .frame.after .a-hint .k { font-family:var(--mono); font-size:10.5px; border:1px solid #2c333b; border-radius:3px; padding:0 3px; color:#7d8791; }
+
+  /* empty / short states */
+  .minis { display:grid; grid-template-columns:1fr 1fr; gap:14px; margin-top:12px; }
+  .mini { position:relative; height:186px; border-radius:12px; overflow:hidden; background:var(--abg); color:var(--atext); font-family:var(--sans); box-shadow:0 14px 36px -24px rgba(15,18,22,.65); }
+  .mini .a-top { padding:10px 14px; }
+  .mini .a-search { width:200px; height:32px; }
+  .mini .a-empty { padding:20px 18px; }
+  .mini .a-empty h4 { font-family:var(--serif); font-weight:400; font-size:18px; margin:0 0 5px; color:#fff; }
+  .mini .a-empty p { margin:0 0 12px; font-size:12.5px; color:var(--amuted); }
+  .mini .a-sugg { display:flex; gap:6px; flex-wrap:wrap; }
+  .mini .a-sugg .chip { font-size:11.5px; padding:3px 9px; }
+  .mini .a-typing { padding:22px 18px; font-size:13px; color:var(--amuted); }
+  .mini .a-typing b { color:#d7dde3; font-weight:500; }
+  .mini .a-typing .dots { display:flex; gap:4px; margin-top:14px; }
+  .mini .a-typing .dots i { width:6px; height:6px; border-radius:50%; background:#3a424b; }
+
+  /* reader panel (after) */
+  .frame.after.reader { background:#101215; }
+  .frame.after .a-under { position:absolute; inset:0; opacity:.22; pointer-events:none; }
+  .frame.after .a-panel { position:absolute; top:14px; right:14px; bottom:14px; width:452px; background:#14171b; border:1px solid #2b323a; border-radius:16px; box-shadow:0 24px 60px -22px rgba(0,0,0,.9); display:flex; flex-direction:column; overflow:hidden; }
+  .frame.after .a-phead { display:flex; align-items:flex-start; justify-content:space-between; padding:16px 18px 0; }
+  .frame.after .a-ptitle { font-size:10.5px; letter-spacing:.16em; text-transform:uppercase; color:var(--amuted); }
+  .frame.after .a-ptitle b { display:block; margin-top:4px; font-family:var(--serif); font-weight:400; font-size:22px; letter-spacing:0; text-transform:none; color:#fff; }
+  .frame.after .a-close { width:28px; height:28px; border-radius:8px; border:1px solid var(--aborder); color:#aab2bb; font-size:12px; display:flex; align-items:center; justify-content:center; }
+  .frame.after .a-pverse { padding:14px 18px 0; }
+  .frame.after .a-pverse .v { font-family:var(--serif); font-size:26px; line-height:1.35; color:#fff; }
+  .frame.after .a-pverse .vc { display:flex; align-items:baseline; gap:8px; margin-top:6px; }
+  .frame.after .a-ctx { flex:1 1 0; overflow:hidden; padding:10px 18px 0; position:relative; }
+  .frame.after .a-ctx-label { font-size:10px; letter-spacing:.14em; text-transform:uppercase; color:#87919b; margin:9px 0 3px; }
+  .frame.after .a-cline { display:flex; align-items:baseline; gap:8px; padding:4px 0; font-size:14px; color:#b7bfc7; line-height:1.35; }
+  .frame.after .a-cline .t { margin-left:auto; flex:none; padding-left:12px; font-size:11.5px; color:#87919b; font-variant-numeric:tabular-nums; }
+  .frame.after .a-break { display:flex; align-items:center; gap:8px; margin:9px 0; color:#87919b; font-size:10px; letter-spacing:.14em; text-transform:uppercase; }
+  .frame.after .a-break::before, .frame.after .a-break::after { content:""; height:1px; background:#262d35; flex:1; }
+  .frame.after .a-pfoot { display:flex; align-items:center; gap:7px; padding:10px 12px; border-top:1px solid #262d35; }
+  .frame.after .a-sbtn { display:inline-flex; align-items:center; gap:6px; font-size:12px; color:#cdd4db; border:1px solid var(--aborder); background:#1b1f24; border-radius:8px; padding:7px 10px; }
+  .frame.after .a-sbtn svg { width:14px; height:14px; }
+  .frame.after .a-sbtn.copied { border-color:rgba(143,209,158,.5); color:#a9e2b6; background:rgba(143,209,158,.12); }
+
+  /* phones */
+  .phones { display:flex; gap:22px; flex-wrap:wrap; }
+  .frame.phone { width:300px; height:520px; border-radius:22px; }
+  .frame.phone .b-search { margin:12px 14px 0; padding:14px; font-size:16px; border-radius:14px; }
+  .frame.phone .b-body { padding:24px 14px; }
+  .frame.phone .b-results { padding:20px 14px; }
+  .frame.phone .b-row p { font-size:15px; margin:13px 0; }
+  .frame.phone .a-top { padding:10px 12px; gap:8px; }
+  .frame.phone .a-brand { font-size:13px; }
+  .frame.phone .a-search { width:auto; flex:1; height:32px; font-size:12px; }
+  .frame.phone .a-resbar { padding:12px 14px 6px; }
+  .frame.phone .a-chips { padding:0 14px 8px; -webkit-mask-image:linear-gradient(to right,#000 76%,transparent 100%); mask-image:linear-gradient(to right,#000 76%,transparent 100%); }
+  .frame.phone .a-results { padding:0 6px; }
+  .frame.phone .a-row { padding:8px 8px 9px; }
+  .frame.phone .a-text { font-size:15.5px; }
+  .frame.phone .a-hint { display:none; }
+
+  /* tokens section */
+  .grid2 { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:20px; }
+  .card { background:#fff; border:1px solid var(--doc-line); border-radius:12px; padding:18px 20px; }
+  .card h3 { font-family:var(--serif); font-weight:500; font-size:17px; margin:0 0 10px; }
+  .card p { margin:0 0 8px; font-size:13.5px; line-height:1.55; color:#3e434a; }
+  .card p:last-child { margin-bottom:0; }
+  .swatches { display:flex; gap:6px; margin:10px 0 4px; }
+  .sw { flex:1; height:44px; border-radius:7px; border:1px solid rgba(0,0,0,.08); position:relative; }
+  .sw span { position:absolute; left:0; right:0; bottom:-17px; text-align:center; font-size:9.5px; font-family:var(--mono); color:#6a6e76; }
+  .swrow { margin-bottom:24px; }
+  table.tok { width:100%; border-collapse:collapse; margin-top:18px; background:#fff; border:1px solid var(--doc-line); border-radius:12px; overflow:hidden; }
+  table.tok th, table.tok td { text-align:left; padding:9px 12px; font-size:13px; border-bottom:1px solid #ece7db; vertical-align:top; }
+  table.tok th { font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; color:#7b7f86; background:#faf8f2; font-weight:600; }
+  table.tok tr:last-child td { border-bottom:none; }
+  table.tok td.pass { color:#2f6b3d; font-weight:600; }
+  table.tok td.fail { color:#a8442a; font-weight:600; }
+  table.tok code { font-family:var(--mono); font-size:11.5px; }
+  .type-sample { padding:14px 16px; border-radius:10px; background:var(--abg); color:var(--atext); margin-top:10px; }
+  .type-sample .row-serif { font-family:var(--serif); font-size:21px; line-height:1.35; color:#fff; }
+  .type-sample .row-sans { font-size:21px; line-height:1.35; color:#fff; }
+  .type-sample .cap { font-size:10.5px; letter-spacing:.14em; text-transform:uppercase; color:var(--amuted); margin-top:6px; }
+  .keep { margin-top:26px; border-left:2px solid #c9bfa9; padding:2px 0 2px 16px; }
+  .keep h3 { font-family:var(--serif); font-weight:500; font-size:18px; margin:0 0 6px; }
+  .keep p { font-size:13.5px; color:#3e434a; line-height:1.6; margin:0; }
+  .priority { counter-reset:pri; list-style:none; padding:0; margin:16px 0 0; display:flex; flex-direction:column; gap:10px; }
+  .priority li { counter-increment:pri; display:grid; grid-template-columns:30px 1fr; gap:10px; align-items:start; font-size:14px; color:#3e434a; line-height:1.55; }
+  .priority li::before { content:counter(pri); font-family:var(--serif); font-size:22px; color:#b7ad98; line-height:1; text-align:center; }
+  .priority li b { color:#23262b; }
+
+
+  .tw { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  @media (max-width: 640px) {
+    .doc { padding: 30px 18px 70px; }
+    header h1 { font-size: 31px; }
+    .lede { font-size: 14px; }
+    .study h2 { font-size: 22px; }
+    .why { font-size: 14px; }
+    .s-head { grid-template-columns: 30px 1fr; gap: 10px; }
+    .s-num { font-size: 26px; }
+    .frame.screen, .frame.tall { width: calc((100vw - 36px) / .58); zoom: .58; }
+    .frame.phone { width: 290px; height: 500px; }
+    .minis { grid-template-columns: 1fr; }
+    .mini .a-search { width: 150px; }
+    .grid2 { grid-template-columns: 1fr; }
+    .notes { grid-template-columns: 1fr; }
+    .notes li { font-size: 13px; }
+    table.tok th, table.tok td { font-size: 12px; padding: 7px 8px; }
+    .priority li { font-size: 13px; }
+  }
+
+  @media (max-width: 720px) {
+    header h1 { font-size:34px; }
+    .s-head { grid-template-columns: 36px 1fr; }
+    .grid2 { grid-template-columns: 1fr; }
+    .minis { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+<div class="doc">
+
+  <header>
+    <div class="eyebrow">exploration · no code changed</div>
+    <h1>The MCU Bible — UI directions</h1>
+    <p class="lede">
+      Four proposals, each shown <b>as it is today</b> against <b>as it could be</b>. Everything below is rendered
+      from the real corpus (37 films · 59,541 cues): the examples are the actual lines and citations the app
+      returns for <code>i am iron man</code>, which currently fills the 50-hit cap. Numbers in the notes are measured.
+    </p>
+    <div class="legend">
+      <span class="badge css">CSS only</span>
+      <span class="badge js">small JS</span>
+      <span class="badge copy">copy / data touch</span>
+    </div>
+  </header>
+
+  <!-- ============================== 01 HOME ============================== -->
+  <section class="study">
+    <div class="s-head">
+      <div class="s-num">01</div>
+      <div>
+        <h2>Home: a blank room with one random quote</h2>
+        <p class="why">
+          The search bar is 32&nbsp;px tall type, the quote is the only content, and the credits are the second
+          thing anyone reads. <b>Clicking the quote re-rolls it</b> — so the one thing you see is the one thing
+          you cannot open or share. Nothing says what the site is, and there is no state worth linking to:
+          a reload gives a different verse.
+        </p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <figure>
+        <figcaption><span class="pill before">Before</span> today · desktop · <code>Home.tsx</code></figcaption>
+        <div class="frame before screen">
+          <span class="tag">today</span>
+          <div class="b-search"><span class="ph">Search for a verse</span><span class="b-caret"></span></div>
+          <div class="b-body">
+            <div class="b-home">
+              <p class="b-rand">Groot, you know what to do with these. <i>(Guardians of the Galaxy Vol. 3 69:21)</i> &nbsp;
+                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20 21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>
+              </p>
+              <div class="b-credits">
+                Originally developed by /u/shonnyboymushi and seanlennaerts, rebuilt by timendum, English restoration by nicholaslimck.<br>
+                37 films, Phase 1 to Phase 6. Last film added: The Fantastic Four: First Steps.
+              </div>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <figure>
+        <figcaption><span class="pill after">After</span> proposal · verse of the day, explicit shuffle, a brand line</figcaption>
+        <div class="frame after screen">
+          <span class="tag">proposal</span>
+          <div class="a-top">
+            <span class="a-brand">The MCU Bible</span>
+            <div class="a-search"><span class="ph">Search verses…</span><span class="kbd">/</span></div>
+          </div>
+          <div class="a-hero">
+            <div class="a-kicker">verse of the day <span class="sep">·</span> 18 dec</div>
+            <p class="a-verse">I am Iron Man.</p>
+            <div class="a-cite"><span class="book">Iron Man</span><span class="ref">117:12</span></div>
+            <div class="a-actions">
+              <span class="a-btn primary">Read in context</span>
+              <span class="a-btn">Shuffle</span>
+            </div>
+          </div>
+          <div class="a-stats">37 books <span class="sep">·</span> 59,541 verses <span class="sep">·</span> Phase 1–6</div>
+          <div class="a-foot">originally by /u/shonnyboymushi &amp; seanlennaerts · rebuilt by timendum · English restoration by nicholaslimck</div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="meta-row">
+      <span class="badge css">CSS only</span><span class="badge js">small JS</span><span class="badge copy">copy</span>
+    </div>
+    <ul class="notes">
+      <li><b>Verse of the day, not a dice roll.</b> Seed the pick by date (<code>hash(yyyy-mm-dd)</code>) so everyone opens on the same verse and the home page becomes shareable. Shuffle stays available as its own button.</li>
+      <li><b>Click the quote = open its context.</b> Today it re-rolls (<code>onClick={randomize}</code>) which surprises; separate “Shuffle” from “Read in context”.</li>
+      <li><b>Say what the site is.</b> One line of chrome — “The MCU Bible” — does it. Right now “The MCU Bible” exists only in the tab title.</li>
+      <li><b>Credits to the footer.</b> They drop from body copy to 11&nbsp;px muted; the data line becomes “37 books · 59,541 verses · Phase 1–6”.</li>
+      <li><b>Search bar stops shouting.</b> 32&nbsp;px/32&nbsp;px padding → a 36&nbsp;px field with a <code>/</code> key hint; the giant field is ~1/6 of a laptop viewport before any result shows.</li>
+    </ul>
+  </section>
+
+  <!-- ============================== 02 RESULTS ============================== -->
+  <section class="study">
+    <div class="s-head">
+      <div class="s-num">02</div>
+      <div>
+        <h2>Results: 50 verses in a wall with no count, no facets, no states</h2>
+        <p class="why">
+          Search for <code>i am iron man</code> and you get 50 rows across 13 films — Iron Man 2 twelve times,
+          Spider-Man: Far From Home eight — with nothing to say how many, which films, or in what order.
+          Hover turns the whole row <code>#E9967A</code> (white on that is <b>2.3:1</b>, below WCAG AA) and
+          <b>erases the highlight</b>, which is the same colour. Zero hits renders an empty page, and 1–2 letters
+          silently drop you back to the home page.
+        </p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <figure>
+        <figcaption><span class="pill before">Before</span> today · <code>Quote.scss</code> · row 2 shows the hover state</figcaption>
+        <div class="frame before tall">
+          <span class="tag">today</span>
+          <div class="b-search"><span class="v">i am iron man</span><span class="x">✕</span></div>
+          <div class="b-results">
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 117:12)</i></p></div>
+            <div class="b-row hov"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 2 1:22)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 3 119:36)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. The suit and I are one. <i>(Iron Man 2 12:07)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man.</span> You think you’re the only superhero in the world? <i>(Iron Man 125:24)</i></p></div>
+            <div class="b-row"><p>You’re not <span class="hl">Iron Man</span>. Am so. <i>(Iron Man 115:04)</i></p></div>
+            <div class="b-row"><p><span class="hl">IRON MAN</span>: I got heat signatures. <i>(Captain America: Civil War 118:42)</i></p></div>
+          </div>
+        </div>
+      </figure>
+
+      <figure>
+        <figcaption><span class="pill after">After</span> proposal · count + facets + verse typography + a soft highlight · row 2 shows hover</figcaption>
+        <div class="frame after tall">
+          <span class="tag">proposal</span>
+          <div class="a-top">
+            <span class="a-brand">The MCU Bible</span>
+            <div class="a-search focus"><span class="v">i am iron man</span><span class="x">✕</span><span class="kbd">esc</span></div>
+          </div>
+          <div class="a-resbar">
+            <div class="a-count"><b>50 verses</b> <em>for “i am iron man” · best match first</em></div>
+          </div>
+          <div class="a-chips">
+            <span class="chip on">All <span class="n">50</span></span>
+            <span class="chip">Iron Man 2 <span class="n">16</span></span>
+            <span class="chip">Far From Home <span class="n">8</span></span>
+            <span class="chip">Iron Man <span class="n">5</span></span>
+            <span class="chip">Civil War <span class="n">5</span></span>
+            <span class="chip">Homecoming <span class="n">5</span></span>
+          </div>
+          <ul class="a-results">
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man</span><span class="ref">117:12</span></div></li>
+            <li class="a-row hov"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man 2</span><span class="ref">1:22</span></div></li>
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man 3</span><span class="ref">119:36</span></div></li>
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>. The suit and I are one.</div><div class="a-rcite"><span class="book">Iron Man 2</span><span class="ref">12:07</span></div></li>
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man.</mark> You think you’re the only superhero in the world?</div><div class="a-rcite"><span class="book">Iron Man</span><span class="ref">125:24</span></div></li>
+            <li class="a-row"><div class="a-text">You’re not <mark>Iron Man</mark>. Am so.</div><div class="a-rcite"><span class="book">Iron Man</span><span class="ref">115:04</span></div></li>
+          </ul>
+          <div class="a-hint"><span class="k">↑↓</span> move &nbsp; <span class="k">↵</span> open &nbsp; <span class="k">/</span> search</div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="minis">
+      <div>
+        <figcaption><span class="pill after">After</span> the two states that are blank pages today</figcaption>
+        <div class="mini">
+          <div class="a-top"><span class="a-brand">The MCU Bible</span><div class="a-search"><span class="v">xqzv</span><span class="x">✕</span></div></div>
+          <div class="a-empty">
+            <h4>No verses for “xqzv”</h4>
+            <p>Check the spelling — or try one of these:</p>
+            <div class="a-sugg"><span class="chip">iron man</span><span class="chip">maximum effort</span><span class="chip">wakanda forever</span></div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <figcaption>&nbsp;</figcaption>
+        <div class="mini">
+          <div class="a-top"><span class="a-brand">The MCU Bible</span><div class="a-search"><span class="v">ir</span><span class="x">✕</span></div></div>
+          <div class="a-typing">
+            <b>Keep typing.</b> Search starts at 3 letters.
+            <div class="dots"><i></i><i></i><i></i></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="meta-row">
+      <span class="badge js">small JS</span><span class="badge css">CSS only</span>
+    </div>
+    <ul class="notes">
+      <li><b>Facet chips from the hits you already have.</b> Counting films over the 50 hits is a 6-line <code>Map</code> over <code>hits</code> — no engine change. They double as a report of what the corpus matched.</li>
+      <li><b>The count is free.</b> <code>hits.length</code> today is silently capped at 50; show “50 verses” honestly, or return the total from the index if we want “50 of 412”.</li>
+      <li><b>Highlight that keeps contrast.</b> Salmon at 24% tint + a 1.5&nbsp;px underline instead of a solid block: paper text on it is <b>9.0:1</b> instead of 2.3:1, and the mark reads as a mark at a glance.</li>
+      <li><b>Hover that doesn’t delete the highlight.</b> Row hover becomes <code>#262b32</code> (a lift), so the salmon stays visible; today both are <code>darksalmon</code>.</li>
+      <li><b>Verses in serif, chrome in sans.</b> The joke lands harder when the quote looks like printed scripture: Iowan/Palatino/Georgia stack, zero web-font bytes, and the book name in letterspaced caps with tabular numerals for the reference.</li>
+      <li><b>Citation under the verse, not jammed in the sentence.</b> “(Iron Man 117:12)” in italics after a 17&nbsp;px line breaks the rhythm of the line it cites; a small line beneath keeps the verse clean and makes the ref scannable.</li>
+      <li><b>Empty and short states.</b> Today <code>search.length &lt; 3</code> falls through to the random-quote home and 0 hits leaves the page blank. A hint + “no verses” card with example chips are one-liners in <code>App.tsx</code>’s body switch.</li>
+      <li><b>Keyboard.</b> Rows are <code>&lt;div onClick&gt;</code> — not focusable, not Enter-able. Make them buttons and add ↑↓/↵/esc.</li>
+    </ul>
+  </section>
+
+  <!-- ============================== 03 READER ============================== -->
+  <section class="study">
+    <div class="s-head">
+      <div class="s-num">03</div>
+      <div>
+        <h2>Verse detail: the best idea in the app has the worst plumbing</h2>
+        <p class="why">
+          The scroll-of-context is genuinely lovely — but the modal covers everything, has <b>no close button</b>
+          (any click inside it dismisses it, because the handler sits on the wrapper), its three share controls are
+          <b>unlabelled icons</b> with only a <code>title</code> tooltip, and choosing one <b>closes the modal</b>
+          (<code>setShowModal(false)</code>) while the confirmation toast pops at <code>top: 7rem</code> behind it.
+          The wheel also jumps 8 minutes between <code>117:12</code> and <code>125:17</code> with no sign that a
+          post-credit scene started.
+        </p>
+      </div>
+    </div>
+
+    <div class="compare">
+      <figure>
+        <figcaption><span class="pill before">Before</span> today · full-height centre modal · quotes from the real Iron Man cues around 117:12</figcaption>
+        <div class="frame before tall">
+          <span class="tag">today</span>
+          <div class="b-under">
+            <div class="b-search"><span class="v">i am iron man</span><span class="x">✕</span></div>
+            <div class="b-results">
+              <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 117:12)</i></p></div>
+              <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 2 1:22)</i></p></div>
+              <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 3 119:36)</i></p></div>
+            </div>
+          </div>
+          <div class="b-modal">
+            <div class="b-wheel">
+              <div class="b-pre">
+                <div class="b-line"><span>With this laundry list of character defects,</span><span class="t">116:53</span></div>
+                <div class="b-line"><span>all the mistakes I've made,</span><span class="t">116:56</span></div>
+                <div class="b-line"><span>largely public. Just stick to the cards, man.</span><span class="t">116:57</span></div>
+                <div class="b-line"><span>Yeah, okay. Yeah.</span><span class="t">117:01</span></div>
+                <div class="b-line"><span>The truth is</span><span class="t">117:05</span></div>
+              </div>
+              <div class="b-quote">
+                <span>I am Iron Man.</span>
+                <span>— <i>Iron Man 117:12</i></span>
+              </div>
+              <div class="b-post">
+                <div class="b-line"><span>Jarvis!</span><span class="t">125:17</span></div>
+                <div class="b-line"><span>Welcome home, sir.</span><span class="t">125:18</span></div>
+                <div class="b-line"><span>"I am Iron Man." You think you're the only superhero in the world?</span><span class="t">125:24</span></div>
+                <div class="b-line"><span>Mr. Stark, you've become part of a bigger universe.</span><span class="t">125:29</span></div>
+                <div class="b-line"><span>You just don't know it yet.</span><span class="t">125:33</span></div>
+              </div>
+            </div>
+            <div class="b-share">
+              <div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg></div>
+              <div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></div>
+              <div><svg viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="13" r="7"/><circle cx="9" cy="12" r=".6" fill="currentColor"/><circle cx="15" cy="12" r=".6" fill="currentColor"/><path d="M9.5 16c1.6 1 3.4 1 5 0"/><path d="M12 6V3l3-1"/></svg></div>
+            </div>
+          </div>
+        </div>
+      </figure>
+
+      <figure>
+        <figcaption><span class="pill after">After</span> proposal · slide-over reader keeps your results; scene break; labelled actions</figcaption>
+        <div class="frame after reader tall">
+          <span class="tag">proposal</span>
+          <div class="a-under">
+            <div class="a-top">
+              <span class="a-brand">The MCU Bible</span>
+              <div class="a-search"><span class="v">i am iron man</span><span class="x">✕</span></div>
+            </div>
+            <div class="a-resbar"><div class="a-count"><b>50 verses</b> <em>for “i am iron man”</em></div></div>
+            <div class="a-chips">
+              <span class="chip on">All <span class="n">50</span></span>
+              <span class="chip">Iron Man 2 <span class="n">16</span></span>
+              <span class="chip">Far From Home <span class="n">8</span></span>
+            </div>
+            <ul class="a-results">
+              <li class="a-row"><div class="a-text">I am Iron Man.</div><div class="a-rcite"><span class="book">Iron Man</span><span class="ref">117:12</span></div></li>
+              <li class="a-row"><div class="a-text">I am Iron Man.</div><div class="a-rcite"><span class="book">Iron Man 2</span><span class="ref">1:22</span></div></li>
+              <li class="a-row"><div class="a-text">I am Iron Man.</div><div class="a-rcite"><span class="book">Iron Man 3</span><span class="ref">119:36</span></div></li>
+              <li class="a-row"><div class="a-text">I am Iron Man. The suit and I are one.</div><div class="a-rcite"><span class="book">Iron Man 2</span><span class="ref">12:07</span></div></li>
+            </ul>
+          </div>
+          <div class="a-panel">
+            <div class="a-phead">
+              <div class="a-ptitle">verse <b>Iron Man</b></div>
+              <div class="a-close">✕</div>
+            </div>
+            <div class="a-pverse">
+              <div class="v">I am Iron Man.</div>
+              <div class="vc"><span class="book">Iron Man</span><span class="ref">117:12</span></div>
+            </div>
+            <div class="a-ctx">
+              <div class="a-ctx-label">Before</div>
+              <div class="a-cline"><span>With this laundry list of character defects,</span><span class="t">116:53</span></div>
+              <div class="a-cline"><span>all the mistakes I've made,</span><span class="t">116:56</span></div>
+              <div class="a-cline"><span>largely public. Just stick to the cards, man.</span><span class="t">116:57</span></div>
+              <div class="a-cline"><span>Yeah, okay. Yeah.</span><span class="t">117:01</span></div>
+              <div class="a-cline"><span>The truth is</span><span class="t">117:05</span></div>
+              <div class="a-ctx-label">After</div>
+              <div class="a-break">post-credit scene</div>
+              <div class="a-cline"><span>Jarvis!</span><span class="t">125:17</span></div>
+              <div class="a-cline"><span>Welcome home, sir.</span><span class="t">125:18</span></div>
+              <div class="a-cline"><span>"I am Iron Man." You think you're the only superhero in the world?</span><span class="t">125:24</span></div>
+              <div class="a-cline"><span>Mr. Stark, you've become part of a bigger universe.</span><span class="t">125:29</span></div>
+            </div>
+            <div class="a-pfoot">
+              <span class="a-sbtn copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V5h10"/></svg>Copied ✓</span>
+              <span class="a-sbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg>Link</span>
+              <span class="a-sbtn"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="13" r="7"/><path d="M9.5 16c1.6 1 3.4 1 5 0"/><path d="M12 6V3l3-1"/></svg>Reddit</span>
+            </div>
+          </div>
+        </div>
+      </figure>
+    </div>
+
+    <div class="meta-row">
+      <span class="badge js">small JS</span><span class="badge css">CSS only</span><span class="badge copy">data touch</span>
+    </div>
+    <ul class="notes">
+      <li><b>Slide-over on desktop, sheet on mobile.</b> Keeps the list you searched in visible and clickable; today the modal hides where you came from and closing loses your scroll position.</li>
+      <li><b>Visible close + Esc.</b> There is no close affordance today — the click handler sits on the wrapper, so <em>any</em> click (text, gap, backdrop) closes the reader; <code>onKeyUp</code> is bound to a non-focusable div, so Esc never fires.</li>
+      <li><b>Labels beat tooltips.</b> “Copy text / Link / Reddit” as real buttons; icons <code>size=2x</code> inside <code>div</code> with <code>title</code> are invisible to keyboard and screen readers.</li>
+      <li><b>Confirm in place.</b> “Copied ✓” on the button itself, and don’t close the reader — today copying closes the modal and shows a toast <em>behind</em> it.</li>
+      <li><b>Scene breaks.</b> A time gap &gt; ~30&nbsp;s between cues is a scene change (117:12 → 125:17 is the post-credit scene). A hairline rule + “post-credit scene” makes the jump read as intentional.</li>
+      <li><b>Speaker labels when the subtitle has them.</b> Cues like <code>IRON MAN: I got heat signatures.</code> already carry a speaker; parse <code>/^[A-Z][A-Z .'-]{2,}: /</code> into a small-caps label. Don’t invent speakers where there are none.</li>
+      <li><b>Semantics.</b> <code>role="dialog" aria-modal="true"</code>, focus trap, return focus to the row on close. Rows become <code>&lt;button&gt;</code>s.</li>
+      <li><b>Deep link stays.</b> <code>?movie=ironman1&amp;quoteIndex=…</code> is good and works; just make the reader’s URL field copyable.</li>
+    </ul>
+  </section>
+
+  <!-- ============================== 04 MOBILE ============================== -->
+  <section class="study">
+    <div class="s-head">
+      <div class="s-num">04</div>
+      <div>
+        <h2>Mobile: same fixes, and the one place before/after is most visible</h2>
+        <p class="why">
+          Most arrivals from a shared link are on a phone. The breakpoint lives at <code>37.5em</code>, so phones get
+          the 16&nbsp;px bar and 1&nbsp;rem padding already — the problem is everything <em>around</em> the rows:
+          no count, no facets, no hint of how many films matched, and each row is <code>display:table</code>, so its
+          clickable box stops at the end of its text (measured 292–487&nbsp;px wide on an 800&nbsp;px viewport).
+        </p>
+      </div>
+    </div>
+
+    <div class="phones">
+      <figure>
+        <figcaption><span class="pill before">Before</span> 300&nbsp;px viewport</figcaption>
+        <div class="frame before phone">
+          <div class="b-search"><span class="v">i am iron man</span><span class="x">✕</span></div>
+          <div class="b-results">
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 117:12)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 2 1:22)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. <i>(Iron Man 3 119:36)</i></p></div>
+            <div class="b-row"><p><span class="hl">I am Iron Man</span>. The suit and I are one. <i>(Iron Man 2 12:07)</i></p></div>
+          </div>
+        </div>
+      </figure>
+      <figure>
+        <figcaption><span class="pill after">After</span> proposal · 300&nbsp;px viewport</figcaption>
+        <div class="frame after phone">
+          <div class="a-top">
+            <span class="a-brand">The MCU Bible</span>
+            <div class="a-search"><span class="v">i am iron man</span><span class="x">✕</span></div>
+          </div>
+          <div class="a-resbar"><div class="a-count"><b>50 verses</b></div><div class="a-sort">best first</div></div>
+          <div class="a-chips">
+            <span class="chip on">All <span class="n">50</span></span>
+            <span class="chip">Iron Man 2 <span class="n">16</span></span>
+            <span class="chip">Far From Home <span class="n">8</span></span>
+          </div>
+          <ul class="a-results">
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man</span><span class="ref">117:12</span></div></li>
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man 2</span><span class="ref">1:22</span></div></li>
+            <li class="a-row"><div class="a-text"><mark>I am Iron Man</mark>.</div><div class="a-rcite"><span class="book">Iron Man 3</span><span class="ref">119:36</span></div></li>
+          </ul>
+        </div>
+      </figure>
+    </div>
+
+    <div class="meta-row">
+      <span class="badge css">CSS only</span><span class="badge js">small JS</span>
+    </div>
+    <ul class="notes">
+      <li><b>Rows that look full-width and aren’t.</b> Height is fine (measured 51&nbsp;px), but <code>display:table</code> makes the box shrink-to-fit — the right of a short verse is dead space; the proposal makes rows full-width with a 10&nbsp;px radius.</li>
+      <li><b>Chips scroll horizontally</b> rather than wrap, so the list stays in the first screen.</li>
+      <li><b>Search bar stays sticky</b> but loses the 1&nbsp;rem side margins that push it off the row gutter of the results.</li>
+      <li><b>Reader as a bottom sheet</b> (90% height, rounded top, drag handle) so the back gesture / close button is where thumbs already are.</li>
+    </ul>
+  </section>
+
+  <!-- ============================== 05 TOKENS ============================== -->
+  <section class="study">
+    <div class="s-head">
+      <div class="s-num">05</div>
+      <div>
+        <h2>Type, colour and contrast — the numbers behind the look</h2>
+        <p class="why">
+          The dark palette and salmon highlight are the app’s identity, and worth keeping. What fails is contrast
+          on the two states that are <em>about</em> the highlight (highlight itself, and hover), plus the credits and
+          the placeholder. All numbers below are WCAG 2.1 ratios computed from the actual colours in
+          <code>Quote.scss</code> / <code>Home.scss</code> / <code>Searchbar.scss</code>.
+        </p>
+      </div>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Today</h3>
+        <div class="swrow">
+          <div class="swatches">
+            <div class="sw" style="background:#2C2F33"><span>#2C2F33</span></div>
+            <div class="sw" style="background:#23272A"><span>#23272A</span></div>
+            <div class="sw" style="background:#E9967A"><span>#E9967A</span></div>
+          </div>
+        </div>
+        <p>White text on the salmon highlight: <b>2.31:1</b> — fails AA (needs 4.5:1 at 16&nbsp;px).</p>
+        <p>Hover row = same salmon, white text: <b>2.31:1</b>.</p>
+        <p>Credits <code>rgb(130,130,130)</code> on <code>#2C2F33</code>: <b>3.50:1</b> at 12.8&nbsp;px.</p>
+        <p>Placeholder <code>#757575</code> on <code>#23272A</code>: <b>3.27:1</b>.</p>
+      </div>
+      <div class="card">
+        <h3>Proposal</h3>
+        <div class="swrow">
+          <div class="swatches">
+            <div class="sw" style="background:#17191c"><span>#17191C</span></div>
+            <div class="sw" style="background:#20242a"><span>#20242A</span></div>
+            <div class="sw" style="background:#262b32"><span>#262B32</span></div>
+          </div>
+        </div>
+        <div class="swrow">
+          <div class="swatches">
+            <div class="sw" style="background:#f2efe9"><span>#F2EFE9</span></div>
+            <div class="sw" style="background:#9aa3ad"><span>#9AA3AD</span></div>
+            <div class="sw" style="background:#6495ED"><span>#6495ED</span></div>
+          </div>
+        </div>
+        <p>Paper <code>#f2efe9</code> on ink <code>#17191c</code>: <b>15.3:1</b>.</p>
+        <p>Muted <code>#9aa3ad</code> on ink: <b>6.9:1</b>; on surface <code>#20242a</code>: <b>6.1:1</b>.</p>
+        <p>Salmon at 24% over surface (<code>#4c3d3c</code>) with paper text: <b>9.0:1</b> — same hue, now legible.</p>
+        <p>Accent <code>#6495ED</code> on ink: <b>5.9:1</b>.</p>
+      </div>
+    </div>
+
+    <div class="tw">
+    <table class="tok">
+      <thead>
+        <tr><th>Token</th><th>Today</th><th>Proposal</th><th>Contrast</th><th></th></tr>
+      </thead>
+      <tbody>
+        <tr><td>Verse text</td><td>system sans, 16&nbsp;px, white</td><td>serif stack (Iowan/Palatino/Georgia), 17–21&nbsp;px</td><td>15.3:1</td><td class="pass">AA / AAA</td></tr>
+        <tr><td>Book name</td><td>inside italic citation</td><td>letterspaced caps, muted</td><td>6.9:1</td><td class="pass">AA</td></tr>
+        <tr><td>Reference number</td><td><i>Iron Man 117:12</i> inline</td><td>tabular numerals, salmon</td><td>—</td><td class="pass">—</td></tr>
+        <tr><td>Highlight</td><td>solid #E9967A block</td><td>24% salmon tint + 1.5&nbsp;px underline</td><td>9.0:1</td><td class="pass">AA</td></tr>
+        <tr><td>Row hover</td><td>solid #E9967A (kills highlight)</td><td>#262B32 lift</td><td>12.4:1</td><td class="pass">AA</td></tr>
+        <tr><td>Credits</td><td>rgb(130,130,130) 12.8&nbsp;px</td><td>#9AA3AD, 11&nbsp;px, in footer</td><td>6.9:1</td><td class="pass">AA</td></tr>
+        <tr><td>Placeholder</td><td>#757575 on #23272A · 3.3:1</td><td>#8B949D on #20242A</td><td>5.1:1</td><td class="pass">AA</td></tr>
+      </tbody>
+    </table>
+    </div>
+
+    <div class="grid2">
+      <div class="card">
+        <h3>Type sample — today</h3>
+        <div class="type-sample">
+          <div class="row-sans">I am Iron Man.</div>
+          <div class="cap">Iron Man · 117:12</div>
+        </div>
+        <p style="margin-top:10px">Sans throughout; the verse and the UI compete at the same voice.</p>
+      </div>
+      <div class="card">
+        <h3>Type sample — proposal</h3>
+        <div class="type-sample">
+          <div class="row-serif">I am Iron Man.</div>
+          <div class="cap">Iron Man <span style="font-family:var(--serif);color:var(--salmon);letter-spacing:0;text-transform:none;font-size:12px">117:12</span></div>
+        </div>
+        <p style="margin-top:10px">Serif for scripture, sans for chrome — no webfont download; system stacks only.</p>
+      </div>
+    </div>
+
+    <div class="keep">
+      <h3>What I would not touch</h3>
+      <p>
+        The dark theme, the salmon hue, the deadpan “(Book MM:SS)” citation, the scroll-of-context idea, the deep
+        links (<code>?movie=…&amp;quoteIndex=…</code>), the absence of accounts and ads. The app’s charm is that
+        it is a quiet text machine; every proposal above is about legibility and orientation, not about features.
+      </p>
+    </div>
+
+    <ol class="priority">
+      <li><div><b>First — states + count + chips (Section 02).</b> Cheapest, fixes the blank-page cases and tells people what matched. Pure rendering over the existing <code>hits</code> array.</div></li>
+      <li><div><b>Second — contrast + focusable rows (Sections 02 &amp; 05).</b> The highlight and hover states are literally illegible at 2.3:1; a CSS-only pass plus <code>&lt;button&gt;</code> rows.</div></li>
+      <li><div><b>Third — reader as slide-over with labels and in-place confirmation (Section 03).</b> The biggest structural change, and the one that makes the best feature feel deliberate.</div></li>
+    </ol>
+  </section>
+
+</div>
+</body>
+</html>
